@@ -128,24 +128,27 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - VLA-Cache's final reuse set is what survives its own attention filter. We joined those exact token ids with geometry captured at the same query.
 - Primary camera: 39 of 893 reused tokens (4.4%) were unsafe at the same position. That is close to the roughly 5% kill threshold in the plan.
 - Wrist camera: 900 of 918 (98.0%) were unsafe, 455 needing transport and 445 recomputation.
-- Those same historical VLA-Cache episodes succeeded 24 of 24. Geometry-unsafe does not yet mean harmful. A controlled camera-shift success test has to answer that.
+- Those same historical VLA-Cache episodes succeeded 24 of 24. Geometry-unsafe does not yet mean harmful. The camera-shift capture on the next slide tests that directly: success held.
 
 **Evidence**
 
 - `artifacts/remote/stage1-same-frame-geometry-trace/with-cache-tasks-0-trials-1-seed-7-20260930Tsameframe`
 - `runs/dec7-stage0-kill-test-audit-20261205T080001Z/result.json`
 
-## 13. Camera shifts break same-token reuse in projection
+## 13. Shift made most reuse geometry-unsafe, yet success held
 
-- Slate bars are measured: official static selection on shifted frames of one scene, before the attention filter. About 61% unsafe at 3 and 5 cm, almost all from the depth check rather than patch motion.
-- Teal bars are a projection: real post-attention ids from a separate unshifted rollout joined to the shift geometry. Under a real shift both selections would change.
-- The 29 September projection lacked the 180-degree rotation (it showed 72.7% and 88.8%). Neither version corrects the center crop.
-- The direct measurement needs one short GPU capture on the shifted frame.
+- This is the direct kill test the earlier version could only project. After query 1 of each episode, the agentview camera moved along world x by 3 or 5 cm with no environment reset. We logged VLA-Cache's final post-attention reused ids at the next query and joined them to geometry from both queries.
+- Primary camera: 272 of 436 final reused tokens (62.4%) were geometry-unsafe at 3 cm, 280 of 430 (65.1%) at 5 cm, and 0 of 412 with no shift. The GeoReuse arm logged the same counts for the VLA-Cache selection it starts from.
+- Wrist camera: 406 of 406 unsafe in every case, including the no-shift control. That is the arm's own motion, not the shift.
+- Success held: full inference, VLA-Cache and GeoReuse each succeeded 4 of 4 at both shifts, and the control 4 of 4. Geometry-unsafe reuse did not cost success here.
+- Unreconciled: on natural-motion (unshifted) queries the primary unsafe share was 0% in this run, but 4.4% in the 30 September trace on slide 12.
+- Scope: LIBERO-Spatial tasks 0, 1, 2 and 9, seed 7, one shift per episode, four episodes per case. Engineering run, not certification.
 
 **Evidence**
 
-- `runs/dec7-stage0-kill-test-audit-20261205T080001Z/result.json`
-- `analysis/STAGE0_REFINEMENT_REPORT_20260929.md`
+- `runs/dec7-shift-capture-62-20261205T085159Z/result.md`
+- `runs/dec7-shift-capture-62-20261205T085159Z/result.json`
+- `analysis/dec7_shift_capture_chart.py`
 
 ## 14. Capture and join dominate the overhead
 
@@ -169,3 +172,28 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 
 - `analysis/stage1_paired_cache_epoch_production_20261003_report.md`
 - `analysis/stage1_gate_ledger_20261201T1225Z.json`
+
+## 16. Live 3-arm run: GeoReuse is slower under load
+
+- Label it first: engineering run, host load 87/64, not certification. The 75% load admission rule and gates 4, 6 and 8 were waived for this deadline.
+- Full inference, official VLA-Cache and GeoReuse ran on one RTX A6000: LIBERO-Spatial tasks 0, 1, 2 and 9, seeds 7, 11 and 13, two repeats, with arm order rotated per seed block and reversed in the second repeat.
+- Quality held: every arm succeeded 24 of 24.
+- Speed did not. Paired over six blocks, GeoReuse was 12.6 ms per warmed query slower than VLA-Cache (5 of 6 blocks slower) and 9.3 ms slower than full inference in every block. VLA-Cache saved only 3.3 ms over full inference.
+- GeoReuse's geometry runs on the CPU, so the overloaded host likely penalizes it most. The historical idle gap was +2.39 ms.
+
+**Evidence**
+
+- `artifacts/remote/taskc-matched3-62gpu7-20261205T080931Z`
+- `runs/dec7-taskc-matched3-20261205T084057Z/result.json`
+
+## 17. On LIBERO-Spatial, geometry-aware reuse did not pay off
+
+- The honest conclusion. On LIBERO-Spatial, neither speed nor success shows geometry-aware reuse paying off.
+- Speed: GeoReuse was +12.6 ms per query against VLA-Cache, and VLA-Cache itself was only 3.3 ms faster than full inference. Even a free geometry check could win back only a few milliseconds here.
+- Success: every arm succeeded in every episode, 72 of 72 in the matched run and 28 of 28 in the shift capture, including shifts that made about two thirds of VLA-Cache's primary reuse geometry-unsafe. With success at the ceiling, geometry has nothing to protect.
+- Next step: harder settings where stale reuse could actually hurt success. Only there can geometry-aware reuse earn its overhead.
+
+**Evidence**
+
+- `runs/dec7-taskc-matched3-20261205T084057Z/result.json`
+- `runs/dec7-shift-capture-62-20261205T085159Z/result.json`

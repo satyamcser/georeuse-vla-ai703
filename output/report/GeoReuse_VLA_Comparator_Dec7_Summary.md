@@ -27,10 +27,16 @@ Cache snapshots came from the original trajectory. Alternate selections never fe
 | Check | Result | Status |
 | --- | --- | --- |
 | VLA-Cache final reuse vs same-frame geometry, task 0 seed 7, ten queries | Primary 39/893 (4.4%) unsafe at the same token. Wrist 900/918 (98.0%) unsafe. | Measured. The same episodes succeeded 24/24, so harm is not shown. |
-| Camera-shift projection, post-attention ids joined to shift geometry | 3 cm 404/802 (50.4%), 5 cm 521/802 (65.0%) unsafe after the 180-degree rotation fix (previously 72.7% and 88.8%). | Projection only, one scene, no crop correction. |
+| Camera-shift projection, post-attention ids joined to shift geometry | 3 cm 404/802 (50.4%), 5 cm 521/802 (65.0%) unsafe after the 180-degree rotation fix (previously 72.7% and 88.8%). | Projection only, superseded by the measured shift capture below. |
 | Static-camera shortcut, saved 10-query replay | All 18 decisions and moves identical. Saves 0.017 ms per primary call. No change to capture (3.85 ms) or join (2.04 ms). | Measured, default off. |
+| Camera-shift capture, VLA-Cache's final reused ids at the first query after one agentview shift, tasks 0/1/2/9, seed 7 | Primary unsafe 272/436 (62.4%) at 3 cm and 280/430 (65.1%) at 5 cm, 0/412 with no shift. Wrist 406/406 in every case, including the no-shift control. Success 4/4 for full, VLA-Cache and GeoReuse at both shifts. | Measured, engineering run, not certification. |
+| Task C live 3-arm run, one RTX A6000, tasks 0/1/2/9 × seeds 7/11/13 × 2 repeats | All arms 24/24. Paired means: GeoReuse − VLA-Cache +12.6 ms (5 of 6 blocks slower), VLA-Cache − full −3.3 ms, GeoReuse − full +9.3 ms. | Engineering run, host load 87/64, not certification. |
 
-The direct kill test still needs VLA-Cache's final reused ids on shifted frames, which the Stage 0 probe never captured. That needs one short GPU run.
+**Conclusion.** On LIBERO-Spatial neither speed nor success shows geometry-aware reuse paying off. GeoReuse was 12.6 ms per query slower than VLA-Cache, and VLA-Cache saved only 3.3 ms over full inference. Every arm succeeded in every episode, including under camera shifts that made about two thirds of VLA-Cache's primary reuse geometry-unsafe. The next step is a harder setting where stale reuse could actually hurt success.
+
+**Open.** On unshifted queries the primary unsafe share was 0% in the shift capture but 4.4% in the 30 September trace. The two are not yet reconciled.
 
 - [Kill-test audit](../../runs/dec7-stage0-kill-test-audit-20261205T080001Z/README.md)
 - [Static-camera replay](../../runs/dec7-static-camera-replay-20261205T075819Z/README.md)
+- [Camera-shift capture](../../runs/dec7-shift-capture-62-20261205T085159Z/result.md)
+- [Task C 3-arm run](../../runs/dec7-taskc-matched3-20261205T084057Z/result.md)
