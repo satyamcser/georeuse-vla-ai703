@@ -19,7 +19,13 @@ from georeuse.experiments.vla_cache_attention_probe import TaskRelevantSelection
 from georeuse.experiments.vla_cache_geometry_join import (
     join_post_attention_tokens_with_geometry,
 )
-from georeuse.geometry import TokenCorrespondence, correspond_tokens
+from georeuse.geometry import (
+    TokenCorrespondence,
+    camera_is_static,
+    correspond_tokens,
+    correspond_tokens_static_camera,
+    static_camera_grid_supported,
+)
 from georeuse.transport import TransportAction
 from georeuse.types import ObservationFrame, TokenGrid
 
@@ -44,6 +50,8 @@ class SameFrameGeometryTracer:
         geometry_trace_detail: str = "full",
         timing_trace_detail: str = "none",
         defer_correspondence: bool = False,
+        static_camera_short_circuit: bool = False,
+        static_camera_atol: float = 0.0,
     ) -> None:
         if depth_tolerance_m < 0.0:
             raise ValueError("depth_tolerance_m must be non-negative")
@@ -61,6 +69,14 @@ class SameFrameGeometryTracer:
         self.geometry_trace_detail = geometry_trace_detail
         self.timing_trace_detail = timing_trace_detail
         self.defer_correspondence = defer_correspondence
+        # Default-off: skip reprojection for a camera whose intrinsics and pose
+        # match the previous cache epoch. The depth/occlusion check still runs.
+        # atol=0.0 (bitwise) is the exact-equivalence setting; atol>0 accepts
+        # near-static poses and can differ from eager at tolerance boundaries.
+        if static_camera_atol < 0.0:
+            raise ValueError("static_camera_atol must be non-negative")
+        self.static_camera_short_circuit = bool(static_camera_short_circuit)
+        self.static_camera_atol = float(static_camera_atol)
         self._env: Any | None = None
         self._camera_height: int | None = None
         self._camera_width: int | None = None
@@ -164,9 +180,22 @@ class SameFrameGeometryTracer:
         self, stream: str, previous: ObservationFrame, current: ObservationFrame, grid: TokenGrid
     ) -> None:
         correspondence_started = time.perf_counter()
-        correspondence = correspond_tokens(
-            previous, current, grid, grid, target_depth_tolerance_m=self.depth_tolerance_m
-        )
+        if (
+            self.static_camera_short_circuit
+            and previous.depth_m is not None
+            and current.depth_m is not None
+            and static_camera_grid_supported(grid)
+            and camera_is_static(previous, current, atol=self.static_camera_atol)
+        ):
+            correspondence = correspond_tokens_static_camera(
+                previous, current, grid, grid, target_depth_tolerance_m=self.depth_tolerance_m
+            )
+            self._increment_timing("static_camera_short_circuit_count", 1)
+            self._increment_timing(f"static_camera_short_circuit_{stream}_count", 1)
+        else:
+            correspondence = correspond_tokens(
+                previous, current, grid, grid, target_depth_tolerance_m=self.depth_tolerance_m
+            )
         self._add_timing("correspondence_ms", _elapsed_ms(correspondence_started))
         self._add_timing(f"correspondence_{stream}_ms", _elapsed_ms(correspondence_started))
         self._current_correspondences[stream] = correspondence

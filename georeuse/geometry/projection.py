@@ -264,6 +264,154 @@ def _world_to_camera_points(
     )
 
 
+def camera_is_static(
+    source: ObservationFrame,
+    target: ObservationFrame,
+    *,
+    atol: float = 1e-6,
+) -> bool:
+    """Return True when two frames share intrinsics and camera pose.
+
+    Intrinsics must be equal (same image size and the same focal/principal
+    values within `atol`). Rotation and translation of `world_from_camera` must
+    match elementwise within `atol`. `atol=0.0` requires bitwise-equal values.
+    """
+
+    if atol < 0.0:
+        raise ValueError("atol must be non-negative")
+    left, right = source.intrinsics, target.intrinsics
+    if (left.width, left.height) != (right.width, right.height):
+        return False
+    source_pose, target_pose = source.world_from_camera, target.world_from_camera
+    # Fast path: bitwise-equal finite values (the fixed LIBERO agentview case).
+    if (
+        (left.fx, left.fy, left.cx, left.cy) == (right.fx, right.fy, right.cx, right.cy)
+        and source_pose.rotation.tobytes() == target_pose.rotation.tobytes()
+        and source_pose.translation.tobytes() == target_pose.translation.tobytes()
+        and np.isfinite(source_pose.rotation).all()
+        and np.isfinite(source_pose.translation).all()
+        and all(np.isfinite((left.fx, left.fy, left.cx, left.cy)))
+    ):
+        return True
+    left_values = np.array([left.fx, left.fy, left.cx, left.cy], dtype=np.float64)
+    right_values = np.array([right.fx, right.fy, right.cx, right.cy], dtype=np.float64)
+    pairs = (
+        (left_values, right_values),
+        (source_pose.rotation, target_pose.rotation),
+        (source_pose.translation, target_pose.translation),
+    )
+    for a, b in pairs:
+        if not (np.all(np.isfinite(a)) and np.all(np.isfinite(b))):
+            return False
+        if atol == 0.0:
+            if not np.array_equal(a, b):
+                return False
+        elif not np.allclose(a, b, rtol=0.0, atol=atol):
+            return False
+    return True
+
+
+def static_camera_grid_supported(grid: TokenGrid) -> bool:
+    """True when every token centre is an integer pixel, so rounding cannot flip."""
+
+    return grid.image_width % (2 * grid.cols) == 0 and grid.image_height % (2 * grid.rows) == 0
+
+
+def correspond_tokens_static_camera(
+    source: ObservationFrame,
+    target: ObservationFrame,
+    source_grid: TokenGrid,
+    target_grid: TokenGrid,
+    *,
+    target_depth_tolerance_m: float = 0.02,
+) -> TokenCorrespondence:
+    """Correspondence for a camera that did not move between two frames.
+
+    With unchanged intrinsics and pose every valid token centre maps to itself,
+    so this skips the world round trip (camera -> world -> camera) and the
+    reprojection. It keeps the same validity rules as `correspond_tokens`:
+    the source depth must be valid and the current depth at that pixel must
+    not occlude the source point by more than `target_depth_tolerance_m`.
+    Moving objects in a static camera therefore still fail the depth check.
+
+    What is skipped: pixel reprojection and token re-indexing. What is kept:
+    the world points (identical bytes) and the camera-frame depth after the
+    world round trip, so the occlusion test sees exactly the value eager sees
+    (a 1-ULP depth difference flips tokens at the tolerance boundary).
+    `target_pixels` equal the source token centres exactly, where eager carries
+    ~1e-13 px of round-trip error; this only reaches the displacement metrics.
+
+    Exact equivalence with eager requires bitwise-equal intrinsics/pose and
+    integer-pixel token centres (`static_camera_grid_supported`). Callers must
+    check `camera_is_static` first; this function does not re-verify the pose.
+    """
+
+    if source.depth_m is None:
+        raise ValueError("source observation requires depth_m for geometric correspondence")
+    if target.depth_m is None:
+        raise ValueError("target observation requires depth_m for static-camera correspondence")
+    if (source_grid.rows, source_grid.cols, source_grid.image_height, source_grid.image_width) != (
+        target_grid.rows, target_grid.cols, target_grid.image_height, target_grid.image_width
+    ):
+        raise ValueError("static-camera correspondence requires identical token grids")
+    if (
+        source_grid.image_height != source.intrinsics.height
+        or source_grid.image_width != source.intrinsics.width
+    ):
+        raise ValueError("source grid dimensions must match source intrinsics")
+    if (
+        target_grid.image_height != target.intrinsics.height
+        or target_grid.image_width != target.intrinsics.width
+    ):
+        raise ValueError("target grid dimensions must match target intrinsics")
+    if target_depth_tolerance_m < 0.0:
+        raise ValueError("tolerance_m must be non-negative")
+
+    count = source_grid.token_count
+    source_pixels = token_center_pixels(source_grid)
+    xs = np.clip(np.rint(source_pixels[:, 0]).astype(np.int64), 0, source.intrinsics.width - 1)
+    ys = np.clip(np.rint(source_pixels[:, 1]).astype(np.int64), 0, source.intrinsics.height - 1)
+    source_depth = source.depth_m[ys, xs]
+    source_valid = valid_depth_mask(source_depth.reshape(-1, 1)).reshape(-1)
+
+    world_points = np.full((count, 3), np.nan, dtype=np.float64)
+    world_points[source_valid] = source.world_from_camera.transform_points(
+        backproject_pixels(
+            source_pixels[source_valid], source_depth[source_valid], source.intrinsics
+        )
+    )
+    target_pixels = np.full((count, 2), np.nan, dtype=np.float64)
+    target_pixels[source_valid] = source_pixels[source_valid]
+    target_indices = np.full(count, -1, dtype=np.int64)
+    target_indices[source_valid] = token_indices_for_pixels(
+        source_pixels[source_valid], target_grid
+    )
+
+    roundtrip_depth = np.full(count, np.nan, dtype=np.float64)
+    roundtrip_depth[source_valid] = _world_to_camera_points(
+        world_points[source_valid], target.world_from_camera
+    )[:, 2]
+    target_depth = np.asarray(target.depth_m, dtype=np.float64)
+    observed = target_depth[ys, xs]
+    with np.errstate(invalid="ignore"):
+        visible = (
+            source_valid
+            & (roundtrip_depth > 0.0)
+            & np.isfinite(observed)
+            & (observed > 0.0)
+            & (roundtrip_depth <= observed + target_depth_tolerance_m)
+        )
+    valid = source_valid & visible & (target_indices >= 0)
+    return TokenCorrespondence(
+        source_token_indices=np.arange(count, dtype=np.int64),
+        target_token_indices=target_indices,
+        source_pixels=source_pixels,
+        target_pixels=target_pixels,
+        world_points_m=world_points,
+        valid_mask=valid,
+    )
+
+
 def correspond_tokens(
     source: ObservationFrame,
     target: ObservationFrame,
