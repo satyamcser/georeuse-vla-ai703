@@ -1,0 +1,391 @@
+{
+  "label": "Kill-test shift capture, engineering run, not certification",
+  "run_root": "artifacts/remote/shift-capture-62gpu7-20261205T081859Z",
+  "cases": [
+    {
+      "case": "case-00-official-shift-0.0",
+      "arm": "official",
+      "shift_m": 0.0,
+      "exit_code": 0,
+      "episodes": 4,
+      "successes": 4,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "shift_events": 4,
+      "first_shifted_query_join": {
+        "primary": {
+          "calls": 4,
+          "candidates": 412,
+          "same_token_safe": 412,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": 0.0
+        },
+        "wrist": {
+          "calls": 4,
+          "candidates": 406,
+          "same_token_safe": 0,
+          "transported": 178,
+          "recompute": 228,
+          "unsafe": 406,
+          "unsafe_share": 1.0
+        }
+      },
+      "other_query_join": {
+        "primary": {
+          "calls": 44,
+          "candidates": 4931,
+          "same_token_safe": 4931,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": 0.0
+        },
+        "wrist": {
+          "calls": 44,
+          "candidates": 5036,
+          "same_token_safe": 88,
+          "transported": 1995,
+          "recompute": 2953,
+          "unsafe": 4948,
+          "unsafe_share": 0.982525814138205
+        }
+      }
+    },
+    {
+      "case": "case-01-full-shift-0.03",
+      "arm": "full",
+      "shift_m": 0.03,
+      "exit_code": 0,
+      "episodes": 4,
+      "successes": 4,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "shift_events": 4,
+      "first_shifted_query_join": {
+        "primary": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        },
+        "wrist": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        }
+      },
+      "other_query_join": {
+        "primary": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        },
+        "wrist": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        }
+      }
+    },
+    {
+      "case": "case-02-official-shift-0.03",
+      "arm": "official",
+      "shift_m": 0.03,
+      "exit_code": 0,
+      "episodes": 4,
+      "successes": 4,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "shift_events": 4,
+      "first_shifted_query_join": {
+        "primary": {
+          "calls": 4,
+          "candidates": 436,
+          "same_token_safe": 164,
+          "transported": 0,
+          "recompute": 272,
+          "unsafe": 272,
+          "unsafe_share": 0.6238532110091743
+        },
+        "wrist": {
+          "calls": 4,
+          "candidates": 406,
+          "same_token_safe": 0,
+          "transported": 178,
+          "recompute": 228,
+          "unsafe": 406,
+          "unsafe_share": 1.0
+        }
+      },
+      "other_query_join": {
+        "primary": {
+          "calls": 45,
+          "candidates": 4963,
+          "same_token_safe": 4963,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": 0.0
+        },
+        "wrist": {
+          "calls": 45,
+          "candidates": 5111,
+          "same_token_safe": 96,
+          "transported": 2068,
+          "recompute": 2947,
+          "unsafe": 5015,
+          "unsafe_share": 0.9812169829778908
+        }
+      }
+    },
+    {
+      "case": "case-03-georeuse-shift-0.03",
+      "arm": "georeuse",
+      "shift_m": 0.03,
+      "exit_code": 0,
+      "episodes": 4,
+      "successes": 4,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "shift_events": 4,
+      "first_shifted_query_join": {
+        "primary": {
+          "calls": 4,
+          "candidates": 436,
+          "same_token_safe": 164,
+          "transported": 0,
+          "recompute": 272,
+          "unsafe": 272,
+          "unsafe_share": 0.6238532110091743
+        },
+        "wrist": {
+          "calls": 4,
+          "candidates": 406,
+          "same_token_safe": 0,
+          "transported": 178,
+          "recompute": 228,
+          "unsafe": 406,
+          "unsafe_share": 1.0
+        }
+      },
+      "other_query_join": {
+        "primary": {
+          "calls": 45,
+          "candidates": 4959,
+          "same_token_safe": 4959,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": 0.0
+        },
+        "wrist": {
+          "calls": 45,
+          "candidates": 5160,
+          "same_token_safe": 112,
+          "transported": 2017,
+          "recompute": 3031,
+          "unsafe": 5048,
+          "unsafe_share": 0.9782945736434109
+        }
+      }
+    },
+    {
+      "case": "case-04-full-shift-0.05",
+      "arm": "full",
+      "shift_m": 0.05,
+      "exit_code": 0,
+      "episodes": 4,
+      "successes": 4,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "shift_events": 4,
+      "first_shifted_query_join": {
+        "primary": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        },
+        "wrist": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        }
+      },
+      "other_query_join": {
+        "primary": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        },
+        "wrist": {
+          "calls": 0,
+          "candidates": 0,
+          "same_token_safe": 0,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": null
+        }
+      }
+    },
+    {
+      "case": "case-05-official-shift-0.05",
+      "arm": "official",
+      "shift_m": 0.05,
+      "exit_code": 0,
+      "episodes": 4,
+      "successes": 4,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "shift_events": 4,
+      "first_shifted_query_join": {
+        "primary": {
+          "calls": 4,
+          "candidates": 430,
+          "same_token_safe": 150,
+          "transported": 8,
+          "recompute": 272,
+          "unsafe": 280,
+          "unsafe_share": 0.6511627906976745
+        },
+        "wrist": {
+          "calls": 4,
+          "candidates": 406,
+          "same_token_safe": 0,
+          "transported": 178,
+          "recompute": 228,
+          "unsafe": 406,
+          "unsafe_share": 1.0
+        }
+      },
+      "other_query_join": {
+        "primary": {
+          "calls": 43,
+          "candidates": 4704,
+          "same_token_safe": 4704,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": 0.0
+        },
+        "wrist": {
+          "calls": 43,
+          "candidates": 4926,
+          "same_token_safe": 46,
+          "transported": 1952,
+          "recompute": 2928,
+          "unsafe": 4880,
+          "unsafe_share": 0.9906617945594803
+        }
+      }
+    },
+    {
+      "case": "case-06-georeuse-shift-0.05",
+      "arm": "georeuse",
+      "shift_m": 0.05,
+      "exit_code": 0,
+      "episodes": 4,
+      "successes": 4,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "shift_events": 4,
+      "first_shifted_query_join": {
+        "primary": {
+          "calls": 4,
+          "candidates": 430,
+          "same_token_safe": 150,
+          "transported": 8,
+          "recompute": 272,
+          "unsafe": 280,
+          "unsafe_share": 0.6511627906976745
+        },
+        "wrist": {
+          "calls": 4,
+          "candidates": 406,
+          "same_token_safe": 0,
+          "transported": 178,
+          "recompute": 228,
+          "unsafe": 406,
+          "unsafe_share": 1.0
+        }
+      },
+      "other_query_join": {
+        "primary": {
+          "calls": 44,
+          "candidates": 4784,
+          "same_token_safe": 4784,
+          "transported": 0,
+          "recompute": 0,
+          "unsafe": 0,
+          "unsafe_share": 0.0
+        },
+        "wrist": {
+          "calls": 44,
+          "candidates": 5056,
+          "same_token_safe": 43,
+          "transported": 2005,
+          "recompute": 3008,
+          "unsafe": 5013,
+          "unsafe_share": 0.991495253164557
+        }
+      }
+    }
+  ]
+}

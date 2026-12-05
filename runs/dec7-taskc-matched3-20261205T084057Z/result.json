@@ -1,0 +1,658 @@
+{
+  "label": "Engineering run under host load, not certification",
+  "run_root": "artifacts/remote/taskc-matched3-62gpu7-20261205T080931Z",
+  "waiver": "Owner message 2026-12-05T07:58:27Z: \"Launch Task C on .62 GPU7 now, waive the load rule and gates 4/6/8.\"\nWaived: 1-minute host load <= 75% of cores; Stage 1 engineering gates 4, 6, 8.\nStill enforced per case: GPU UUID, no compute occupants, util <= 5%, free >= 37000 MiB.\nLabel: engineering run under host load, not certification.\n",
+  "cpu_cores": 64,
+  "host_load1": {
+    "samples": 60,
+    "mean": 87.06166666666667,
+    "max": 88.01
+  },
+  "arms": {
+    "full": {
+      "cases": 6,
+      "episodes": 24,
+      "successes": 24,
+      "warmed_queries": 252,
+      "mean_ms": 163.12969046428572,
+      "p50_ms": 161.923726,
+      "p95_ms": 174.78184480000002,
+      "mean_of_case_means_ms": 163.12969046428572,
+      "peak_allocated_gib_max": 16.668497562408447
+    },
+    "official": {
+      "cases": 6,
+      "episodes": 24,
+      "successes": 24,
+      "warmed_queries": 252,
+      "mean_ms": 159.82512868253968,
+      "p50_ms": 154.405958,
+      "p95_ms": 178.59875775,
+      "mean_of_case_means_ms": 159.82512868253968,
+      "peak_allocated_gib_max": 16.114639282226562
+    },
+    "georeuse": {
+      "cases": 6,
+      "episodes": 24,
+      "successes": 24,
+      "warmed_queries": 258,
+      "mean_ms": 172.47190914728682,
+      "p50_ms": 166.3634235,
+      "p95_ms": 191.01812909999998,
+      "mean_of_case_means_ms": 172.47190914728682,
+      "peak_allocated_gib_max": 16.114639282226562
+    }
+  },
+  "paired_block_deltas": {
+    "georeuse_minus_official": {
+      "blocks": 6,
+      "deltas_ms": [
+        17.96190045957917,
+        10.685016719822812,
+        31.53538648062016,
+        -6.865006016057578,
+        11.133737388150621,
+        11.429647756367643
+      ],
+      "mean_ms": 12.646780464747138,
+      "median_ms": 11.281692572259132,
+      "min_ms": -6.865006016057578,
+      "max_ms": 31.53538648062016,
+      "blocks_negative": 1
+    },
+    "official_minus_full": {
+      "blocks": 6,
+      "deltas_ms": [
+        -8.257062976190468,
+        -8.291772047619048,
+        -7.249584880952369,
+        11.799269976190487,
+        -1.8534064047619268,
+        -5.974814357142833
+      ],
+      "mean_ms": -3.304561781746026,
+      "median_ms": -6.612199619047601,
+      "min_ms": -8.291772047619048,
+      "max_ms": 11.799269976190487,
+      "blocks_negative": 5
+    },
+    "georeuse_minus_full": {
+      "blocks": 6,
+      "deltas_ms": [
+        9.704837483388701,
+        2.393244672203764,
+        24.285801599667792,
+        4.93426396013291,
+        9.280330983388694,
+        5.45483339922481
+      ],
+      "mean_ms": 9.342218683001112,
+      "median_ms": 7.367582191306752,
+      "min_ms": 2.393244672203764,
+      "max_ms": 24.285801599667792,
+      "blocks_negative": 0
+    }
+  },
+  "cases": [
+    {
+      "case": "case-00-r1-full-seed-7",
+      "index": 0,
+      "repeat": 1,
+      "arm": "full",
+      "seed": 7,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 162.33219521428572,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:11:42Z",
+      "ended_at": "2026-12-05T08:14:59Z",
+      "cpu_load_before": [
+        "87.43",
+        "86.72",
+        "85.93"
+      ],
+      "peak_allocated_gib": 16.668497562408447,
+      "peak_reserved_gib": 16.888671875,
+      "load1_during": {
+        "n": 7,
+        "mean": 87.30857142857143,
+        "max": 87.67
+      }
+    },
+    {
+      "case": "case-01-r1-official-seed-7",
+      "index": 1,
+      "repeat": 1,
+      "arm": "official",
+      "seed": 7,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 154.07513223809525,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:15:04Z",
+      "ended_at": "2026-12-05T08:16:28Z",
+      "cpu_load_before": [
+        "87.66",
+        "87.03",
+        "86.20"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.44921875,
+      "load1_during": {
+        "n": 3,
+        "mean": 87.15666666666667,
+        "max": 87.66
+      }
+    },
+    {
+      "case": "case-02-r1-georeuse-seed-7",
+      "index": 2,
+      "repeat": 1,
+      "arm": "georeuse",
+      "seed": 7,
+      "queries": 52,
+      "warmed_queries": 43,
+      "warmed_mean_ms": 172.03703269767442,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:16:33Z",
+      "ended_at": "2026-12-05T08:18:00Z",
+      "cpu_load_before": [
+        "86.65",
+        "86.90",
+        "86.23"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.5,
+      "load1_during": {
+        "n": 2,
+        "mean": 86.845,
+        "max": 87.04
+      }
+    },
+    {
+      "case": "case-03-r1-official-seed-11",
+      "index": 3,
+      "repeat": 1,
+      "arm": "official",
+      "seed": 11,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 154.27243504761904,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:18:06Z",
+      "ended_at": "2026-12-05T08:19:28Z",
+      "cpu_load_before": [
+        "87.29",
+        "87.01",
+        "86.33"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.44921875,
+      "load1_during": {
+        "n": 2,
+        "mean": 87.515,
+        "max": 87.64
+      }
+    },
+    {
+      "case": "case-04-r1-georeuse-seed-11",
+      "index": 4,
+      "repeat": 1,
+      "arm": "georeuse",
+      "seed": 11,
+      "queries": 52,
+      "warmed_queries": 43,
+      "warmed_mean_ms": 164.95745176744185,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:19:33Z",
+      "ended_at": "2026-12-05T08:21:09Z",
+      "cpu_load_before": [
+        "86.45",
+        "86.93",
+        "86.38"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.5,
+      "load1_during": {
+        "n": 4,
+        "mean": 86.7925,
+        "max": 87.16
+      }
+    },
+    {
+      "case": "case-05-r1-full-seed-11",
+      "index": 5,
+      "repeat": 1,
+      "arm": "full",
+      "seed": 11,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 162.5642070952381,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:21:14Z",
+      "ended_at": "2026-12-05T08:22:41Z",
+      "cpu_load_before": [
+        "87.08",
+        "86.98",
+        "86.45"
+      ],
+      "peak_allocated_gib": 16.668497562408447,
+      "peak_reserved_gib": 16.888671875,
+      "load1_during": {
+        "n": 3,
+        "mean": 87.16,
+        "max": 87.69
+      }
+    },
+    {
+      "case": "case-06-r1-georeuse-seed-13",
+      "index": 6,
+      "repeat": 1,
+      "arm": "georeuse",
+      "seed": 13,
+      "queries": 52,
+      "warmed_queries": 43,
+      "warmed_mean_ms": 185.7889288139535,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:22:46Z",
+      "ended_at": "2026-12-05T08:24:17Z",
+      "cpu_load_before": [
+        "87.48",
+        "87.11",
+        "86.55"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.5,
+      "load1_during": {
+        "n": 3,
+        "mean": 86.79666666666667,
+        "max": 87.12
+      }
+    },
+    {
+      "case": "case-07-r1-full-seed-13",
+      "index": 7,
+      "repeat": 1,
+      "arm": "full",
+      "seed": 13,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 161.5031272142857,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:24:18Z",
+      "ended_at": "2026-12-05T08:25:38Z",
+      "cpu_load_before": [
+        "86.74",
+        "86.93",
+        "86.54"
+      ],
+      "peak_allocated_gib": 16.668497562408447,
+      "peak_reserved_gib": 16.888671875,
+      "load1_during": {
+        "n": 2,
+        "mean": 87.105,
+        "max": 87.31
+      }
+    },
+    {
+      "case": "case-08-r1-official-seed-13",
+      "index": 8,
+      "repeat": 1,
+      "arm": "official",
+      "seed": 13,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 154.25354233333334,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:25:38Z",
+      "ended_at": "2026-12-05T08:26:57Z",
+      "cpu_load_before": [
+        "86.58",
+        "86.92",
+        "86.57"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.44921875,
+      "load1_during": {
+        "n": 3,
+        "mean": 87.01666666666667,
+        "max": 87.25
+      }
+    },
+    {
+      "case": "case-09-r2-georeuse-seed-7",
+      "index": 9,
+      "repeat": 2,
+      "arm": "georeuse",
+      "seed": 7,
+      "queries": 52,
+      "warmed_queries": 43,
+      "warmed_mean_ms": 166.3751996744186,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:27:03Z",
+      "ended_at": "2026-12-05T08:28:26Z",
+      "cpu_load_before": [
+        "86.79",
+        "86.97",
+        "86.62"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.5,
+      "load1_during": {
+        "n": 3,
+        "mean": 87.18333333333334,
+        "max": 87.58
+      }
+    },
+    {
+      "case": "case-10-r2-official-seed-7",
+      "index": 10,
+      "repeat": 2,
+      "arm": "official",
+      "seed": 7,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 173.2402056904762,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:28:27Z",
+      "ended_at": "2026-12-05T08:29:47Z",
+      "cpu_load_before": [
+        "86.65",
+        "86.99",
+        "86.67"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.44921875,
+      "load1_during": {
+        "n": 2,
+        "mean": 87.47999999999999,
+        "max": 87.8
+      }
+    },
+    {
+      "case": "case-11-r2-full-seed-7",
+      "index": 11,
+      "repeat": 2,
+      "arm": "full",
+      "seed": 7,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 161.4409357142857,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:29:52Z",
+      "ended_at": "2026-12-05T08:31:18Z",
+      "cpu_load_before": [
+        "86.86",
+        "87.06",
+        "86.73"
+      ],
+      "peak_allocated_gib": 16.668497562408447,
+      "peak_reserved_gib": 16.888671875,
+      "load1_during": {
+        "n": 2,
+        "mean": 86.995,
+        "max": 87.25
+      }
+    },
+    {
+      "case": "case-12-r2-full-seed-11",
+      "index": 12,
+      "repeat": 2,
+      "arm": "full",
+      "seed": 11,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 171.08797871428573,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:31:19Z",
+      "ended_at": "2026-12-05T08:32:47Z",
+      "cpu_load_before": [
+        "86.20",
+        "86.89",
+        "86.70"
+      ],
+      "peak_allocated_gib": 16.668497562408447,
+      "peak_reserved_gib": 16.888671875,
+      "load1_during": {
+        "n": 3,
+        "mean": 86.81666666666666,
+        "max": 87.4
+      }
+    },
+    {
+      "case": "case-13-r2-georeuse-seed-11",
+      "index": 13,
+      "repeat": 2,
+      "arm": "georeuse",
+      "seed": 11,
+      "queries": 52,
+      "warmed_queries": 43,
+      "warmed_mean_ms": 180.36830969767442,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:32:53Z",
+      "ended_at": "2026-12-05T08:34:24Z",
+      "cpu_load_before": [
+        "86.55",
+        "86.92",
+        "86.74"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.5,
+      "load1_during": {
+        "n": 3,
+        "mean": 87.02666666666667,
+        "max": 87.23
+      }
+    },
+    {
+      "case": "case-14-r2-official-seed-11",
+      "index": 14,
+      "repeat": 2,
+      "arm": "official",
+      "seed": 11,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 169.2345723095238,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:34:25Z",
+      "ended_at": "2026-12-05T08:35:55Z",
+      "cpu_load_before": [
+        "87.58",
+        "87.15",
+        "86.84"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.44921875,
+      "load1_during": {
+        "n": 3,
+        "mean": 86.85000000000001,
+        "max": 87.73
+      }
+    },
+    {
+      "case": "case-15-r2-official-seed-13",
+      "index": 15,
+      "repeat": 2,
+      "arm": "official",
+      "seed": 13,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 153.8748844761905,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:35:55Z",
+      "ended_at": "2026-12-05T08:37:20Z",
+      "cpu_load_before": [
+        "86.58",
+        "86.89",
+        "86.78"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.44921875,
+      "load1_during": {
+        "n": 3,
+        "mean": 86.56,
+        "max": 86.88
+      }
+    },
+    {
+      "case": "case-16-r2-full-seed-13",
+      "index": 16,
+      "repeat": 2,
+      "arm": "full",
+      "seed": 13,
+      "queries": 51,
+      "warmed_queries": 42,
+      "warmed_mean_ms": 159.84969883333332,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:37:25Z",
+      "ended_at": "2026-12-05T08:38:46Z",
+      "cpu_load_before": [
+        "86.57",
+        "86.79",
+        "86.75"
+      ],
+      "peak_allocated_gib": 16.668497562408447,
+      "peak_reserved_gib": 16.888671875,
+      "load1_during": {
+        "n": 3,
+        "mean": 87.49666666666667,
+        "max": 88.01
+      }
+    },
+    {
+      "case": "case-17-r2-georeuse-seed-13",
+      "index": 17,
+      "repeat": 2,
+      "arm": "georeuse",
+      "seed": 13,
+      "queries": 52,
+      "warmed_queries": 43,
+      "warmed_mean_ms": 165.30453223255813,
+      "episode_success": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "exit_code": 0,
+      "started_at": "2026-12-05T08:38:52Z",
+      "ended_at": "2026-12-05T08:40:17Z",
+      "cpu_load_before": [
+        "87.60",
+        "87.09",
+        "86.86"
+      ],
+      "peak_allocated_gib": 16.114639282226562,
+      "peak_reserved_gib": 16.5,
+      "load1_during": {
+        "n": 3,
+        "mean": 87.02666666666667,
+        "max": 87.37
+      }
+    }
+  ],
+  "warmup_rule": "Exclude first 3 process queries and first 2 queries of each task.",
+  "not_recorded": "Per-query reuse/move counts: production trace mode (trace detail none) was used to keep timing comparable with the 3 Oct profile."
+}
