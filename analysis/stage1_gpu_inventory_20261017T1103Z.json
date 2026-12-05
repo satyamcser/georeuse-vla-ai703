@@ -1,0 +1,96 @@
+{
+  "checked_at_utc": "2026-10-17T11:03:01Z",
+  "mode": "fresh read-only seven-host inventory before initialization witness",
+  "excluded_hosts": [
+    "143.248.201.66"
+  ],
+  "hosts": {
+    "143.248.201.81": {
+      "hostname": "user-System-Product-Name-81",
+      "project_writable": true,
+      "cpu_cores": 36,
+      "load1": 5.75,
+      "omp_num_threads_unset": true,
+      "eligible_idle_gpus": [
+        {
+          "index": 0,
+          "uuid": "GPU-0e46d149-8a00-bc4c-26a6-2a0dae28eb68",
+          "name": "NVIDIA GeForce RTX 3090",
+          "free_mib": 24091,
+          "utilization_percent": 0,
+          "compute_pids": []
+        },
+        {
+          "index": 1,
+          "uuid": "GPU-6d4b2ffe-0f79-57aa-7fc8-c8b0de03ff5c",
+          "name": "NVIDIA GeForce RTX 3090",
+          "free_mib": 24112,
+          "utilization_percent": 0,
+          "compute_pids": []
+        }
+      ]
+    },
+    "143.248.201.79": {
+      "hostname": "user-System-Product-Name",
+      "project_writable": true,
+      "cpu_cores": 36,
+      "load1": 9.46,
+      "omp_num_threads_unset": true,
+      "eligible_idle_gpu_indices": [1, 3]
+    },
+    "143.248.201.68": {
+      "hostname": "user-desktop",
+      "project_writable": true,
+      "cpu_cores": 64,
+      "load1": 0.08,
+      "omp_num_threads_unset": true,
+      "eligible_idle_gpu_indices": [0, 1, 2, 3]
+    },
+    "143.248.201.80": {
+      "hostname": "user-System-Product-Name",
+      "project_writable": true,
+      "cpu_cores": 36,
+      "load1": 10.25,
+      "omp_num_threads_unset": true,
+      "eligible_idle_gpu_indices": [],
+      "reason": "all GPUs occupied and below memory threshold"
+    },
+    "143.248.201.82": {
+      "hostname": "user-ESC4000A-E11",
+      "project_writable": true,
+      "cpu_cores": 32,
+      "load1": 9.59,
+      "omp_num_threads_unset": true,
+      "eligible_idle_gpu_indices": [],
+      "reason": "all A5000 GPUs occupied"
+    },
+    "143.248.201.28": {
+      "hostname": "user-ESC8000A-E11",
+      "project_writable": true,
+      "cpu_cores": 64,
+      "load1": 42.66,
+      "omp_num_threads_unset": true,
+      "eligible_idle_gpu_indices": [],
+      "reason": "every memory-eligible A6000 had compute occupants"
+    },
+    "143.248.201.62": {
+      "hostname": "user-ESC8000A-E11",
+      "project_writable": true,
+      "cpu_cores": 64,
+      "load1": 66.29,
+      "omp_num_threads_unset": true,
+      "eligible_idle_gpu_indices": [],
+      "reason": "CPU load exceeds 75 percent and all devices have compute occupants"
+    }
+  },
+  "selected": {
+    "host": "143.248.201.81",
+    "hostname": "user-System-Product-Name-81",
+    "physical_gpu": 0,
+    "uuid": "GPU-0e46d149-8a00-bc4c-26a6-2a0dae28eb68",
+    "name": "NVIDIA GeForce RTX 3090",
+    "minimum_free_mib": 23000
+  },
+  "own_stage1_processes_observed": [],
+  "evidence_valid": true
+}

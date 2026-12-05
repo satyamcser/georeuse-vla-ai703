@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="36" time="13.032" timestamp="2026-10-04T16:14:47.053910+09:00" hostname="user-System-Product-Name-81"><testcase classname="tests.test_isolated_decoder_reference" name="test_full_fresh_matches_native_layers_no_top_forward_cuda_or_counter_mutation[eager]" time="0.101" /><testcase classname="tests.test_isolated_decoder_reference" name="test_full_fresh_matches_native_layers_no_top_forward_cuda_or_counter_mutation[sdpa]" time="0.034" /><testcase classname="tests.test_isolated_decoder_reference" name="test_conditioned_actual_layer_equivalence_cache_storage_and_old_slots[eager]" time="0.027" /><testcase classname="tests.test_isolated_decoder_reference" name="test_conditioned_actual_layer_equivalence_cache_storage_and_old_slots[sdpa]" time="0.025"><failure message="ValueError: Explicit actual mask required for conditioned non-flash reference">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+
+    def test_conditioned_actual_layer_equivalence_cache_storage_and_old_slots(model):
+        reference = IsolatedDecoderReference(model)
+        fresh = reference.full_fresh_prefix(torch.randn(1, 8, 16), torch.ones(1, 8))
+        old_cache = fresh["cache"]
+        before = [(k.clone(), v.clone()) for k, v in old_cache]
+        identities = [(k, v) for k, v in old_cache]
+        seen = old_cache._seen_tokens
+        positions, hidden = torch.tensor([0, 2, 5, 7]), torch.randn(1, 4, 16)
+        mask = mask_for(model, hidden, positions, 8)
+        expected_cache = DynamicCache.from_legacy_cache(
+            tuple((k.clone(), v.clone()) for k, v in old_cache)
+        )
+        expected = model.layers[2](
+            hidden,
+            attention_mask=mask,
+            position_ids=positions.unsqueeze(0),
+            past_key_value=expected_cache,
+            output_attentions=True,
+            use_cache=True,
+            cache_position=positions,
+        )[0]
+&gt;       result = reference.cache_conditioned_layer(2, hidden, positions, mask, old_cache)
+
+tests/test_isolated_decoder_reference.py:132: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f9487f4cdf0&gt;
+layer = 2
+hidden_states = tensor([[[-1.2056,  1.9046, -1.8726, -1.4194,  0.6823, -0.7780, -0.0795,
+          -0.2081,  0.0891,  1.0448,  0.0299,....6579,  0.1552,
+           1.4257,  1.2683, -0.2006, -0.5848, -0.4102, -0.4385, -0.6657,
+           1.1669,  2.3553]]])
+cache_position = tensor([0, 2, 5, 7]), causal_mask = None
+old_cache = DynamicCache()
+
+    def cache_conditioned_layer(self, layer, hidden_states, cache_position, causal_mask, old_cache):
+        import torch
+    
+        hidden = self._inputs(hidden_states)
+        if layer != self.boundary_layer:
+            raise ValueError("Conditioned reference currently supports first pruning layer only")
+        cache = self._clone_cache(old_cache)
+        length = cache.key_cache[layer].shape[2]
+        if (
+            cache_position.ndim != 1
+            or cache_position.dtype != torch.long
+            or cache_position.device != hidden.device
+            or cache_position.numel() != hidden.shape[1]
+            or not torch.all(cache_position[1:] &gt; cache_position[:-1])
+            or cache_position.min() &lt; 0
+            or cache_position.max() &gt;= length
+        ):
+            raise ValueError("Expected sorted unique actual physical overwrite positions")
+        if causal_mask is not None and (
+            causal_mask.shape != (1, 1, hidden.shape[1], length)
+            or causal_mask.device != hidden.device
+            or causal_mask.dtype != hidden.dtype
+        ):
+            raise ValueError("Expected actual forwarded causal mask shape/device/dtype")
+        if causal_mask is None and self.config._attn_implementation != "flash_attention_2":
+&gt;           raise ValueError("Explicit actual mask required for conditioned non-flash reference")
+E           ValueError: Explicit actual mask required for conditioned non-flash reference
+
+georeuse/experiments/isolated_decoder_reference.py:299: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[eager-instance]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[eager-registered]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[eager-cache]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[sdpa-instance]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[sdpa-registered]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[sdpa-cache]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-training]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-checkpoint]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-pruning]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-rope]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-static]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-training]" time="0.008" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-checkpoint]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-pruning]" time="0.009" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-rope]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-static]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions0]" time="0.022" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions1]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions2]" time="0.034" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions3]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions4]" time="0.024" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions0]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions1]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions2]" time="0.024" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions3]" time="0.024" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions4]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_failure_private_mutations_and_rng_restored_no_original_state_change[eager]" time="0.021" /><testcase classname="tests.test_isolated_decoder_reference" name="test_failure_private_mutations_and_rng_restored_no_original_state_change[sdpa]" time="0.021" /><testcase classname="tests.test_isolated_decoder_reference" name="test_invalid_inputs_masks_cache_shapes_and_late_global_hook[eager]" time="0.032" /><testcase classname="tests.test_isolated_decoder_reference" name="test_invalid_inputs_masks_cache_shapes_and_late_global_hook[sdpa]" time="0.031" /><testcase classname="tests.test_isolated_decoder_reference" name="test_global_hook_rejected_and_forward_values_never_mutated[eager]" time="0.033" /><testcase classname="tests.test_isolated_decoder_reference" name="test_global_hook_rejected_and_forward_values_never_mutated[sdpa]" time="0.022" /></testsuite></testsuites>

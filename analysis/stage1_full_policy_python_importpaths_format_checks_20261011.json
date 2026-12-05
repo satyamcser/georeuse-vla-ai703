@@ -1,0 +1,27 @@
+{
+  "initial_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n  --> analysis/stage1_full_policy_python_connection.py:50:9\n   |\n49 |     search = [Path(path) for path in book[\"import_paths\"]]\n   -     if (not search or upstream_path not in search or any(\n   -         path.resolve() != path or not path.is_relative_to(REMOTE) or not path.is_dir()\n   -         for path in search\n   -     )):\n50 +     if (\n51 +         not search\n52 +         or upstream_path not in search\n53 +         or any(\n54 +             path.resolve() != path or not path.is_relative_to(REMOTE) or not path.is_dir()\n55 +             for path in search\n56 +         )\n57 +     ):\n58 |         raise ValueError(\"Independent original project import paths required\")\n   |\n\n1 file would be reformatted, 4 files already formatted\n",
+    "stderr": ""
+  },
+  "format_applied": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 4 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "final_format": {
+    "returncode": 0,
+    "stdout": "5 files already formatted\n",
+    "stderr": ""
+  }
+}

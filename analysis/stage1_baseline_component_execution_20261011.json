@@ -1,0 +1,22 @@
+{
+  "scope": "tiny bounded two-component CPU checkpoint references, no model/forward/GPU",
+  "expected_seconds_upper_estimate": 90,
+  "timeout_seconds": 150,
+  "planned_component_count": 2,
+  "planned_checkpoint_file_bytes": 369517930,
+  "full_content_hashes_before_after": true,
+  "prelaunch_pins": {
+    "analysis/stage1_baseline_component_references.py": "d0e4aea2829ff132a3a48d8146e1af3f486b4dbbf88c8a58774740251d939e5f",
+    "analysis/stage1_baseline_component_runtime_discovery_20261011.json": "6832a3416d51ce9313e0d193c155e07a738cfc4af16f2eac55062a1d06ac5c5c",
+    "analysis/stage1_baseline_checkpoint_copy_plan_20261010.json": "e3944001e6169c7634736266d841877e1cb0272d65de50ef90af95204d1b6ae3",
+    "analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec"
+  },
+  "started_utc": "2026-10-10T21:47:17.079659+00:00",
+  "gpu_launches": 0,
+  "returncode": 0,
+  "stdout": "{\"action_head--150000_checkpoint.pt\": 16, \"proprio_projector--150000_checkpoint.pt\": 4}\n",
+  "stderr": "",
+  "seconds": 7.434547970973654,
+  "finished_utc": "2026-10-10T21:47:24.514250+00:00",
+  "prelaunch_pins_unchanged": true
+}

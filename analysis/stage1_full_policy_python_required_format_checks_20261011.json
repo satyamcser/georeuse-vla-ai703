@@ -1,0 +1,27 @@
+{
+  "initial_lint": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (104 > 100)\n   --> georeuse/experiments/baseline_python_reference.py:341:101\n    |\n339 |             if any(name in data for name in\n340 |                    (\"forward\", \"predict_action\", \"__call__\", \"get_intermediate_layers\")):\n341 |                 raise ValueError(\"Instance-installed Python methods need independent factory reference\")\n    |                                                                                                     ^^^^\n342 |             children = data.get(\"_modules\", {})\n343 |             if type(children) not in (dict, OrderedDict):\n    |\n\nFound 1 error.\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n   --> georeuse/experiments/baseline_python_reference.py:339:20\n    |\n338 |             data = _raw(value)\n    -             if any(name in data for name in\n    -                    (\"forward\", \"predict_action\", \"__call__\", \"get_intermediate_layers\")):\n    -                 raise ValueError(\"Instance-installed Python methods need independent factory reference\")\n339 +             if any(\n340 +                 name in data\n341 +                 for name in (\"forward\", \"predict_action\", \"__call__\", \"get_intermediate_layers\")\n342 +             ):\n343 +                 raise ValueError(\n344 +                     \"Instance-installed Python methods need independent factory reference\"\n345 +                 )\n346 |             children = data.get(\"_modules\", {})\n    |\n\n1 file would be reformatted, 4 files already formatted\n",
+    "stderr": ""
+  },
+  "format_applied": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 4 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "final_format": {
+    "returncode": 0,
+    "stdout": "5 files already formatted\n",
+    "stderr": ""
+  }
+}

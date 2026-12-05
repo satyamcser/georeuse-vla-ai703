@@ -1,0 +1,159 @@
+{
+  "rows": [
+    {
+      "label": "Initial instrumented",
+      "trace_mode": "instrumented",
+      "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+      "warmed_mean_ms": {
+        "official": 214.53931395348837,
+        "georeuse": 227.72282229069768
+      },
+      "successes": {
+        "official": 24,
+        "georeuse": 24
+      },
+      "episodes_per_condition": 24,
+      "matched_overhead_ms": 13.069043428002557,
+      "descriptive_seed_interval_ms": [
+        11.489672128101077,
+        15.644640767982011
+      ],
+      "report": "/home/satyam/Documents/AI.703/analysis/stage1-official-georeuse-paired-20261003-host80-gpu0-min23g_report.json",
+      "report_sha256": "c487df4c568e8d8fc06869a4a85fd076ee03d082fc8ed23248e3086932a2015d"
+    },
+    {
+      "label": "Selection optimization",
+      "trace_mode": "instrumented",
+      "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+      "warmed_mean_ms": {
+        "official": 215.0330550116279,
+        "georeuse": 225.24206822868217
+      },
+      "successes": {
+        "official": 24,
+        "georeuse": 24
+      },
+      "episodes_per_condition": 24,
+      "matched_overhead_ms": 10.033813748421723,
+      "descriptive_seed_interval_ms": [
+        8.70424081836913,
+        11.087029398591
+      ],
+      "report": "/home/satyam/Documents/AI.703/analysis/stage1-official-georeuse-paired-20261003-host80-gpu0-min23g-selection-opt_report.json",
+      "report_sha256": "4cd9f238ef21e70c86fa5b643a71669fdc0f13258dee9d848bfe6d86877c29ee"
+    },
+    {
+      "label": "Production baseline",
+      "trace_mode": "production",
+      "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+      "warmed_mean_ms": {
+        "official": 213.98981358139534,
+        "georeuse": 222.4523283372093
+      },
+      "successes": {
+        "official": 24,
+        "georeuse": 24
+      },
+      "episodes_per_condition": 24,
+      "matched_overhead_ms": 8.569955622391491,
+      "descriptive_seed_interval_ms": [
+        7.841173145947792,
+        9.127900567526211
+      ],
+      "report": "/home/satyam/Documents/AI.703/analysis/stage1-official-georeuse-paired-20261003-host80-gpu0-min23g-production-notrace_report.json",
+      "report_sha256": "a1f42c92e9f1b74c9cfd05fe668c9d641c5078249877ecac49859ec005b8b0de"
+    },
+    {
+      "label": "KV copies / mapping",
+      "trace_mode": "production",
+      "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+      "warmed_mean_ms": {
+        "official": 213.9564023875969,
+        "georeuse": 220.39987159302325
+      },
+      "successes": {
+        "official": 24,
+        "georeuse": 24
+      },
+      "episodes_per_condition": 24,
+      "matched_overhead_ms": 6.486552575004848,
+      "descriptive_seed_interval_ms": [
+        5.912830462350136,
+        7.4164694378954295
+      ],
+      "report": "/home/satyam/Documents/AI.703/analysis/stage1-paired-20261003-host80-gpu0-kv-copy-selection-opt_report.json",
+      "report_sha256": "eff98771f6273a493b306560506e29c8a3379b402378738cd2b6509d36b79ff2"
+    },
+    {
+      "label": "Scalar finite checks",
+      "trace_mode": "production",
+      "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+      "warmed_mean_ms": {
+        "official": 211.03646075968993,
+        "georeuse": 215.99060449612404
+      },
+      "successes": {
+        "official": 24,
+        "georeuse": 24
+      },
+      "episodes_per_condition": 24,
+      "matched_overhead_ms": 4.670660026046868,
+      "descriptive_seed_interval_ms": [
+        4.022168893679243,
+        5.8593106602459955
+      ],
+      "report": "/home/satyam/Documents/AI.703/analysis/stage1-paired-20261003-host80-gpu0-scalar-finite-opt_report.json",
+      "report_sha256": "20ae26d1333f51817b18563c32614cddfe84a345374c6b09851fb92ce5538c1e"
+    },
+    {
+      "label": "Private depth buffer",
+      "trace_mode": "production",
+      "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+      "warmed_mean_ms": {
+        "official": 210.8561302248062,
+        "georeuse": 214.377431372093
+      },
+      "successes": {
+        "official": 24,
+        "georeuse": 24
+      },
+      "episodes_per_condition": 24,
+      "matched_overhead_ms": 3.521481897696058,
+      "descriptive_seed_interval_ms": [
+        1.427138211007751,
+        5.823625842418011
+      ],
+      "report": "/home/satyam/Documents/AI.703/analysis/stage1-paired-20261003-host80-gpu0-private-depth-buffer_report.json",
+      "report_sha256": "9b8721ede8852d4cf1bc9ffdd637401e578a2b53cd5e7d10f4911313427ff33a"
+    },
+    {
+      "label": "SE3 finite validation",
+      "trace_mode": "production",
+      "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+      "warmed_mean_ms": {
+        "official": 211.39792615503876,
+        "georeuse": 214.446823875969
+      },
+      "successes": {
+        "official": 24,
+        "georeuse": 24
+      },
+      "episodes_per_condition": 24,
+      "matched_overhead_ms": 3.314002722777225,
+      "descriptive_seed_interval_ms": [
+        2.9770190286276303,
+        3.9381254528180136
+      ],
+      "report": "/home/satyam/Documents/AI.703/analysis/stage1-paired-20261003-host80-gpu0-se3-finite-validation_report.json",
+      "report_sha256": "2ed89f08b211b567fde45fd14d632643e96d737f598ced79725addd02e7e03f3"
+    }
+  ],
+  "limitations": [
+    "Sequential profiles are descriptive, not isolated causal ablations.",
+    "Instrumented and production trace modes are distinct conditions.",
+    "Only three seed blocks; intervals descriptive, not significance claims.",
+    "Deterministic timing repeats are not independent quality trials.",
+    "Matched episode overhead differs from the difference of query-weighted means.",
+    "Positive end-to-end speedup and the full research program remain outstanding."
+  ]
+}

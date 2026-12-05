@@ -1,0 +1,13 @@
+test_authorized_path_mapping (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+test_config_mismatch (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+test_duplicate_or_missing_raw_outcome (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+test_duplicate_tasks_or_zero_trials (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+test_input_not_modified (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+test_mismatch_fail_closed (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+test_paths_outside_project_rejected (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+test_raw_failure_preserved_and_protocol_unknown (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

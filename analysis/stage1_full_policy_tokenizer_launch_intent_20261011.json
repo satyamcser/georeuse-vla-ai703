@@ -1,0 +1,22 @@
+{
+  "scope": "actual tokenizer/checkpoint CPU state association only; no full policy or GPU",
+  "planned_tokenizer_objects": 1,
+  "planned_reads": 2,
+  "expected_upper_planning_seconds": 90,
+  "timeout_seconds": 240,
+  "started_utc": "2026-10-11T00:16:49.247269+00:00",
+  "host": "user-System-Product-Name-81",
+  "physical_gpu": null,
+  "source_pins": {
+    "analysis/stage1_baseline_tokenizer_state_probe.py": "510783e556e6f89954a351bb349846bda1a5945898ece8325d95f87c834a50c0",
+    "georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "analysis/stage1_full_policy_tokenizer_sources_20261011.json": "488359d89e6b68209bbe079ed8b69e987f17fbf7f085ba07f570e451030ddc4c",
+    "analysis/stage1_baseline_prismatic_provider_sources_20261011.json": "0dc6de149686a27b91a94f76e5d6512d5c7b2550e2f54a050432a319ca067dbb",
+    "analysis/stage1_baseline_checkpoint_copy_plan_20261010.json": "e3944001e6169c7634736266d841877e1cb0272d65de50ef90af95204d1b6ae3"
+  },
+  "gpu_launches": 0,
+  "private_staging": false,
+  "owned_runner_pid": 2305590,
+  "owned_wrapper_pid": 2305585,
+  "expected_exit_by_utc": "2026-10-11T00:20:49.247269+00:00"
+}

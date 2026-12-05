@@ -1,0 +1,33 @@
+{
+  "record_count": 18,
+  "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-vla-cache-attention-trace/with-cache-tasks-0-trials-1-seed-7-20260929Tstage1",
+  "streams": {
+    "primary": {
+      "call_count": 9,
+      "max_remaining_over_static_rate": 0.6666666666666666,
+      "max_remaining_patch_count": 100,
+      "mean_overlap_count": 60.888888888888886,
+      "mean_overlap_over_static_rate": 0.4059259259259259,
+      "mean_remaining_over_static_rate": 0.5940740740740741,
+      "mean_remaining_patch_count": 89.11111111111111,
+      "mean_static_patch_count": 150.0,
+      "mean_top_attention_count": 100.0,
+      "min_remaining_over_static_rate": 0.52,
+      "min_remaining_patch_count": 78
+    },
+    "wrist": {
+      "call_count": 9,
+      "max_remaining_over_static_rate": 0.74,
+      "max_remaining_patch_count": 111,
+      "mean_overlap_count": 55.55555555555556,
+      "mean_overlap_over_static_rate": 0.3703703703703704,
+      "mean_remaining_over_static_rate": 0.6296296296296295,
+      "mean_remaining_patch_count": 94.44444444444444,
+      "mean_static_patch_count": 150.0,
+      "mean_top_attention_count": 100.0,
+      "min_remaining_over_static_rate": 0.5666666666666667,
+      "min_remaining_patch_count": 85
+    }
+  },
+  "trace_jsonl": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-vla-cache-attention-trace/with-cache-tasks-0-trials-1-seed-7-20260929Tstage1/vla_cache_selection_trace.jsonl"
+}

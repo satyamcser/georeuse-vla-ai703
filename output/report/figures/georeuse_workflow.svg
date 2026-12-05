@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#1f2937"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#1f2937"/>
+    </marker>
+    <style>
+      .title{font-family:Arial,sans-serif;font-size:23px;font-weight:700;fill:#000}
+      .step{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#000}
+      .body{font-family:Arial,sans-serif;font-size:16px;fill:#000}
+      .small{font-family:Arial,sans-serif;font-size:14px;fill:#000}
+      .box{stroke:#1f2937;stroke-width:2.5}
+      .arrow{stroke:#1f2937;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="420" fill="#ffffff"/>
+  <text x="700" y="38" text-anchor="middle" class="title">Geometry-aware KV reuse workflow</text>
+
+  <rect x="35" y="105" width="190" height="150" rx="18" fill="#e8eef7" class="box"/>
+  <text x="130" y="138" text-anchor="middle" class="step">1  Observe</text>
+  <text x="130" y="172" text-anchor="middle" class="body">RGB + depth</text>
+  <text x="130" y="197" text-anchor="middle" class="body">robot state</text>
+  <text x="130" y="222" text-anchor="middle" class="body">instruction + time</text>
+
+  <path d="M225 180 L270 180" class="arrow"/>
+
+  <rect x="270" y="105" width="205" height="150" rx="18" fill="#edf2f7" class="box"/>
+  <text x="372" y="138" text-anchor="middle" class="step">2  Represent</text>
+  <text x="372" y="172" text-anchor="middle" class="body">visual tokens</text>
+  <text x="372" y="197" text-anchor="middle" class="body">prior KV entry</text>
+  <text x="372" y="222" text-anchor="middle" class="body">cache boundary</text>
+
+  <path d="M475 180 L520 180" class="arrow"/>
+
+  <rect x="520" y="105" width="220" height="150" rx="18" fill="#f0f3f6" class="box"/>
+  <text x="630" y="138" text-anchor="middle" class="step">3  Check geometry</text>
+  <text x="630" y="172" text-anchor="middle" class="body">backproject tokens</text>
+  <text x="630" y="197" text-anchor="middle" class="body">transform + reproject</text>
+  <text x="630" y="222" text-anchor="middle" class="body">residual + risk</text>
+
+  <path d="M740 180 L795 180" class="arrow"/>
+
+  <polygon points="870,95 945,180 870,265 795,180" fill="#fff2cc" class="box"/>
+  <text x="870" y="174" text-anchor="middle" class="step">Reuse</text>
+  <text x="870" y="198" text-anchor="middle" class="step">safe?</text>
+
+  <path d="M945 180 L1000 180" class="arrow"/>
+  <text x="970" y="164" text-anchor="middle" class="small">yes</text>
+  <rect x="1000" y="105" width="165" height="150" rx="18" fill="#e6f4ea" class="box"/>
+  <text x="1082" y="138" text-anchor="middle" class="step">Reuse cached</text>
+  <text x="1082" y="163" text-anchor="middle" class="step">KV</text>
+  <text x="1082" y="200" text-anchor="middle" class="body">continue from</text>
+  <text x="1082" y="223" text-anchor="middle" class="body">declared boundary</text>
+
+  <path d="M870 265 L870 315 L1082 315 L1082 255" class="arrow"/>
+  <text x="892" y="304" class="small">no / uncertain</text>
+  <rect x="1000" y="315" width="165" height="70" rx="16" fill="#fce8e6" class="box"/>
+  <text x="1082" y="344" text-anchor="middle" class="step">Recompute</text>
+  <text x="1082" y="367" text-anchor="middle" class="body">affected state</text>
+
+  <path d="M1165 180 L1210 180" class="arrow"/>
+  <path d="M1165 350 L1190 350 L1190 180 L1210 180" class="arrow"/>
+  <rect x="1210" y="105" width="155" height="150" rx="18" fill="#e8eef7" class="box"/>
+  <text x="1287" y="138" text-anchor="middle" class="step">5  Decode</text>
+  <text x="1287" y="172" text-anchor="middle" class="body">action head</text>
+  <text x="1287" y="197" text-anchor="middle" class="body">success + latency</text>
+  <text x="1287" y="222" text-anchor="middle" class="body">memory + outcome</text>
+
+  <text x="700" y="407" text-anchor="middle" class="small">The gate is fail-closed: uncertainty returns the controller to recomputation.</text>
+</svg>

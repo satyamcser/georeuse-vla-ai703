@@ -1,0 +1,196 @@
+{
+  "scope": "CPU export/file association discovery, no native operator invocation",
+  "python_version": "3.10.21 | packaged by conda-forge | (main, Aug 21 2026, 22:42:31) [GCC 14.4.0]",
+  "torch_version": "2.2.0+cu121",
+  "manifest": {
+    "scope": "loaded extension exports and defining-image identity only",
+    "roles": {
+      "math-sin": {
+        "owner": "math",
+        "attribute": "sin",
+        "image_module": "math",
+        "image_export_path": [
+          "sin"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "sin",
+          "module": "math"
+        },
+        "image_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 246432,
+          "sha256": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246"
+        },
+        "owner_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 246432,
+          "sha256": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246"
+        }
+      },
+      "torch-linear": {
+        "owner": "torch.nn.functional",
+        "attribute": "linear",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "linear"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "linear",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 37857,
+          "sha256": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472"
+        },
+        "owner_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py",
+          "bytes": 225620,
+          "sha256": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954"
+        }
+      },
+      "torch-sdpa": {
+        "owner": "torch.nn.functional",
+        "attribute": "scaled_dot_product_attention",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "scaled_dot_product_attention"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "scaled_dot_product_attention",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 37857,
+          "sha256": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472"
+        },
+        "owner_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py",
+          "bytes": 225620,
+          "sha256": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954"
+        }
+      }
+    },
+    "source_pins": {
+      "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+      "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954"
+    },
+    "transitive_native_dependencies_verified": false,
+    "loaded_weight_state_verified": false,
+    "full_backend_verified": false,
+    "stage1_exit_certified": false
+  },
+  "observer": {
+    "scope": "loaded extension exports and defining-image identity only",
+    "roles": {
+      "math-sin": {
+        "owner": "math",
+        "attribute": "sin",
+        "image_module": "math",
+        "image_export_path": [
+          "sin"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "sin",
+          "module": "math"
+        },
+        "image_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 246432,
+          "sha256": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246"
+        },
+        "owner_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 246432,
+          "sha256": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246"
+        }
+      },
+      "torch-linear": {
+        "owner": "torch.nn.functional",
+        "attribute": "linear",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "linear"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "linear",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 37857,
+          "sha256": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472"
+        },
+        "owner_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py",
+          "bytes": 225620,
+          "sha256": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954"
+        }
+      },
+      "torch-sdpa": {
+        "owner": "torch.nn.functional",
+        "attribute": "scaled_dot_product_attention",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "scaled_dot_product_attention"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "scaled_dot_product_attention",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so",
+          "bytes": 37857,
+          "sha256": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472"
+        },
+        "owner_file": {
+          "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py",
+          "bytes": 225620,
+          "sha256": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954"
+        }
+      }
+    },
+    "source_pins": {
+      "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+      "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954"
+    },
+    "transitive_native_dependencies_verified": false,
+    "loaded_weight_state_verified": false,
+    "full_backend_verified": false,
+    "stage1_exit_certified": false,
+    "closed": true,
+    "valid": true,
+    "errors": []
+  },
+  "probe_source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_native_cpu_probe.py": "3a727073c4d29fe6aa0129e572768ba8683280332d6be45e38ada71581a7b596"
+  },
+  "rng_unchanged": true,
+  "cuda_initialized_before": false,
+  "cuda_initialized_after": false,
+  "gpu_launches": 0,
+  "model_inference_calls": 0,
+  "independently_predeclared_runtime_reference": false,
+  "mapped_image_memory_verified": false,
+  "transitive_native_dependencies_verified": false,
+  "actual_vla_provider_verified": false,
+  "checkpoint_consumption_verified": false,
+  "stage1_exit_certified": false
+}

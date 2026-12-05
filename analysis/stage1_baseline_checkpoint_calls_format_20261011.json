@@ -1,0 +1,13 @@
+{
+  "before": {
+    "georeuse/experiments/baseline_checkpoint_calls.py": "cbcdb2975642855f9c27b0f8b157978672e3376c943d326df4a19e13791ea03b",
+    "tests/test_baseline_checkpoint_calls.py": "e11178b2928ba9ea588c3bb3750fe3be170545b4b82cb2358c64967119fa27ae"
+  },
+  "exit_code": 0,
+  "stdout": "2 files reformatted\n",
+  "stderr": "",
+  "after": {
+    "georeuse/experiments/baseline_checkpoint_calls.py": "df547ed07deb6b0132e52380de16909923a5f883ff3f13198e095b79db01d999",
+    "tests/test_baseline_checkpoint_calls.py": "c93f0e1be60694899a50ab748f69423ff61826adf2f504d526a20a01810c8533"
+  }
+}

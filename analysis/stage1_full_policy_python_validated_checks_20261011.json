@@ -1,0 +1,73 @@
+{
+  "precheck_source_hashes": {
+    "analysis/stage1_baseline_component_installation.py": "76f24229897c7afc7a6ae887fa2cdbf56b5b6af58dbd96f0407171b263908e51",
+    "tests/test_baseline_component_installation.py": "46afcd81183791025cc45756a8e405df9c42b2269eedb8b549e6458c10452906",
+    "analysis/stage1_baseline_component_references.py": "d0e4aea2829ff132a3a48d8146e1af3f486b4dbbf88c8a58774740251d939e5f",
+    "tests/test_baseline_component_references.py": "61206022861a34465bf3e431d1f3f7b98c94242a00bdde5a8ed37bf43b4aa0ca",
+    "analysis/stage1_baseline_checkpoint_metadata.py": "a084c47a639b13bf8579eb3ed8fdd03fa8056d62f41945b015f6151ab0724924",
+    "tests/test_baseline_checkpoint_metadata.py": "060622768d8cf4d595d4f86148d4a2d08f8d990f81d80259c8f9e0610bfe7edb",
+    "analysis/stage1_baseline_checkpoint_copy_plan_20261010.json": "e3944001e6169c7634736266d841877e1cb0272d65de50ef90af95204d1b6ae3",
+    "tests/test_baseline_prismatic_entry.py": "7a432e2d74701d69a3daff5a2153535460c78cbb6b1db16f4381b7d0f1a793e3",
+    "georeuse/experiments/baseline_prismatic_runtime.py": "8b7e2c9e228410903493217ced64855297e11bfb33e5edb3d1df9ccc52239da6",
+    "tests/test_baseline_prismatic_runtime.py": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+    "analysis/stage1_baseline_prismatic_contract.py": "d8319cf714317302c25a6a90d26d011557c58eb5ec9eaa639dd026ca91f0bc6f",
+    "analysis/stage1_baseline_prismatic_cpu_probe.py": "f36ae5eb310f1c7635e6572214beefd51312bbc6e86c2b5e5f98d5796219d188",
+    "georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+    "tests/test_baseline_native_bindings.py": "da342fcae73fe09eab7340327b6b6e8ceec597c0e3ca8c76bcebe8322b32ccf1",
+    "baselines/vla_cache/run_libero_private_baseline.py": "67636efe902a8f5c1e17726ec5349b75991af73093f5f6bc3955e7428e968b3e",
+    "tests/test_baseline_private_entry.py": "5ff6d9fa35c6ca9a22f049df1d979a3616af6b96ec225a22ab50b8882db2338b",
+    "georeuse/experiments/baseline_runtime_graph.py": "bfeafbe6b137cd225a3ba02f2807bf46fc08f14b256d3bc3a0c46f1071d083b0",
+    "tests/test_baseline_runtime_graph.py": "4f18e21aaf54aa936638c359f771847e3164967a18193e2712ce2d776a407aff",
+    "georeuse/experiments/baseline_runtime_capture.py": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+    "tests/test_baseline_runtime_capture.py": "33d430cbdfbe060c1d2147d757bd8e40dd1a8a39bee4cd8e3f7ca288036e6d47",
+    "georeuse/experiments/baseline_checkpoint_calls.py": "df547ed07deb6b0132e52380de16909923a5f883ff3f13198e095b79db01d999",
+    "tests/test_baseline_checkpoint_calls.py": "168a1a3a7ebf2c0ee92886fcc00dd8b0afea7c53baaf9b8d741d2544efbfc0c1",
+    "analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+    "GeoReuse-VLA_Final_Research_Specification.md": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+    "baselines/vla_cache/run_libero_subset_eval.py": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+    "baselines/vla_cache/run_libero_paired_profile.py": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+    "pyproject.toml": "889c938fc1b582d2c0c1dceec2524ac4e1c0988d0f85ffd033d5febd73bc1ae7",
+    "georeuse/experiments/baseline_installed_weights.py": "7eb6ee371b8c339c39812cefb8fb9c9148fb08a1d45e1686f4e78a9acbc50630",
+    "analysis/stage1_baseline_model_references.py": "6149401f9a3458e0a6c3a77ba5a90d086ff1616c42c8b2bc9c29660bc81b7fb2",
+    "tests/test_baseline_installed_weights.py": "b4386feb73ed8e792fdcda5bbb30512663aec75b734ad7867bb084d178e49fa3",
+    "tests/test_baseline_model_references.py": "dd5f74e4fe42cb9a053879b5c342291bf7b0e8c8b7f62c8681e09f2fc7bf69f4",
+    "georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "tests/test_baseline_tokenizer_state.py": "d295adbe93090ed2403057eabf29a3165ea966e20d20816cbceab5a3d655c128",
+    "analysis/stage1_baseline_tokenizer_state_probe.py": "213cbd506db3caa4c22241c25f217aeedc4a4b307153da2730ceac6d46c1f2ca",
+    "georeuse/experiments/baseline_full_policy.py": "661fb8af0a6db369c2b1c0a001ea482cd6634b7472eade4a0f41419a9d2aa867",
+    "tests/test_baseline_full_policy.py": "c93d61a455505b73925c2a22f56ae6c620d2371dec3e84399485740e1a4acf10",
+    "baselines/vla_cache/run_libero_full_policy_baseline.py": "a55c0e54354fb7d2cf92b91d598c6468646ef2420f0cb60021bde7927a5d0a4f",
+    "tests/test_baseline_full_policy_launcher.py": "994485747f2df362078cf7b29f0e74f147bf37d9ce5227cae4b2c6af7da17ab9",
+    "analysis/stage1_full_policy_processor_connection.py": "87ce376078f19ec7879ffa0e5fa798bafc11f2958b530c525d5ca890b87a8cd0",
+    "tests/test_full_policy_processor_connection.py": "1f42ff7ee9fdd233a8447844253558657a2f3dffb1bd19549a587d1ae3b56533",
+    "analysis/stage1_full_policy_python_connection.py": "bb2c86f03577dfaee67e1f45285bbf51e9b0bb5cc967d15b893ba2a9d2c26a37",
+    "georeuse/experiments/baseline_python_reference.py": "cf68d9688f5952dff6072dc5093dc78e53073b4f011600fbb131bf30ed7a35a3",
+    "tests/test_baseline_python_reference.py": "cf262162a4629848ceae156a82b4bc1b9b47d2e2a849b317cade6ac42d004516"
+  },
+  "remote_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 361 tests in 22.645s\n\nOK\n"
+  },
+  "ruff": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format": {
+    "returncode": 0,
+    "stdout": "38 files already formatted\n",
+    "stderr": ""
+  },
+  "source_hashes_unchanged": true,
+  "all_passed": true,
+  "gpu_launches": 0,
+  "local_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 361 tests in 1.898s\n\nOK (skipped=15)\n"
+  },
+  "local_native_safetensors_tests_skipped": 4,
+  "local_native_tokenizer_tests_skipped": 11,
+  "local_cpu_scope_not_remote_native_equivalence": true
+}

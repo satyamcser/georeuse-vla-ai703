@@ -1,0 +1,57 @@
+{
+  "scope": "native-only independent input parsing/serialization diagnostic; not another full-policy/tokenizer candidate run",
+  "checked_utc": "2026-10-11T00:18:30.891539+00:00",
+  "owned_pid": 2307234,
+  "seconds": 0.8348186669754796,
+  "native_version": "0.21.1",
+  "input_pins_before_after_exact": true,
+  "pins": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so": {
+      "sha256": "900d9f22a3606b6c47a090215dfc2ab096508569d6362a47a22d24670b79c8ff",
+      "bytes": 9086856,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi": {
+      "sha256": "8f0df85995da62ef0d041276fdcca97cea8963123b09728fce5bde8ac5f0e174",
+      "bytes": 40182,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json": {
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+      "bytes": 1842976,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py": {
+      "sha256": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84",
+      "bytes": 2615,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py"
+    }
+  },
+  "raw_canonical_sha256": "22ee070143f927f01c3eccb82c095a9193b462fae77b093e42c09ede1468f306",
+  "native_canonical_sha256": "86e98572e47a63103f458c65fe89d11b6b6dfba0eac13559d37ea021ad36fec9",
+  "changed_sections": [
+    "model"
+  ],
+  "changed_model_fields": [
+    "merges"
+  ],
+  "raw_merge_count": 61249,
+  "native_merge_count": 61249,
+  "raw_merge_entry_type": "str",
+  "native_merge_entry_type": "list",
+  "native_roundtrip_stable": true,
+  "generated_independent_native_reference": {
+    "path": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/tokenizer_native_reference.json",
+    "bytes": 1402077,
+    "sha256": "6e58e24133afc05ace79ab320ef00c042a52ef943947ddbf3b5870391621c145",
+    "canonical_sha256": "86e98572e47a63103f458c65fe89d11b6b6dfba0eac13559d37ea021ad36fec9",
+    "actual_HF_candidate_observation_used": false
+  },
+  "actual_HF_full_policy_gate_resolved": false,
+  "gpu_launch_authorized": false,
+  "encoding_calls": 0,
+  "full_policy_initialized": false,
+  "stage1_certified": false,
+  "diagnostic_script": "import pathlib,json,hashlib,os,time,datetime,sys\nroot=pathlib.Path('/rhome/satyam/projects/georeuse-vla');repo=root/'repo';pins={'/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so': {'sha256': '900d9f22a3606b6c47a090215dfc2ab096508569d6362a47a22d24670b79c8ff', 'bytes': 9086856, 'archive': 'artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so'}, '/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi': {'sha256': '8f0df85995da62ef0d041276fdcca97cea8963123b09728fce5bde8ac5f0e174', 'bytes': 40182, 'archive': 'artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi'}, '/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json': {'sha256': '8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527', 'bytes': 1842976, 'archive': 'artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json'}, '/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py': {'sha256': '644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84', 'bytes': 2615, 'archive': 'artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py'}}\nassert os.environ.get('CUDA_VISIBLE_DEVICES')==''\nfor name in ('TMPDIR','PYTHONPYCACHEPREFIX','XDG_CACHE_HOME','XDG_CONFIG_HOME','HF_HOME','HF_HUB_CACHE','TRANSFORMERS_CACHE','MPLCONFIGDIR','TORCH_HOME','LIBERO_CONFIG_PATH'):\n assert pathlib.Path(os.environ[name]).resolve().is_relative_to(root)\nassert all(hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==r['sha256'] for p,r in pins.items())\nsource=next(pathlib.Path(p) for p in pins if p.endswith('/tokenizer.json'))\nraw=source.read_text();before=json.loads(raw);start=time.monotonic()\nimport tokenizers\nnative=sys.modules['tokenizers.tokenizers']\nassert tokenizers.Tokenizer is native.Tokenizer and str(pathlib.Path(native.__file__).resolve()) in pins\nbackend=tokenizers.Tokenizer.from_str(raw);serialized=backend.to_str();after=json.loads(serialized)\ncanonical=lambda v:json.dumps(v,sort_keys=True,separators=(',',':'),allow_nan=False)\nsha=lambda v:hashlib.sha256(canonical(v).encode()).hexdigest()\nroundtrip=tokenizers.Tokenizer.from_str(serialized).to_str()\ndifferent=[k for k in before if canonical(before[k])!=canonical(after[k])]\ndifferent_model_fields=[k for k in before['model'] if canonical(before['model'][k])!=canonical(after['model'].get(k))]\ntarget=repo/'artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/tokenizer_native_reference.json'\nwith target.open('x') as f:f.write(serialized)\nrecord={'scope':'native-only independent input parsing/serialization diagnostic; not another full-policy/tokenizer candidate run','checked_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'owned_pid':os.getpid(),'seconds':time.monotonic()-start,'native_version':tokenizers.__version__,'input_pins_before_after_exact':all(hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==r['sha256'] for p,r in pins.items()),'pins':pins,'raw_canonical_sha256':sha(before),'native_canonical_sha256':sha(after),'changed_sections':different,'changed_model_fields':different_model_fields,'raw_merge_count':len(before['model']['merges']),'native_merge_count':len(after['model']['merges']),'raw_merge_entry_type':type(before['model']['merges'][0]).__name__,'native_merge_entry_type':type(after['model']['merges'][0]).__name__,'native_roundtrip_stable':canonical(json.loads(roundtrip))==canonical(after),'generated_independent_native_reference':{'path':str(target.relative_to(repo)),'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'canonical_sha256':sha(after),'actual_HF_candidate_observation_used':False},'actual_HF_full_policy_gate_resolved':False,'gpu_launch_authorized':False,'encoding_calls':0,'full_policy_initialized':False,'stage1_certified':False}\nwith (repo/'analysis/stage1_full_policy_tokenizer_roundtrip_20261011.json').open('x') as f:json.dump(record,f,indent=2)\nprint(json.dumps(record))\n",
+  "diagnostic_script_sha256": "ad692ebc1230f5523081a1ef0c340ab054350f6a9d3d0a787cf7bbbf695224ae"
+}

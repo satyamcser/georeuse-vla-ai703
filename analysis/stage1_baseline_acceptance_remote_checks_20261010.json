@@ -1,0 +1,19 @@
+{
+  "tests_exit_code": 0,
+  "analysis/stage1_baseline_acceptance_audit.py check": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "analysis/stage1_baseline_acceptance_audit.py format --check": {
+    "exit_code": 1,
+    "output": ""
+  },
+  "tests/test_baseline_acceptance_audit.py check": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "tests/test_baseline_acceptance_audit.py format --check": {
+    "exit_code": 1,
+    "output": ""
+  }
+}

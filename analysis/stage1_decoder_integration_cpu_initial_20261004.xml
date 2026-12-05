@@ -1,0 +1,1207 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="10" skipped="0" tests="88" time="16.658" timestamp="2026-10-04T16:52:52.231476+09:00" hostname="user-System-Product-Name-81"><testcase classname="tests.test_decoder_trace_integration" name="test_actual_controller_commit_epochs_close_and_private_saved_replays[eager]" time="0.104"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[-0.0170,  0.2072,  0.3662,  0.4842,  0.4928,  0.6007,  0.6607,
+           0.7065,  0.9911,  1.1703,  1.1831,...   0.9930,  1.0055,  1.0168,  1.0188,  1.0288,  1.0455,  1.0387,
+           1.0436,  1.0572]]], grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_actual_controller_commit_0')
+
+    def test_actual_controller_commit_epochs_close_and_private_saved_replays(model, tmp_path):
+        baseline = copy.deepcopy(model)
+        off = execute(baseline)
+        trace = setup(model, tmp_path)
+&gt;       on = execute(model, trace)
+
+tests/test_decoder_trace_integration.py:71: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c968a8ca0&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_actual_controller_commit_epochs_close_and_private_saved_replays[sdpa]" time="0.058"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[0.0306, 0.1301, 0.2213, 0.1356, 0.4316, 0.6567, 0.7387, 0.5739,
+          0.7769, 1.4536, 1.2876, 0.9070, 1....19, 0.9798,
+          0.9946, 1.0455, 1.0325, 1.0051, 1.0237, 1.0546, 1.0488, 1.0693]]],
+       grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_actual_controller_commit_1')
+
+    def test_actual_controller_commit_epochs_close_and_private_saved_replays(model, tmp_path):
+        baseline = copy.deepcopy(model)
+        off = execute(baseline)
+        trace = setup(model, tmp_path)
+&gt;       on = execute(model, trace)
+
+tests/test_decoder_trace_integration.py:71: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c968aa740&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_failed_mutated_unassociated_queries_not_valid_replay[eager-failure]" time="0.033"><failure message="KeyError: 'known'">cfg = None
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+observation = {'full_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8), 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}
+task = 'task', last_caches = None
+
+    def action(cfg, model, observation, task, last_caches=None):
+        model.config.proportion_attn_var = None if last_caches is None else [0.5] * 12
+        result = invoke(model, torch.arange(128).reshape(1, 8, 16).float() / 100 + len(seen),
+                        last_caches["past_key_values"] if last_caches else None)
+        output = (result.last_hidden_state, {"past_key_values": result.past_key_values}, [], {})
+        seen.append(output)
+        if mutation:
+            observation["full_image"][:] = 1
+        if failure:
+&gt;           raise RuntimeError("partial original query")
+E           RuntimeError: partial original query
+
+tests/test_decoder_trace_integration.py:46: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_failed_mutated_unassociat0')
+condition = 'failure'
+
+    @pytest.mark.parametrize("condition", ["failure", "mutation", "unassociated"])
+    def test_failed_mutated_unassociated_queries_not_valid_replay(model, tmp_path, condition):
+        trace = setup(model, tmp_path)
+        if condition == "failure":
+            with pytest.raises(RuntimeError, match="partial original"):
+&gt;               execute(model, trace, failure=True)
+
+tests/test_decoder_trace_integration.py:107: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c969d5bd0&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_failed_mutated_unassociated_queries_not_valid_replay[eager-mutation]" time="0.033"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[0.0526, 0.0809, 0.3162, 0.2545, 0.6325, 0.6327, 0.7811, 1.1052,
+          1.0449, 1.0802, 0.7703, 1.1962, 1....23, 1.0178,
+          1.0135, 1.0170, 0.9964, 1.0254, 1.0227, 1.0295, 1.0700, 1.0640]]],
+       grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_failed_mutated_unassociat1')
+condition = 'mutation'
+
+    @pytest.mark.parametrize("condition", ["failure", "mutation", "unassociated"])
+    def test_failed_mutated_unassociated_queries_not_valid_replay(model, tmp_path, condition):
+        trace = setup(model, tmp_path)
+        if condition == "failure":
+            with pytest.raises(RuntimeError, match="partial original"):
+                execute(model, trace, failure=True)
+        else:
+&gt;           execute(model, trace, **{condition: True})
+
+tests/test_decoder_trace_integration.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c968a84c0&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_failed_mutated_unassociated_queries_not_valid_replay[eager-unassociated]" time="0.045"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[-0.0446,  0.1403,  0.0719,  0.2718,  0.4184,  0.5703,  0.7628,
+           0.6074,  0.9034,  1.2503,  0.9124,...   0.9856,  1.0066,  1.0239,  1.0054,  1.0227,  1.0461,  1.0259,
+           1.0672,  1.0632]]], grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_failed_mutated_unassociat2')
+condition = 'unassociated'
+
+    @pytest.mark.parametrize("condition", ["failure", "mutation", "unassociated"])
+    def test_failed_mutated_unassociated_queries_not_valid_replay(model, tmp_path, condition):
+        trace = setup(model, tmp_path)
+        if condition == "failure":
+            with pytest.raises(RuntimeError, match="partial original"):
+                execute(model, trace, failure=True)
+        else:
+&gt;           execute(model, trace, **{condition: True})
+
+tests/test_decoder_trace_integration.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c962c26b0&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_failed_mutated_unassociated_queries_not_valid_replay[sdpa-failure]" time="0.035"><failure message="KeyError: 'known'">cfg = None
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+observation = {'full_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8), 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}
+task = 'task', last_caches = None
+
+    def action(cfg, model, observation, task, last_caches=None):
+        model.config.proportion_attn_var = None if last_caches is None else [0.5] * 12
+        result = invoke(model, torch.arange(128).reshape(1, 8, 16).float() / 100 + len(seen),
+                        last_caches["past_key_values"] if last_caches else None)
+        output = (result.last_hidden_state, {"past_key_values": result.past_key_values}, [], {})
+        seen.append(output)
+        if mutation:
+            observation["full_image"][:] = 1
+        if failure:
+&gt;           raise RuntimeError("partial original query")
+E           RuntimeError: partial original query
+
+tests/test_decoder_trace_integration.py:46: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_failed_mutated_unassociat3')
+condition = 'failure'
+
+    @pytest.mark.parametrize("condition", ["failure", "mutation", "unassociated"])
+    def test_failed_mutated_unassociated_queries_not_valid_replay(model, tmp_path, condition):
+        trace = setup(model, tmp_path)
+        if condition == "failure":
+            with pytest.raises(RuntimeError, match="partial original"):
+&gt;               execute(model, trace, failure=True)
+
+tests/test_decoder_trace_integration.py:107: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c96006230&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_failed_mutated_unassociated_queries_not_valid_replay[sdpa-mutation]" time="0.033"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[-0.0707,  0.1579,  0.2129,  0.3544,  0.1891,  0.5815,  0.6350,
+           0.9559,  0.9635,  0.9009,  1.0978,...   1.0071,  1.0084,  1.0037,  1.0174,  1.0342,  1.0425,  1.0378,
+           1.0518,  1.0638]]], grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_failed_mutated_unassociat4')
+condition = 'mutation'
+
+    @pytest.mark.parametrize("condition", ["failure", "mutation", "unassociated"])
+    def test_failed_mutated_unassociated_queries_not_valid_replay(model, tmp_path, condition):
+        trace = setup(model, tmp_path)
+        if condition == "failure":
+            with pytest.raises(RuntimeError, match="partial original"):
+                execute(model, trace, failure=True)
+        else:
+&gt;           execute(model, trace, **{condition: True})
+
+tests/test_decoder_trace_integration.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c961a5e40&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_failed_mutated_unassociated_queries_not_valid_replay[sdpa-unassociated]" time="0.032"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[0.1155, 0.2723, 0.2290, 0.3732, 0.5831, 0.7336, 0.5656, 0.5914,
+          0.9314, 0.7577, 1.4680, 1.2786, 1....73, 0.9786,
+          1.0039, 0.9915, 1.0433, 1.0293, 1.0306, 1.0304, 1.0529, 1.0643]]],
+       grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_failed_mutated_unassociat5')
+condition = 'unassociated'
+
+    @pytest.mark.parametrize("condition", ["failure", "mutation", "unassociated"])
+    def test_failed_mutated_unassociated_queries_not_valid_replay(model, tmp_path, condition):
+        trace = setup(model, tmp_path)
+        if condition == "failure":
+            with pytest.raises(RuntimeError, match="partial original"):
+                execute(model, trace, failure=True)
+        else:
+&gt;           execute(model, trace, **{condition: True})
+
+tests/test_decoder_trace_integration.py:109: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c967afa90&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_flag_requires_slot_trace_before_model_inspection" time="0.004" /><testcase classname="tests.test_decoder_trace_integration" name="test_commit_required_and_duplicate_rejected[eager]" time="0.055"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[-0.1622,  0.0210,  0.2838,  0.2578,  0.4485,  0.6557,  0.8546,
+           0.7674,  0.7306,  0.8393,  1.0989,...   0.9973,  0.9924,  0.9992,  1.0162,  1.0349,  1.0431,  1.0584,
+           1.0559,  1.0448]]], grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_commit_required_and_dupli0')
+
+    def test_commit_required_and_duplicate_rejected(model, tmp_path):
+        trace = setup(model, tmp_path)
+&gt;       execute(model, trace)
+
+tests/test_decoder_trace_integration.py:127: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c96869b40&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_commit_required_and_duplicate_rejected[sdpa]" time="0.052"><failure message="KeyError: 'known'">args = (None, LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+     ..., 'wrist_image': array([[[0, 0, 0],
+        [0, 0, 0]],
+
+       [[0, 0, 0],
+        [0, 0, 0]]], dtype=uint8)}, 'task')
+kwargs = {'last_caches': None}
+
+    @functools.wraps(function)
+    def wrapped(*args, **kwargs):
+        obs = args[2] if len(args) &gt; 2 else kwargs["observation"]
+        cache = kwargs.get("last_caches")
+        reset = cache is None
+        if reset:
+            self.episode += 1
+            self.query = 0
+        current = [obs["full_image"], obs["wrist_image"]]
+        if any("wrist" in key and key != "wrist_image" for key in obs):
+            raise ValueError("Unsupported extra camera input")
+        references = [FrameReference(
+            self.episode, self.query, camera,
+            f"{self.path.name}#episode={self.episode}&amp;query={self.query}&amp;camera={camera}",
+        ) for camera in ("primary", "wrist")]
+        frames = {1 + camera * self.patches + patch: references[camera]
+                  for camera in range(2) for patch in range(self.patches)}
+        association_known = reset or cache is self.last_cache
+        row = {
+            "kind": "query", "episode": self.episode, "query": self.query,
+            "has_cache": not reset, "envelope_association_known": association_known,
+            "frame_references": [asdict(frame) for frame in references],
+            "current_images": [image_fingerprint(image) for image in current],
+        }
+        self.observer.begin_query(self.episode, self.query, frames=frames, reset=reset)
+        if not association_known:
+            self.observer.ledger.invalidate("unassociated cache envelope")
+        succeeded = False
+        try:
+            scope = (self.boundary_capture.query(
+                self.episode, self.query, evidence={
+                    "current_images": row["current_images"],
+                    "frame_references": row["frame_references"],
+                },
+            ) if self.boundary_capture is not None else contextlib.nullcontext())
+            with contextlib.ExitStack() as stack:
+                stack.enter_context(scope)
+                if self.decoder_capture is not None:
+                    stack.enter_context(self.decoder_capture.query(
+                        self.episode, self.query, evidence={
+                            "current_images": row["current_images"],
+                            "frame_references": row["frame_references"],
+                            "envelope_association_known": association_known,
+                        },
+                    ))
+                result = function(*args, **kwargs)
+            new_cache = result[1]
+            actual_cache = (new_cache.get("past_key_values")
+                            if isinstance(new_cache, dict) else None)
+            if actual_cache is None:
+                self.observer.ledger.invalidate("no associated returned cache")
+            elif not self.observer._aliases(actual_cache):
+                self.observer._unknown(actual_cache, "unassociated returned cache tensors")
+            self.last_cache = new_cache
+            row["returned_cache"] = new_cache is not None
+            row["input_images_unchanged"] = row["current_images"] == [
+                image_fingerprint(image) for image in current
+            ]
+            if not row["input_images_unchanged"]:
+                self.observer.ledger.invalidate("query RGB mutated; frame evidence unproven")
+&gt;           row["actions"] = image_fingerprint(result[0])
+
+georeuse/experiments/cache_slot_trace.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/temporal_frame_protocol.py:14: in image_fingerprint
+    array = np.asarray(image)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = tensor([[[0.0082, 0.1607, 0.2179, 0.2749, 0.4709, 0.5236, 0.4923, 0.6661,
+          0.8622, 1.3222, 1.0176, 1.2354, 1....40, 0.9868,
+          1.0008, 1.0353, 1.0133, 1.0295, 1.0532, 1.0308, 1.0462, 1.0765]]],
+       grad_fn=&lt;MulBackward0&gt;)
+dtype = None
+
+    def __array__(self, dtype=None):
+        if has_torch_function_unary(self):
+            return handle_torch_function(Tensor.__array__, (self,), self, dtype=dtype)
+        if dtype is None:
+&gt;           return self.numpy()
+E           RuntimeError: Can't call numpy() on Tensor that requires grad. Use tensor.detach().numpy() instead.
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_tensor.py:1062: RuntimeError
+
+During handling of the above exception, another exception occurred:
+
+model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+tmp_path = PosixPath('/rhome/satyam/projects/georeuse-vla/tmp/decoder-integration-20261004-1655/test_commit_required_and_dupli1')
+
+    def test_commit_required_and_duplicate_rejected(model, tmp_path):
+        trace = setup(model, tmp_path)
+&gt;       execute(model, trace)
+
+tests/test_decoder_trace_integration.py:127: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+tests/test_decoder_trace_integration.py:57: in execute
+    result = upstream.get_action(None, model, observation, "task", last_caches=cache)
+georeuse/experiments/cache_slot_trace.py:149: in wrapped
+    self.decoder_capture.commit_query(
+georeuse/experiments/decoder_boundary_capture.py:288: in commit_query
+    commit["provenance_known"] = bool(slots) and all(
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+.0 = &lt;list_iterator object at 0x7f1c969d6350&gt;
+
+    commit["provenance_known"] = bool(slots) and all(
+&gt;       slot["known"] for layer in slots for slot in layer
+    )
+E   KeyError: 'known'
+
+georeuse/experiments/decoder_boundary_capture.py:289: KeyError</failure></testcase><testcase classname="tests.test_decoder_trace_integration" name="test_invalid_cuda_workspace_budget_rejected_before_clone[eager]" time="0.007" /><testcase classname="tests.test_decoder_trace_integration" name="test_invalid_cuda_workspace_budget_rejected_before_clone[sdpa]" time="0.007" /><testcase classname="tests.test_decoder_boundary_capture" name="test_disabled_does_not_inspect_objects_or_change_anything" time="0.001" /><testcase classname="tests.test_decoder_boundary_capture" name="test_actual_pinned_original_outputs_cache_counters_rng_and_replay[eager]" time="0.159" /><testcase classname="tests.test_decoder_boundary_capture" name="test_actual_pinned_original_outputs_cache_counters_rng_and_replay[sdpa]" time="0.097" /><testcase classname="tests.test_decoder_boundary_capture" name="test_snapshot_budget_unknown_does_not_interrupt_or_change_original[eager]" time="0.058" /><testcase classname="tests.test_decoder_boundary_capture" name="test_snapshot_budget_unknown_does_not_interrupt_or_change_original[sdpa]" time="0.078" /><testcase classname="tests.test_decoder_boundary_capture" name="test_partial_failed_query_preserves_error_tensors_and_restores_hooks[eager]" time="0.053" /><testcase classname="tests.test_decoder_boundary_capture" name="test_partial_failed_query_preserves_error_tensors_and_restores_hooks[sdpa]" time="0.039" /><testcase classname="tests.test_decoder_boundary_capture" name="test_scope_nesting_duplicate_close_and_tamper_guards[eager]" time="0.029" /><testcase classname="tests.test_decoder_boundary_capture" name="test_scope_nesting_duplicate_close_and_tamper_guards[sdpa]" time="0.029" /><testcase classname="tests.test_decoder_boundary_capture" name="test_incomplete_and_repeated_calls_are_unknown_original_still_runs[eager]" time="0.033" /><testcase classname="tests.test_decoder_boundary_capture" name="test_incomplete_and_repeated_calls_are_unknown_original_still_runs[sdpa]" time="0.035" /><testcase classname="tests.test_decoder_boundary_capture" name="test_wrong_reference_owner_rejected_before_file_or_hook[eager]" time="0.023" /><testcase classname="tests.test_decoder_boundary_capture" name="test_wrong_reference_owner_rejected_before_file_or_hook[sdpa]" time="0.023" /><testcase classname="tests.test_decoder_boundary_capture" name="test_changed_source_weights_unknown_but_original_forward_continues[eager]" time="0.026" /><testcase classname="tests.test_decoder_boundary_capture" name="test_changed_source_weights_unknown_but_original_forward_continues[sdpa]" time="0.027" /><testcase classname="tests.test_decoder_boundary_capture" name="test_episode_reset_and_owned_record_replay_guard[eager]" time="0.061" /><testcase classname="tests.test_decoder_boundary_capture" name="test_episode_reset_and_owned_record_replay_guard[sdpa]" time="0.049" /><testcase classname="tests.test_decoder_boundary_capture" name="test_replay_rejects_cache_observer_until_actual_restoration[eager]" time="0.081" /><testcase classname="tests.test_decoder_boundary_capture" name="test_replay_rejects_cache_observer_until_actual_restoration[sdpa]" time="0.083" /><testcase classname="tests.test_isolated_decoder_reference" name="test_full_fresh_matches_native_layers_no_top_forward_cuda_or_counter_mutation[eager]" time="0.026" /><testcase classname="tests.test_isolated_decoder_reference" name="test_full_fresh_matches_native_layers_no_top_forward_cuda_or_counter_mutation[sdpa]" time="0.025" /><testcase classname="tests.test_isolated_decoder_reference" name="test_conditioned_actual_layer_equivalence_cache_storage_and_old_slots[eager]" time="0.025" /><testcase classname="tests.test_isolated_decoder_reference" name="test_conditioned_actual_layer_equivalence_cache_storage_and_old_slots[sdpa]" time="0.025" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[eager-instance]" time="0.008" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[eager-registered]" time="0.009" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[eager-cache]" time="0.016" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[sdpa-instance]" time="0.014" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[sdpa-registered]" time="0.010" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[sdpa-cache]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-training]" time="0.008" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-checkpoint]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-pruning]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-rope]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[eager-static]" time="0.008" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-training]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-checkpoint]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-pruning]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-rope]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[sdpa-static]" time="0.008" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions0]" time="0.022" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions1]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions2]" time="0.029" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions3]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[eager-positions4]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions0]" time="0.039" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions1]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions2]" time="0.023" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions3]" time="0.035" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[sdpa-positions4]" time="0.039" /><testcase classname="tests.test_isolated_decoder_reference" name="test_failure_private_mutations_and_rng_restored_no_original_state_change[eager]" time="0.020" /><testcase classname="tests.test_isolated_decoder_reference" name="test_failure_private_mutations_and_rng_restored_no_original_state_change[sdpa]" time="0.020" /><testcase classname="tests.test_isolated_decoder_reference" name="test_invalid_inputs_masks_cache_shapes_and_late_global_hook[eager]" time="0.034" /><testcase classname="tests.test_isolated_decoder_reference" name="test_invalid_inputs_masks_cache_shapes_and_late_global_hook[sdpa]" time="0.031" /><testcase classname="tests.test_isolated_decoder_reference" name="test_global_hook_rejected_and_forward_values_never_mutated[eager]" time="0.031" /><testcase classname="tests.test_isolated_decoder_reference" name="test_global_hook_rejected_and_forward_values_never_mutated[sdpa]" time="0.021" /><testcase classname="tests.test_isolated_decoder_reference" name="test_reference_allocation_budget_rejects_before_copy[eager]" time="0.007" /><testcase classname="tests.test_isolated_decoder_reference" name="test_reference_allocation_budget_rejects_before_copy[sdpa]" time="0.007" /><testcase classname="tests.test_cache_slot_trace" name="test_trace_off_does_not_inspect_or_change_anything" time="0.002" /><testcase classname="tests.test_cache_slot_trace" name="test_boundary_without_slot_trace_rejected_before_model" time="0.004" /><testcase classname="tests.test_cache_slot_trace" name="test_boundaries_share_query_epoch_preserve_action_and_cache_outputs" time="0.015" /><testcase classname="tests.test_cache_slot_trace" name="test_unobserved_georeuse_copies_and_uncorrected_protocol_rejected_before_model" time="0.004" /><testcase classname="tests.test_cache_slot_trace" name="test_query_trace_output_identity_two_cameras_grid_epochs_and_restore" time="0.008" /><testcase classname="tests.test_cache_slot_trace" name="test_reset_new_episode_clears_metadata" time="0.013" /><testcase classname="tests.test_cache_slot_trace" name="test_failed_query_invalidates_tensors_without_swallowing_exception" time="0.012" /><testcase classname="tests.test_cache_slot_trace" name="test_original_rgb_mutation_does_not_gain_false_frame_provenance" time="0.009" /><testcase classname="tests.test_cache_slot_trace" name="test_bos_insertion_contract_uses_parsed_actual_method_not_model_name" time="0.006" /><testcase classname="tests.test_paired_profile_report.PairedProfileValidationTests" name="test_balanced_case_order" time="0.003" /><testcase classname="tests.test_paired_profile_report.PairedProfileValidationTests" name="test_complete_batch_and_changed_gpu" time="0.291" /><testcase classname="tests.test_paired_profile_report.PairedProfileValidationTests" name="test_complete_query_trace" time="0.004" /><testcase classname="tests.test_paired_profile_report.PairedProfileValidationTests" name="test_rejects_corrupted_or_missing_queries" time="0.006" /></testsuite></testsuites>

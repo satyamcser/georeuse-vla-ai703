@@ -1,0 +1,146 @@
+{
+  "method_note": "KV-transport target filtering mutates the previous-frame DynamicCache before the OpenVLA-OFT forward pass, copying source-token K/V states into geometry target-token slots across all Llama layers. It then uses the target-position pruning mask.",
+  "runs": {
+    "kv_transport_target_filter": {
+      "geometry_trace": {
+        "primary": {
+          "call_count": 9.0,
+          "mean_moved_token_rate": 0.0,
+          "mean_post_attention_candidate_count": 89.0,
+          "mean_recompute_count": 3.7777777777777777,
+          "mean_same_token_reuse_count": 85.22222222222223,
+          "mean_transported_token_count": 0.0
+        },
+        "wrist": {
+          "call_count": 9.0,
+          "mean_moved_token_rate": 0.959302380645711,
+          "mean_post_attention_candidate_count": 92.0,
+          "mean_recompute_count": 49.333333333333336,
+          "mean_same_token_reuse_count": 2.2222222222222223,
+          "mean_transported_token_count": 40.44444444444444
+        }
+      },
+      "kv_transport_trace": {
+        "layer_count": 32.0,
+        "max_applied_move_count": 48.0,
+        "mean_applied_move_count": 29.666666666666668,
+        "mean_requested_move_count": 29.666666666666668,
+        "min_applied_move_count": 14.0,
+        "record_count": 9.0,
+        "sequence_length": 605.0
+      },
+      "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-kv-transport-target-filter/with-georeuse-kv-transport-target-filter-tasks-0-trials-1-seed-7-20260930",
+      "stdout_metrics": {
+        "average_step_ms": 833.1433,
+        "control_frequency_hz": 9.6,
+        "reported_primary_reuse_pct": 29.96,
+        "reported_wrist_reuse_pct": 11.21
+      },
+      "summary": {
+        "georeuse_cache_mode": "kv-transport-target-filter",
+        "success_rate": 1.0,
+        "total_episodes": 1,
+        "total_successes": 1
+      }
+    },
+    "official_vla_cache": {
+      "geometry_trace": {
+        "primary": {
+          "call_count": 10.0,
+          "mean_moved_token_rate": 0.0,
+          "mean_post_attention_candidate_count": 89.3,
+          "mean_recompute_count": 3.9,
+          "mean_same_token_reuse_count": 85.4,
+          "mean_transported_token_count": 0.0
+        },
+        "wrist": {
+          "call_count": 10.0,
+          "mean_moved_token_rate": 0.9640892447111268,
+          "mean_post_attention_candidate_count": 91.8,
+          "mean_recompute_count": 44.5,
+          "mean_same_token_reuse_count": 1.8,
+          "mean_transported_token_count": 45.5
+        }
+      },
+      "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-same-frame-geometry-trace/with-cache-tasks-0-trials-1-seed-7-20260930Tsameframe",
+      "stdout_metrics": {
+        "average_step_ms": 363.3775,
+        "control_frequency_hz": 22.02,
+        "reported_primary_reuse_pct": 31.71,
+        "reported_wrist_reuse_pct": 32.6
+      },
+      "summary": {
+        "georeuse_cache_mode": "off",
+        "success_rate": 1.0,
+        "total_episodes": 1,
+        "total_successes": 1
+      }
+    },
+    "same_token_filter": {
+      "geometry_trace": {
+        "primary": {
+          "call_count": 10.0,
+          "mean_moved_token_rate": 0.0,
+          "mean_post_attention_candidate_count": 87.4,
+          "mean_recompute_count": 3.0,
+          "mean_same_token_reuse_count": 84.4,
+          "mean_transported_token_count": 0.0
+        },
+        "wrist": {
+          "call_count": 10.0,
+          "mean_moved_token_rate": 0.961794113747928,
+          "mean_post_attention_candidate_count": 89.3,
+          "mean_recompute_count": 48.2,
+          "mean_same_token_reuse_count": 2.1,
+          "mean_transported_token_count": 39.0
+        }
+      },
+      "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-runtime-mask/with-georeuse-same-token-filter-tasks-0-trials-1-seed-7-20260930",
+      "stdout_metrics": {
+        "average_step_ms": 310.4526,
+        "control_frequency_hz": 25.77,
+        "reported_primary_reuse_pct": 29.97,
+        "reported_wrist_reuse_pct": 0.75
+      },
+      "summary": {
+        "georeuse_cache_mode": "same-token-filter",
+        "success_rate": 1.0,
+        "total_episodes": 1,
+        "total_successes": 1
+      }
+    },
+    "transport_target_filter": {
+      "geometry_trace": {
+        "primary": {
+          "call_count": 10.0,
+          "mean_moved_token_rate": 0.0,
+          "mean_post_attention_candidate_count": 89.4,
+          "mean_recompute_count": 3.6,
+          "mean_same_token_reuse_count": 85.8,
+          "mean_transported_token_count": 0.0
+        },
+        "wrist": {
+          "call_count": 10.0,
+          "mean_moved_token_rate": 0.9624763458796913,
+          "mean_post_attention_candidate_count": 90.6,
+          "mean_recompute_count": 50.9,
+          "mean_same_token_reuse_count": 1.8,
+          "mean_transported_token_count": 37.9
+        }
+      },
+      "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-transport-target-filter/with-georeuse-transport-target-filter-tasks-0-trials-1-seed-7-20260930",
+      "stdout_metrics": {
+        "average_step_ms": 264.3307,
+        "control_frequency_hz": 30.27,
+        "reported_primary_reuse_pct": 30.47,
+        "reported_wrist_reuse_pct": 10.65
+      },
+      "summary": {
+        "georeuse_cache_mode": "transport-target-filter",
+        "success_rate": 1.0,
+        "total_episodes": 1,
+        "total_successes": 1
+      }
+    }
+  }
+}

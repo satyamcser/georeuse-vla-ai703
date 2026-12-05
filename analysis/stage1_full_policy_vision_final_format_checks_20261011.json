@@ -1,0 +1,27 @@
+{
+  "initial_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n   --> tests/test_baseline_vision_factory.py:105:66\n    |\n104 |         reference = book()\n    -         reference[\"classes\"][\"fused_featurizer\"] = copy.deepcopy(\n    -             reference[\"classes\"][\"featurizer\"]\n    -         )\n105 +         reference[\"classes\"][\"fused_featurizer\"] = copy.deepcopy(reference[\"classes\"][\"featurizer\"])\n106 |         spec = copy.deepcopy(reference[\"instance_methods\"][\"featurizer\"])\n    |\n\n1 file would be reformatted, 1 file already formatted\n",
+    "stderr": ""
+  },
+  "format_applied": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 1 file left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "final_format": {
+    "returncode": 0,
+    "stdout": "2 files already formatted\n",
+    "stderr": ""
+  }
+}

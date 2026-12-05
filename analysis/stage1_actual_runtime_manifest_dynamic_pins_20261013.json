@@ -1,0 +1,13 @@
+{
+  "schema": "stage1-actual-runtime-dynamic-pins-v1",
+  "declared_at_utc": "2026-10-12T23:04:00Z",
+  "scope": "exact prior-observed Hugging Face generated module paths for the pinned private checkpoint",
+  "policy_objects_constructed": 0,
+  "source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+    "/rhome/satyam/projects/georeuse-vla/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+    "/rhome/satyam/projects/georeuse-vla/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+  },
+  "gpu_launch_authorized": false,
+  "stage1_exit_certified": false
+}

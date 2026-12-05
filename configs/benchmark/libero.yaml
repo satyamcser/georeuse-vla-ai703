@@ -1,0 +1,23 @@
+benchmark: LIBERO
+role: primary_simulator
+simulator: robosuite
+status: planned_for_isolated_env
+suites:
+  - libero_spatial
+  - libero_object
+  - libero_goal
+  - libero_10
+  - libero_90
+observation:
+  modality: rgbd
+  cameras:
+    - agentview
+    - robot0_eye_in_hand
+execution:
+  headless: true
+  render_backend: egl_or_osmesa
+  outputs_under: /rhome/satyam/projects/georeuse-vla/runs
+notes:
+  - Use a dedicated simulator environment, not georeuse-core.
+  - Keep LIBERO, robosuite, MuJoCo caches, datasets, and run outputs under /rhome/satyam/projects/georeuse-vla.
+  - Initial integration target is observation normalization and reset/step smoke testing, not model training.

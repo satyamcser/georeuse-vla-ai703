@@ -1,0 +1,18 @@
+{
+  "base_cpu_reference_sha256": "52eeec23c72edadaf095d09b10e277703b4103d2401830b2b0af7e45415b6ac4",
+  "base_gpu_reference_sha256": "dfabaa99c08b01f646e108577e83203c19b8a5b2fb09bc306715fbb7d29a8705",
+  "broad_manifest_union_used": false,
+  "candidate_runtime_state_used": false,
+  "delta_sha256": "bd5fa80fc57f5e9223c2e649dfcc9ba703be25170f1cb8fe7b9a011a5caa26b2",
+  "expected_source_count_after": 53,
+  "expected_source_count_before": 49,
+  "gpu_launch_authorized": false,
+  "only_exact_observed_delta_added": true,
+  "output_cpu_reference_sha256": "23a6e913d5857bd440efb4b3b3c556bb49dd2596de91751e5d134956448acf29",
+  "output_gpu_reference_sha256": "b918ef0217442976e0bed8d932fa4d14318d8141532ed7a7e54b12f2a83cb978",
+  "runtime_source_count_after": 41,
+  "runtime_source_count_before": 37,
+  "schema": "stage1-runtime-source-reconciliation-v1",
+  "scope": "exact four-source live delta plus pinned Transformers generated-class construction",
+  "stage1_exit_certified": false
+}

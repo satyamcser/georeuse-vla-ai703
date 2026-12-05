@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and local configuration
+.venv/
+.env
+.env.*
+!.env.example
+infra/server.env
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Runtime data: preserve directory contracts, not payloads
+runs/**
+!runs/.gitkeep
+artifacts/**
+!artifacts/.gitkeep
+data/**
+!data/.gitkeep
+checkpoints/**
+!checkpoints/.gitkeep
+logs/**
+!logs/.gitkeep
+
+# Third-party checkouts and generated patches
+third_party/repos/
+
+# Model and compiler caches
+.cache/
+wandb/
+mlruns/
+*.nsys-rep
+*.ncu-rep
+
+# Added for the ai703 workspace restore (2026-12-05)
+/cache/
+/tmp/
+/envs/micromamba/
+*.safetensors
+*.pt
+.libero/

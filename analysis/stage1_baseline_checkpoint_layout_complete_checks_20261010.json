@@ -1,0 +1,23 @@
+{
+  "remote_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 110 tests in 2.690s\n\nOK\n"
+  },
+  "ruff": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format": {
+    "returncode": 0,
+    "stdout": "2 files already formatted\n",
+    "stderr": ""
+  },
+  "local_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 110 tests in 0.376s\n\nOK\n"
+  },
+  "all_passed": true
+}

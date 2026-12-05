@@ -1,0 +1,196 @@
+{
+  "scope": "CPU export/file association discovery, no native operator invocation",
+  "python_version": "3.11.16 (main, Sep  2 2026, 23:39:52) [GCC 15.3.0]",
+  "torch_version": "2.11.0+cu128",
+  "manifest": {
+    "scope": "loaded extension exports and defining-image identity only",
+    "roles": {
+      "math-sin": {
+        "owner": "math",
+        "attribute": "sin",
+        "image_module": "math",
+        "image_export_path": [
+          "sin"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "sin",
+          "module": "math"
+        },
+        "image_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/lib-dynload/math.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 291280,
+          "sha256": "122d6eb4ef43980be3f4ae2bab03a9132194849823196dde223ac1e3370e5659"
+        },
+        "owner_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/lib-dynload/math.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 291280,
+          "sha256": "122d6eb4ef43980be3f4ae2bab03a9132194849823196dde223ac1e3370e5659"
+        }
+      },
+      "torch-linear": {
+        "owner": "torch.nn.functional",
+        "attribute": "linear",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "linear"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "linear",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/_C.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 25521,
+          "sha256": "981997eb5ab8ce1f39bdad04b1d8150e4787f5e144b47bc343eb193aea1f740d"
+        },
+        "owner_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/nn/functional.py",
+          "bytes": 261223,
+          "sha256": "06f330c5ce12f7a7b5be938fb4fd1b78dadcc4a345c49aac58dbb923b3a3a405"
+        }
+      },
+      "torch-sdpa": {
+        "owner": "torch.nn.functional",
+        "attribute": "scaled_dot_product_attention",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "scaled_dot_product_attention"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "scaled_dot_product_attention",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/_C.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 25521,
+          "sha256": "981997eb5ab8ce1f39bdad04b1d8150e4787f5e144b47bc343eb193aea1f740d"
+        },
+        "owner_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/nn/functional.py",
+          "bytes": 261223,
+          "sha256": "06f330c5ce12f7a7b5be938fb4fd1b78dadcc4a345c49aac58dbb923b3a3a405"
+        }
+      }
+    },
+    "source_pins": {
+      "/home/satyam/Documents/AI.703/georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+      "/home/satyam/Documents/AI.703/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/lib-dynload/math.cpython-311-x86_64-linux-gnu.so": "122d6eb4ef43980be3f4ae2bab03a9132194849823196dde223ac1e3370e5659",
+      "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/_C.cpython-311-x86_64-linux-gnu.so": "981997eb5ab8ce1f39bdad04b1d8150e4787f5e144b47bc343eb193aea1f740d",
+      "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/nn/functional.py": "06f330c5ce12f7a7b5be938fb4fd1b78dadcc4a345c49aac58dbb923b3a3a405"
+    },
+    "transitive_native_dependencies_verified": false,
+    "loaded_weight_state_verified": false,
+    "full_backend_verified": false,
+    "stage1_exit_certified": false
+  },
+  "observer": {
+    "scope": "loaded extension exports and defining-image identity only",
+    "roles": {
+      "math-sin": {
+        "owner": "math",
+        "attribute": "sin",
+        "image_module": "math",
+        "image_export_path": [
+          "sin"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "sin",
+          "module": "math"
+        },
+        "image_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/lib-dynload/math.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 291280,
+          "sha256": "122d6eb4ef43980be3f4ae2bab03a9132194849823196dde223ac1e3370e5659"
+        },
+        "owner_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/lib-dynload/math.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 291280,
+          "sha256": "122d6eb4ef43980be3f4ae2bab03a9132194849823196dde223ac1e3370e5659"
+        }
+      },
+      "torch-linear": {
+        "owner": "torch.nn.functional",
+        "attribute": "linear",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "linear"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "linear",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/_C.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 25521,
+          "sha256": "981997eb5ab8ce1f39bdad04b1d8150e4787f5e144b47bc343eb193aea1f740d"
+        },
+        "owner_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/nn/functional.py",
+          "bytes": 261223,
+          "sha256": "06f330c5ce12f7a7b5be938fb4fd1b78dadcc4a345c49aac58dbb923b3a3a405"
+        }
+      },
+      "torch-sdpa": {
+        "owner": "torch.nn.functional",
+        "attribute": "scaled_dot_product_attention",
+        "image_module": "torch._C",
+        "image_export_path": [
+          "_nn",
+          "scaled_dot_product_attention"
+        ],
+        "callable": {
+          "kind": "builtin_function_or_method",
+          "name": "scaled_dot_product_attention",
+          "module": "torch._C._nn"
+        },
+        "image_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/_C.cpython-311-x86_64-linux-gnu.so",
+          "bytes": 25521,
+          "sha256": "981997eb5ab8ce1f39bdad04b1d8150e4787f5e144b47bc343eb193aea1f740d"
+        },
+        "owner_file": {
+          "path": "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/nn/functional.py",
+          "bytes": 261223,
+          "sha256": "06f330c5ce12f7a7b5be938fb4fd1b78dadcc4a345c49aac58dbb923b3a3a405"
+        }
+      }
+    },
+    "source_pins": {
+      "/home/satyam/Documents/AI.703/georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+      "/home/satyam/Documents/AI.703/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/lib-dynload/math.cpython-311-x86_64-linux-gnu.so": "122d6eb4ef43980be3f4ae2bab03a9132194849823196dde223ac1e3370e5659",
+      "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/_C.cpython-311-x86_64-linux-gnu.so": "981997eb5ab8ce1f39bdad04b1d8150e4787f5e144b47bc343eb193aea1f740d",
+      "/home/satyam/miniforge3/envs/torch-gpu/lib/python3.11/site-packages/torch/nn/functional.py": "06f330c5ce12f7a7b5be938fb4fd1b78dadcc4a345c49aac58dbb923b3a3a405"
+    },
+    "transitive_native_dependencies_verified": false,
+    "loaded_weight_state_verified": false,
+    "full_backend_verified": false,
+    "stage1_exit_certified": false,
+    "closed": true,
+    "valid": true,
+    "errors": []
+  },
+  "probe_source_pins": {
+    "/home/satyam/Documents/AI.703/analysis/stage1_baseline_native_cpu_probe.py": "3a727073c4d29fe6aa0129e572768ba8683280332d6be45e38ada71581a7b596"
+  },
+  "rng_unchanged": true,
+  "cuda_initialized_before": false,
+  "cuda_initialized_after": false,
+  "gpu_launches": 0,
+  "model_inference_calls": 0,
+  "independently_predeclared_runtime_reference": false,
+  "mapped_image_memory_verified": false,
+  "transitive_native_dependencies_verified": false,
+  "actual_vla_provider_verified": false,
+  "checkpoint_consumption_verified": false,
+  "stage1_exit_certified": false
+}

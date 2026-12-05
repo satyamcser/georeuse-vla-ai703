@@ -1,0 +1,484 @@
+{
+  "analyzer": {
+    "path": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_registered_frame_audit.py",
+    "sha256": "b09654490ded8f5baa30017274f8438ad65818e0e723e730272c837658a57f18"
+  },
+  "camera_samples": 20,
+  "frame_records": {
+    "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-sensor-origin-coherence-20261004-host81-gpu1-0555/frame_coherence.jsonl",
+    "sha256": "82207ede766898a8ef94118d336ccea56a68777b4dfddc2b765ba9eab088d117"
+  },
+  "fresh_metric_known_samples": 0,
+  "limitations": [
+    "Reprojection assumes each source world point stays fixed; it is not observed object motion.",
+    "Target crop membership does not validate visibility or occlusion.",
+    "Source metric depth is a new offline derivation; historical runtime lineage is unchanged.",
+    "No cross-run assignment of sensor poses to 2111 feature tensors.",
+    "JPEG/filter footprints are not replaced by the analytic sample-coordinate mapping.",
+    "No neural safety, quality parity, FLOPs or speedup claim."
+  ],
+  "mapping": {
+    "path": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/calibrated_model_registration.py",
+    "sha256": "f28b91b003c8f3c553506c23d18d804e7ed270f899c1559f4ca361723f9c6ed3"
+  },
+  "observations": [
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 0,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 1.9999999999999463,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.756682549000924e-14,
+        "p95": 5.123796534383003e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 0,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 1.9999999999999463,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 0.006059338149395698,
+        "mean": 0.002437565726102071,
+        "p95": 0.0044614431975115955
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 1,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 4.0000000000000036,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0302869668521453e-13,
+        "mean": 1.7680656946925683e-14,
+        "p95": 5.123796534383003e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 520,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 1,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 4.0000000000000036,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 3.125202150396249,
+        "mean": 0.7931782130779229,
+        "p95": 2.8203104568359603
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 58044
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 2,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 6.000000000000005,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.792218719975315e-14,
+        "p95": 5.123796534383003e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 1297,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 2,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 6.000000000000005,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 6.022854086201181,
+        "mean": 1.2607754384057919,
+        "p95": 5.119385034556549
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 57267
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 3,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 8.000000000000007,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0302869668521453e-13,
+        "mean": 1.845560745712917e-14,
+        "p95": 5.684341886080802e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 2320,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 3,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 8.000000000000007,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 8.845972997979624,
+        "mean": 1.3474754459977498,
+        "p95": 6.564879331888169
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 56244
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 4,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 9.999999999998899,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.8212069312151533e-14,
+        "p95": 5.51529477954916e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 1013,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 4,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 9.999999999998899,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 8.484397763372646,
+        "mean": 1.5022213101659516,
+        "p95": 4.105684645519267
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 57551
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 5,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 11.999999999998678,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.801117109343497e-14,
+        "p95": 5.1514348342607263e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 1671,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 5,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 11.999999999998678,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 6.940347850663224,
+        "mean": 2.1959027930697825,
+        "p95": 3.3472101955877402
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 56893
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 6,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 13.999999999998458,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.7873443538936192e-14,
+        "p95": 5.123796534383003e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 6,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 13.999999999998458,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.8549855985813146,
+        "mean": 0.4509948115568873,
+        "p95": 1.2010051083910265
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 7,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 15.999999999998238,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.799890170159635e-14,
+        "p95": 5.123796534383003e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 7,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 15.999999999998238,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 6.854449431869123,
+        "mean": 2.1151077288572937,
+        "p95": 3.988903297753601
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 8,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 17.999999999998018,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.8357872205483434e-14,
+        "p95": 5.684341886080802e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 2339,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 8,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 17.999999999998018,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 10.065433293268592,
+        "mean": 3.981586882381639,
+        "p95": 8.729780066912339
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 56225
+    },
+    {
+      "excluded_target_samples": 0,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 9,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 19.999999999997797,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 1.0247593068766006e-13,
+        "mean": 1.87187226607516e-14,
+        "p95": 5.684341886080802e-14
+      },
+      "stream": "primary",
+      "target_in_crop_samples": 58564
+    },
+    {
+      "excluded_target_samples": 4457,
+      "feature_reference_compatible": false,
+      "fresh_metric_depth_lineage_known": false,
+      "fresh_rgb_pose_witnessed": true,
+      "occlusion_validated": false,
+      "query": 9,
+      "raw_pixels": 65536,
+      "sampling_gap_ms": 19.999999999997797,
+      "source_crop_samples": 58564,
+      "source_metric_derivation": "offline from witnessed normalized depth and coefficients",
+      "source_pose_witnessed": true,
+      "static_world_camera_reprojection_model_px": {
+        "max": 14.91709216761422,
+        "mean": 2.813107506678879,
+        "p95": 10.61398391265698
+      },
+      "stream": "wrist",
+      "target_in_crop_samples": 54107
+    }
+  ],
+  "physical_task_registration_validated": false,
+  "queries": 10,
+  "registered_feature_errors_supported": false,
+  "renderer": {
+    "cases": [
+      {
+        "case": "front_128x128",
+        "max_world_plane_residual_m": 1.6177568844533141e-06,
+        "samples": 16134
+      },
+      {
+        "case": "front_160x96",
+        "max_world_plane_residual_m": 1.6177568844533141e-06,
+        "samples": 15222
+      },
+      {
+        "case": "tilted_128x128",
+        "max_world_plane_residual_m": 1.3813638892745672e-05,
+        "samples": 16139
+      },
+      {
+        "case": "tilted_160x96",
+        "max_world_plane_residual_m": 1.81099170122323e-05,
+        "samples": 15221
+      }
+    ],
+    "frames": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-renderer-ray-20261004-host81-gpu1-1453/frames.npz",
+      "sha256": "e31e1ffe7ee06611c65396351a2fe5906c61d3f3c4619a4e11fd6c3ddcf7f751"
+    },
+    "result": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-renderer-ray-20261004-host81-gpu1-1453/result.json",
+      "sha256": "d5e4295d7e77682734a8cf8aeb630f99100d19f1f7adc103f45a8b7e993c0044"
+    }
+  },
+  "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-sensor-origin-coherence-20261004-host81-gpu1-0555",
+  "statistics": {
+    "primary": {
+      "camera_query_samples": 10,
+      "excluded_target_samples": 0,
+      "max_camera_reprojection_model_px": 1.0302869668521453e-13,
+      "sample_weighted_mean_camera_reprojection_model_px": 1.807974576061713e-14,
+      "source_crop_samples": 585640,
+      "target_in_crop_samples": 585640
+    },
+    "wrist": {
+      "camera_query_samples": 10,
+      "excluded_target_samples": 13617,
+      "max_camera_reprojection_model_px": 14.91709216761422,
+      "sample_weighted_mean_camera_reprojection_model_px": 1.6291492152326708,
+      "source_crop_samples": 585640,
+      "target_in_crop_samples": 572023
+    }
+  },
+  "summary": {
+    "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-sensor-origin-coherence-20261004-host81-gpu1-0555/logs/EVAL-libero_spatial-openvla-2026_10_04-05_54_21--sensor-origin-coherence-shadow-subset-summary.json",
+    "sha256": "f6f380134f7658a25d05a3a400aae4a8b968580fc634d869fe31f72b7d4b7b4d"
+  }
+}

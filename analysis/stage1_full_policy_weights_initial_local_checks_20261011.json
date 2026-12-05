@@ -1,0 +1,14 @@
+{
+  "scope": "initial focused local CPU tests, before optional-library handling",
+  "command": "python -m unittest test_baseline_installed_weights test_baseline_model_references -v",
+  "local_python": "/home/satyam/miniforge3/envs/torch-gpu/bin/python",
+  "tests_run": 14,
+  "installed_weight_tests_passed": 13,
+  "errors": 1,
+  "exit_code": 1,
+  "unittest_elapsed_seconds": 0.006,
+  "error": "ModuleNotFoundError: No module named 'safetensors' in test_baseline_model_references import",
+  "all_passed": false,
+  "gpu_launches": 0,
+  "resolution": "Explicitly skip native safetensors tests locally when absent; run them on original remote runtime. No backend dependency or production code repair."
+}

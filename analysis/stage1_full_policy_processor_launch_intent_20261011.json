@@ -1,0 +1,16 @@
+{
+  "scope": "one DISTINCT original get_processor/AutoProcessor CPU connection, no policy/GPU",
+  "declared_at_utc": "2026-10-11T02:47:40.410577+00:00",
+  "host": "143.248.201.81",
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-20261011-host81-cpu-024740",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-parent-20261011-host81-cpu-024740",
+  "planned_processor_calls": 1,
+  "planned_reads": 2,
+  "planned_encoding_forward_calls": 0,
+  "source_book_sha256": "9ac6e32ae0a5458ce20a2148313c615f129b2a8dc7ad736fb50bcea89d16c290",
+  "planning_estimate_seconds": 90,
+  "timeout_seconds": 300,
+  "gpu_launches": 0,
+  "private_weight_staging": false,
+  "expected_latest_exit_utc": "2026-10-11T02:53:10.410624+00:00"
+}

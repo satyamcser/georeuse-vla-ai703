@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="9" skipped="0" tests="17" time="15.286" timestamp="2026-10-04T16:11:18.261082+09:00" hostname="user-System-Product-Name-81"><testcase classname="tests.test_isolated_decoder_reference" name="test_full_fresh_matches_native_layers_no_top_forward_cuda_or_counter_mutation" time="0.094"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+
+    def test_full_fresh_matches_native_layers_no_top_forward_cuda_or_counter_mutation(model):
+        hidden = torch.randn(1, 8, 16)
+        expected, expected_cache = native_prefix(model, hidden.clone())
+        saved, config = snapshot(model), copy.deepcopy(vars(model.config))
+        rng, python_rng, numpy_rng = torch.get_rng_state(), random.getstate(), np.random.get_state()
+        with (
+            patch.object(model, "forward", side_effect=AssertionError("top-level forbidden")),
+            patch.object(torch.cuda, "Event", side_effect=AssertionError("CUDA forbidden")),
+        ):
+&gt;           reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:89: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba1112c50&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_conditioned_actual_layer_equivalence_cache_storage_and_old_slots" time="0.012"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+
+    def test_conditioned_actual_layer_equivalence_cache_storage_and_old_slots(model):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:112: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba10e47c0&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[instance]" time="0.014" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[registered]" time="0.015" /><testcase classname="tests.test_isolated_decoder_reference" name="test_active_hooks_rejected_without_ownership_changes[cache]" time="0.012" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[training]" time="0.012" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[checkpoint]" time="0.011" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[pruning]" time="0.018" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[rope]" time="0.015" /><testcase classname="tests.test_isolated_decoder_reference" name="test_unsupported_model_contracts_fail_closed[static]" time="0.018" /><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[positions0]" time="0.015"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+positions = [1]
+
+    @pytest.mark.parametrize("positions", [[1], [2, 2], [3, 1], [-1, 2], [0, 8]])
+    def test_bad_actual_positions_and_single_append_branch_rejected(model, positions):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba117cdc0&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[positions1]" time="0.010"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+positions = [2, 2]
+
+    @pytest.mark.parametrize("positions", [[1], [2, 2], [3, 1], [-1, 2], [0, 8]])
+    def test_bad_actual_positions_and_single_append_branch_rejected(model, positions):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba112ec20&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[positions2]" time="0.012"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+positions = [3, 1]
+
+    @pytest.mark.parametrize("positions", [[1], [2, 2], [3, 1], [-1, 2], [0, 8]])
+    def test_bad_actual_positions_and_single_append_branch_rejected(model, positions):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba117c580&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[positions3]" time="0.014"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+positions = [-1, 2]
+
+    @pytest.mark.parametrize("positions", [[1], [2, 2], [3, 1], [-1, 2], [0, 8]])
+    def test_bad_actual_positions_and_single_append_branch_rejected(model, positions):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba0b7e800&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_bad_actual_positions_and_single_append_branch_rejected[positions4]" time="0.012"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+positions = [0, 8]
+
+    @pytest.mark.parametrize("positions", [[1], [2, 2], [3, 1], [-1, 2], [0, 8]])
+    def test_bad_actual_positions_and_single_append_branch_rejected(model, positions):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba117f5b0&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_failure_private_mutations_and_rng_restored_no_original_state_change" time="0.010"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+
+    def test_failure_private_mutations_and_rng_restored_no_original_state_change(model):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:192: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba1197700&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase><testcase classname="tests.test_isolated_decoder_reference" name="test_invalid_inputs_masks_cache_shapes_and_late_global_hook" time="0.009"><failure message="ValueError: Active method hook/override is unsupported">model = LlamaModel(
+  (embed_tokens): Embedding(64, 16)
+  (layers): ModuleList(
+    (0-3): 4 x LlamaDecoderLayer(
+      (self_...(input_layernorm): LlamaRMSNorm()
+      (post_attention_layernorm): LlamaRMSNorm()
+    )
+  )
+  (norm): LlamaRMSNorm()
+)
+
+    def test_invalid_inputs_masks_cache_shapes_and_late_global_hook(model):
+&gt;       reference = IsolatedDecoderReference(model)
+
+tests/test_isolated_decoder_reference.py:215: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+georeuse/experiments/isolated_decoder_reference.py:59: in __init__
+    self._validate_methods()
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = &lt;georeuse.experiments.isolated_decoder_reference.IsolatedDecoderReference object at 0x7f7ba0b7e7a0&gt;
+
+    def _validate_methods(self):
+        expected = {
+            self._model_class: LLAMA_SHA,
+            self._layer_class: LLAMA_SHA,
+            self.cache_class: CACHE_SHA,
+        }
+        for cls, sha in expected.items():
+            if _pin(cls)["sha256"] != sha:
+                raise ValueError("Loaded reference source differs from pinned contract")
+        for cls, names, sha in (
+            (self.cache_class, ("update", "from_legacy_cache"), CACHE_SHA),
+            (self._model_class, ("_update_causal_mask",), LLAMA_SHA),
+            (self._layer_class, ("forward",), LLAMA_SHA),
+        ):
+            for name in names:
+                if _pin(getattr(cls, name))["sha256"] != sha:
+&gt;                   raise ValueError("Active method hook/override is unsupported")
+E                   ValueError: Active method hook/override is unsupported
+
+georeuse/experiments/isolated_decoder_reference.py:127: ValueError</failure></testcase></testsuite></testsuites>

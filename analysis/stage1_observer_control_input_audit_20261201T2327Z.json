@@ -1,0 +1,176 @@
+{
+  "action_queries_attempted": 0,
+  "archive_root": "artifacts/remote/stage1-joint-frame-feature-20261004-host81-gpu1-1528",
+  "checkpoint_manifest_sha256": "d38ac944838d3e39a42fffc775fc1895fefe4ee9a58d90b9a0d7741781e8dac3",
+  "gpu_launch_authorized": false,
+  "historical_temporal_protocol": "cache-epoch",
+  "input_pairs_verified": [
+    {
+      "archive": "frame_coherence_episode_0000_query_0000.npz",
+      "archive_sha256": "795969b18b16f5a71fed869b4d902dbff31ca78ff15f83a9f14f1ffe5ad7b0e4",
+      "cache_input": null,
+      "episode": 0,
+      "faithful_upstream_proposed_previous_images": [
+        {
+          "dtype": "uint8",
+          "sha256": "4c2183d66d17204db2f85a70a28d0a7e663671a73d8bcd3ecc74438f237d01c4",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        },
+        {
+          "dtype": "uint8",
+          "sha256": "67a45d785333ab6f6af61d2e946ec502b9c7896fd10f873a22ea154b7fe54e69",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        }
+      ],
+      "fields": {
+        "prepared_state": {
+          "dtype": "float64",
+          "sha256": "373fb28631d2ca02dc917970aeca95d187979cdd8b76b35640b46c7908414c65",
+          "shape": [
+            8
+          ]
+        },
+        "query_primary_rgb": {
+          "dtype": "uint8",
+          "sha256": "4c2183d66d17204db2f85a70a28d0a7e663671a73d8bcd3ecc74438f237d01c4",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        },
+        "query_wrist_rgb": {
+          "dtype": "uint8",
+          "sha256": "67a45d785333ab6f6af61d2e946ec502b9c7896fd10f873a22ea154b7fe54e69",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        }
+      },
+      "historical_cache_epoch_previous_images": [
+        {
+          "dtype": "uint8",
+          "sha256": "4c2183d66d17204db2f85a70a28d0a7e663671a73d8bcd3ecc74438f237d01c4",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        },
+        {
+          "dtype": "uint8",
+          "sha256": "67a45d785333ab6f6af61d2e946ec502b9c7896fd10f873a22ea154b7fe54e69",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        }
+      ],
+      "independent_inputs_verified_on_cpu": true,
+      "query": 0
+    },
+    {
+      "archive": "frame_coherence_episode_0000_query_0001.npz",
+      "archive_sha256": "3e7ba05b20e7e904c1bcd23420d9a3fa6b5fdb663879d5d08246e66429c1ab4b",
+      "cache_input": "prior call return",
+      "episode": 0,
+      "faithful_upstream_proposed_previous_images": [
+        {
+          "dtype": "uint8",
+          "sha256": "b6cf1cf693911b33ae10bf7e8ae33877131767b7c6587a8f760566d24811a7e7",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        },
+        {
+          "dtype": "uint8",
+          "sha256": "beff53aa082ff4c6b8868cb248e4395f77c79ce5bc37e58cabb7395ab8881c83",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        }
+      ],
+      "fields": {
+        "prepared_state": {
+          "dtype": "float64",
+          "sha256": "1c78a652995a3f12ebad7acc00618a1b1f5af9365108d7de15dc2a27e9c26516",
+          "shape": [
+            8
+          ]
+        },
+        "query_primary_rgb": {
+          "dtype": "uint8",
+          "sha256": "b6cf1cf693911b33ae10bf7e8ae33877131767b7c6587a8f760566d24811a7e7",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        },
+        "query_wrist_rgb": {
+          "dtype": "uint8",
+          "sha256": "beff53aa082ff4c6b8868cb248e4395f77c79ce5bc37e58cabb7395ab8881c83",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        }
+      },
+      "historical_cache_epoch_previous_images": [
+        {
+          "dtype": "uint8",
+          "sha256": "4c2183d66d17204db2f85a70a28d0a7e663671a73d8bcd3ecc74438f237d01c4",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        },
+        {
+          "dtype": "uint8",
+          "sha256": "67a45d785333ab6f6af61d2e946ec502b9c7896fd10f873a22ea154b7fe54e69",
+          "shape": [
+            224,
+            224,
+            3
+          ]
+        }
+      ],
+      "independent_inputs_verified_on_cpu": true,
+      "query": 1
+    }
+  ],
+  "matched_inference_launched": false,
+  "proposed_observer_modes": [
+    "off",
+    "on"
+  ],
+  "proposed_temporal_protocol": "faithful-upstream",
+  "scope": "offline input readiness for proposed query-level ownership control",
+  "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "task_id": 0,
+  "task_suite": "libero_spatial",
+  "trace_sha256": {
+    "cache_slots.jsonl": "7ca84d9c3620a41507826df3dacea8c56f33561b203d0ca68dea5650e6f20a51",
+    "frame_coherence.jsonl": "a1e8da370cb464f6fd959dc548579c267e1b89236d62fc0915b7eb0b4fd13a95",
+    "temporal_frames.jsonl": "73acced783eafdeac293b1da84b721854e6f9848897219a3c992dae323698557"
+  },
+  "upstream_evaluator": "artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/run_libero_eval.py",
+  "upstream_evaluator_sha256": "b265b241a608138ce09a4426312fe6eb32a6327af2c1b45377677c6723ec1cf8"
+}

@@ -1,0 +1,118 @@
+{
+  "all_passed": true,
+  "hashes": {
+    "analysis/stage1_baseline_timing_report.py": {
+      "sha256": "8fe470a0c47f02024f655bec83a2cf6745021a2a8198fce57b9edd62ee302740",
+      "exact": true
+    },
+    "tests/test_baseline_timing_report.py": {
+      "sha256": "35923919493a2fd4dde522b0dcfba02da608f6eae593a63a0bb1459d82d0e3f8",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_validator_cpu_20261010.md": {
+      "sha256": "b98a0611ea24d7f88ffe5f59028e0f574fb02401245df984606e07d324d9e48c",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_validator_initial_20261010.json": {
+      "sha256": "8bd88f01a3a943b4c034378dbe5962ee52467d266003a2f965508f72956e678c",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_validator_checks_20261010.json": {
+      "sha256": "f8504e8d4663cecd7379cb1f611b2958a6ae41304091fc725fb28ae74b551e7b",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_validator_checks_final_20261010.json": {
+      "sha256": "86dda2571be4da3d7a98f8e7cab83efbcb7a321ccb9c1231de15d262c5dc9070",
+      "exact": true
+    },
+    "context.md": {
+      "sha256": "79106ec5f663f035a980e4256d1330540fd6997375510292e879f1f5d3a5164f",
+      "exact": true
+    },
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "sha256": "a28b291e25bd685516b7a46c9521dbe9c80feabf3ffe2e5874048a629257706d",
+      "exact": true
+    },
+    "analysis/stage1_registration_boundary_five_hour_work_plan_20261004.md": {
+      "sha256": "d20c82edd64c93c43d448706a9e60116bc6b7c64573b110d02cf67471119f0d6",
+      "exact": true
+    },
+    "analysis/stage1_closure_decision_20261010.md": {
+      "sha256": "0540191c5bdb46056cc8817d92f818b0bf1310d8ad6b6ae63e910a17d95c49c2",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_paired_profile.py": {
+      "sha256": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+      "exact": true
+    },
+    "GeoReuse-VLA_Final_Research_Specification.md": {
+      "sha256": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_query_timing.py": {
+      "sha256": "ab2823d3c362917cf0ea254606890b61a9942143e0aedd4fd998abb9f2a665bf",
+      "exact": true
+    },
+    "tests/test_baseline_query_timing.py": {
+      "sha256": "646e9ffa70ee12e5c40fc4d002dde6fb3b951033796ec862f47892f0d97563ac",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/cache-case.json": {
+      "sha256": "b26c165741ea6084d493030b7d032fefd8d055192d963020800530700fe3dfda",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/cache-missing-status-report.json": {
+      "sha256": "55d547280ea08f31bc7ab1cf2daf283a180b131f10c076f573ed596c71085472",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/cache-missing-status-trace.jsonl": {
+      "sha256": "1899cdd0cc8049c09fed1610ce7f2f12acbd55cfd32fc5dc14b104fe27a938c3",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/cache-report.json": {
+      "sha256": "3660b622fa96a057c1e0b4b936fc6fd6df2623e46e5b110638dce32aa76a01b0",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/cache-source-pins.json": {
+      "sha256": "3d7d618e7665d217f176bf893422cf4462c0ec7d49d66a95492693bcff1a87b9",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/cache-state-pins.json": {
+      "sha256": "21212586e677b0b166eb2261100a56c9cf01c1567ecd79c5de2505b2b6eb14e7",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/cache-trace.jsonl": {
+      "sha256": "6a38589cd86955643caff127a75a322c0046d077c972f44b267c35b2e0a6b5d6",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/full-inference-case.json": {
+      "sha256": "32f3abfb2484b348cf509f0d0c8106d053bfe5069476e0da3e2b7e113aec77a3",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/full-inference-report.json": {
+      "sha256": "247326a1df1bb43be52a6ccee8834b15efecc69c5c02ebfb76d605915c66d4e2",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/full-inference-source-pins.json": {
+      "sha256": "3d7d618e7665d217f176bf893422cf4462c0ec7d49d66a95492693bcff1a87b9",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/full-inference-state-pins.json": {
+      "sha256": "21212586e677b0b166eb2261100a56c9cf01c1567ecd79c5de2505b2b6eb14e7",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/full-inference-trace.jsonl": {
+      "sha256": "e4de10530b229128f2a3543f2f3b347d0d7d391b9423aede11b4ab85923df263",
+      "exact": true
+    },
+    "artifacts/cpu/baseline_timing_validator_synthetic_20261010/manifest.json": {
+      "sha256": "1ccbd468e978eac23cbdc9fe8a06fdacd89d7fdc789662153507653f6214d064",
+      "exact": true
+    }
+  },
+  "protected_files_unchanged": true,
+  "gpu_launches": 0,
+  "own_active_jobs": [],
+  "baseline_executable_connected": false,
+  "synthetic_examples_not_baseline_results": true
+}

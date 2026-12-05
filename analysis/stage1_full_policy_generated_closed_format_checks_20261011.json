@@ -1,0 +1,27 @@
+{
+  "initial_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n  --> georeuse/experiments/baseline_generated_config.py:63:25\n   |\n62 |         function = vars(module).get(name)\n   -         declarations = [node for node in generator_tree.body\n   -                         if type(node) is ast.FunctionDef and node.name == name]\n63 +         declarations = [\n64 +             node\n65 +             for node in generator_tree.body\n66 +             if type(node) is ast.FunctionDef and node.name == name\n67 +         ]\n68 |         if (\n   |\n\n1 file would be reformatted, 10 files already formatted\n",
+    "stderr": ""
+  },
+  "format_applied": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 10 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "final_format": {
+    "returncode": 0,
+    "stdout": "11 files already formatted\n",
+    "stderr": ""
+  }
+}

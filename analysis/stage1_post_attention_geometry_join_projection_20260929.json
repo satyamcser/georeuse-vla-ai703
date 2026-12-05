@@ -1,0 +1,51 @@
+{
+  "correspondence_root": "/rhome/satyam/projects/georeuse-vla/repo/artifacts/remote/libero-vla-cache-static-patch-probe/libero-spatial-task0-agentview-vla-cache-static-probe-20260929/artifacts",
+  "method_note": "Stress projection only: real primary-stream post-attention VLA-Cache token ids from one rollout are joined with separate agentview camera-shift geometry correspondences. This is not a same-frame direct rollout geometry measurement.",
+  "rows": [
+    {
+      "camera_shift_x_m": 0.0,
+      "mean_post_attention_candidate_count": 89.11111111111111,
+      "mean_recompute_count": 0.0,
+      "mean_recompute_rate": 0.0,
+      "mean_reuse_rate": 1.0,
+      "mean_same_token_reuse_count": 89.11111111111111,
+      "mean_transport_rate": 0.0,
+      "mean_transported_token_count": 0.0,
+      "trace_call_count": 9
+    },
+    {
+      "camera_shift_x_m": 0.01,
+      "mean_post_attention_candidate_count": 89.11111111111111,
+      "mean_recompute_count": 8.333333333333334,
+      "mean_recompute_rate": 0.09431536499512591,
+      "mean_reuse_rate": 0.9056846350048742,
+      "mean_same_token_reuse_count": 80.77777777777777,
+      "mean_transport_rate": 0.0,
+      "mean_transported_token_count": 0.0,
+      "trace_call_count": 9
+    },
+    {
+      "camera_shift_x_m": 0.03,
+      "mean_post_attention_candidate_count": 89.11111111111111,
+      "mean_recompute_count": 63.77777777777778,
+      "mean_recompute_rate": 0.7129551899461954,
+      "mean_reuse_rate": 0.28704481005380456,
+      "mean_same_token_reuse_count": 24.333333333333332,
+      "mean_transport_rate": 0.01126622596463684,
+      "mean_transported_token_count": 1.0,
+      "trace_call_count": 9
+    },
+    {
+      "camera_shift_x_m": 0.05,
+      "mean_post_attention_candidate_count": 89.11111111111111,
+      "mean_recompute_count": 68.11111111111111,
+      "mean_recompute_rate": 0.7620589743142115,
+      "mean_reuse_rate": 0.23794102568578845,
+      "mean_same_token_reuse_count": 10.0,
+      "mean_transport_rate": 0.12423245746976315,
+      "mean_transported_token_count": 11.0,
+      "trace_call_count": 9
+    }
+  ],
+  "trace_jsonl": "/rhome/satyam/projects/georeuse-vla/repo/artifacts/remote/stage1-vla-cache-attention-trace/with-cache-tasks-0-trials-1-seed-7-20260929Tstage1/vla_cache_selection_trace.jsonl"
+}

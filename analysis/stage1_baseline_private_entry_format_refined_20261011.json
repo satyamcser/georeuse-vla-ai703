@@ -1,0 +1,19 @@
+{
+  "before_pins": {
+    "baselines/vla_cache/run_libero_private_baseline.py": "067f2a0ef98a41458e3392ca94573e5204a4299fcf1e3caf686daedc96158100",
+    "tests/test_baseline_private_entry.py": "0a0bfa407143266abfe64fb45a530ee1a9e33ab73e0f9425c1d62ebbde36c4a3",
+    "georeuse/experiments/baseline_runtime_capture.py": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+    "tests/test_baseline_runtime_capture.py": "33d430cbdfbe060c1d2147d757bd8e40dd1a8a39bee4cd8e3f7ca288036e6d47",
+    "pyproject.toml": "889c938fc1b582d2c0c1dceec2524ac4e1c0988d0f85ffd033d5febd73bc1ae7"
+  },
+  "returncode": 0,
+  "stdout": "1 file reformatted, 3 files left unchanged\n",
+  "stderr": "",
+  "after_pins": {
+    "baselines/vla_cache/run_libero_private_baseline.py": "67636efe902a8f5c1e17726ec5349b75991af73093f5f6bc3955e7428e968b3e",
+    "tests/test_baseline_private_entry.py": "0a0bfa407143266abfe64fb45a530ee1a9e33ab73e0f9425c1d62ebbde36c4a3",
+    "georeuse/experiments/baseline_runtime_capture.py": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+    "tests/test_baseline_runtime_capture.py": "33d430cbdfbe060c1d2147d757bd8e40dd1a8a39bee4cd8e3f7ca288036e6d47"
+  },
+  "pyproject_unchanged": true
+}

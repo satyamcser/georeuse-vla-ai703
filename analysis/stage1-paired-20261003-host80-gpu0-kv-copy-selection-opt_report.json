@@ -1,0 +1,375 @@
+{
+  "root": "artifacts/remote/stage1-paired-20261003-host80-gpu0-kv-copy-selection-opt",
+  "complete": true,
+  "host": "user-System-Product-Name",
+  "physical_gpu": "0",
+  "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+  "profile_trace_mode": "production",
+  "transport_source_sha256": "5387a2f6c51880b4651b8fad4be5fc582d2eb91113da7552eda29f88d1cbb656",
+  "aggregate": {
+    "official": {
+      "successes": 24,
+      "episodes": 24,
+      "all_query_timing": {
+        "queries": 312,
+        "mean_ms": 223.02481659294872,
+        "median_ms": 212.85364950000002,
+        "p95_ms": 231.991602
+      },
+      "warmed_query_timing": {
+        "queries": 258,
+        "mean_ms": 213.9564023875969,
+        "median_ms": 212.541437,
+        "p95_ms": 227.94454905
+      },
+      "matched_episode_mean_ms": 213.9488480131015,
+      "reported_mean_step_ms": 195.86169166666667
+    },
+    "georeuse": {
+      "successes": 24,
+      "episodes": 24,
+      "all_query_timing": {
+        "queries": 312,
+        "mean_ms": 230.32491011538463,
+        "median_ms": 218.96453350000002,
+        "p95_ms": 249.91824334999995
+      },
+      "warmed_query_timing": {
+        "queries": 258,
+        "mean_ms": 220.39987159302325,
+        "median_ms": 218.30517700000001,
+        "p95_ms": 235.46299575
+      },
+      "matched_episode_mean_ms": 220.43540058810635,
+      "reported_mean_step_ms": 196.79875416666667
+    }
+  },
+  "cases": [
+    {
+      "case": "case-00-official-seed-7",
+      "label": "official",
+      "seed": 7,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 222.33385576923078,
+        "median_ms": 212.303151,
+        "p95_ms": 227.98149845
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 213.24294313953487,
+        "median_ms": 212.056664,
+        "p95_ms": 225.2291613
+      }
+    },
+    {
+      "case": "case-01-georeuse-seed-7",
+      "label": "georeuse",
+      "seed": 7,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 230.69087578846154,
+        "median_ms": 220.59436449999998,
+        "p95_ms": 241.63356684999997
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 221.61940344186047,
+        "median_ms": 219.988928,
+        "p95_ms": 236.34861990000002
+      }
+    },
+    {
+      "case": "case-02-georeuse-seed-7",
+      "label": "georeuse",
+      "seed": 7,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 231.82359025,
+        "median_ms": 220.339768,
+        "p95_ms": 252.2012646
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 221.78828472093022,
+        "median_ms": 219.860827,
+        "p95_ms": 233.2337177
+      }
+    },
+    {
+      "case": "case-03-official-seed-7",
+      "label": "official",
+      "seed": 7,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 224.25989707692307,
+        "median_ms": 214.28279550000002,
+        "p95_ms": 233.55367379999996
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 215.49029772093024,
+        "median_ms": 214.051653,
+        "p95_ms": 229.4280132
+      }
+    },
+    {
+      "case": "case-04-georeuse-seed-11",
+      "label": "georeuse",
+      "seed": 11,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 232.54557311538463,
+        "median_ms": 220.650124,
+        "p95_ms": 246.51674549999993
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 221.75998279069768,
+        "median_ms": 220.323519,
+        "p95_ms": 235.426911
+      }
+    },
+    {
+      "case": "case-05-official-seed-11",
+      "label": "official",
+      "seed": 11,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 225.4680953076923,
+        "median_ms": 215.65388000000002,
+        "p95_ms": 231.991602
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 215.76468690697675,
+        "median_ms": 214.198072,
+        "p95_ms": 228.380683
+      }
+    },
+    {
+      "case": "case-06-official-seed-11",
+      "label": "official",
+      "seed": 11,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 222.66247859615385,
+        "median_ms": 212.91451949999998,
+        "p95_ms": 228.49631
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 213.53681118604652,
+        "median_ms": 212.657482,
+        "p95_ms": 227.5916331
+      }
+    },
+    {
+      "case": "case-07-georeuse-seed-11",
+      "label": "georeuse",
+      "seed": 11,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 229.47029326923078,
+        "median_ms": 218.666729,
+        "p95_ms": 245.24808115
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 219.89944406976744,
+        "median_ms": 217.715834,
+        "p95_ms": 234.27588509999998
+      }
+    },
+    {
+      "case": "case-08-official-seed-13",
+      "label": "official",
+      "seed": 13,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 221.93962671153847,
+        "median_ms": 212.10676,
+        "p95_ms": 233.78404309999996
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 213.16902009302325,
+        "median_ms": 212.066684,
+        "p95_ms": 227.3079734
+      }
+    },
+    {
+      "case": "case-09-georeuse-seed-13",
+      "label": "georeuse",
+      "seed": 13,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 230.23256392307692,
+        "median_ms": 217.7239825,
+        "p95_ms": 247.8777255
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 220.07292218604653,
+        "median_ms": 216.991158,
+        "p95_ms": 244.35220189999998
+      }
+    },
+    {
+      "case": "case-10-georeuse-seed-13",
+      "label": "georeuse",
+      "seed": 13,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 227.18656434615383,
+        "median_ms": 215.8528275,
+        "p95_ms": 247.53457714999993
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 217.25919234883722,
+        "median_ms": 215.510152,
+        "p95_ms": 229.7354972
+      }
+    },
+    {
+      "case": "case-11-official-seed-13",
+      "label": "official",
+      "seed": 13,
+      "successes": 4,
+      "all_queries": {
+        "queries": 52,
+        "mean_ms": 221.48494609615383,
+        "median_ms": 210.97885300000002,
+        "p95_ms": 235.84258419999998
+      },
+      "warmed_queries": {
+        "queries": 43,
+        "mean_ms": 212.53465527906977,
+        "median_ms": 210.455554,
+        "p95_ms": 227.8217007
+      }
+    }
+  ],
+  "matched_task_seed_pairs": [
+    {
+      "seed": 7,
+      "task": 0,
+      "official_ms": 215.21906042857142,
+      "georeuse_ms": 222.25349264285714,
+      "delta_ms": 7.034432214285715,
+      "delta_pct": 3.268498710234058
+    },
+    {
+      "seed": 7,
+      "task": 1,
+      "official_ms": 214.58565870833334,
+      "georeuse_ms": 221.37965137499998,
+      "delta_ms": 6.7939926666666395,
+      "delta_pct": 3.1660981948011226
+    },
+    {
+      "seed": 7,
+      "task": 2,
+      "official_ms": 211.91846490909091,
+      "georeuse_ms": 222.4960688181818,
+      "delta_ms": 10.577603909090897,
+      "delta_pct": 4.991355478923695
+    },
+    {
+      "seed": 7,
+      "task": 9,
+      "official_ms": 215.7769413076923,
+      "georeuse_ms": 221.03679026923078,
+      "delta_ms": 5.2598489615384665,
+      "delta_pct": 2.437632552237386
+    },
+    {
+      "seed": 11,
+      "task": 0,
+      "official_ms": 216.31726007142856,
+      "georeuse_ms": 222.5617262857143,
+      "delta_ms": 6.244466214285723,
+      "delta_pct": 2.8867165811104405
+    },
+    {
+      "seed": 11,
+      "task": 1,
+      "official_ms": 214.33413779166668,
+      "georeuse_ms": 221.25532916666668,
+      "delta_ms": 6.9211913750000065,
+      "delta_pct": 3.229159594598702
+    },
+    {
+      "seed": 11,
+      "task": 2,
+      "official_ms": 213.85185527272728,
+      "georeuse_ms": 218.19943013636362,
+      "delta_ms": 4.347574863636339,
+      "delta_pct": 2.0329844031943685
+    },
+    {
+      "seed": 11,
+      "task": 9,
+      "official_ms": 214.72164053846154,
+      "georeuse_ms": 221.7298393846154,
+      "delta_ms": 7.008198846153846,
+      "delta_pct": 3.2638530651029174
+    },
+    {
+      "seed": 13,
+      "task": 0,
+      "official_ms": 211.6237602857143,
+      "georeuse_ms": 218.52005685714283,
+      "delta_ms": 6.896296571428536,
+      "delta_pct": 3.2587534415406907
+    },
+    {
+      "seed": 13,
+      "task": 1,
+      "official_ms": 214.056852375,
+      "georeuse_ms": 216.754909625,
+      "delta_ms": 2.698057250000005,
+      "delta_pct": 1.2604395608290813
+    },
+    {
+      "seed": 13,
+      "task": 2,
+      "official_ms": 211.08330404545455,
+      "georeuse_ms": 217.77325672727272,
+      "delta_ms": 6.68995268181817,
+      "delta_pct": 3.1693424129733914
+    },
+    {
+      "seed": 13,
+      "task": 9,
+      "official_ms": 213.89724042307694,
+      "georeuse_ms": 221.26425576923077,
+      "delta_ms": 7.367015346153835,
+      "delta_pct": 3.4441843810524553
+    }
+  ],
+  "matched_mean_delta_ms": 6.486552575004848,
+  "seed_cluster_bootstrap_95pct_ms": [
+    5.912830462350136,
+    7.4164694378954295
+  ],
+  "limitations": [
+    "Repeated deterministic trials are timing repeats, not independent quality samples.",
+    "Only three seed blocks; bootstrap intervals are descriptive, not a final significance claim.",
+    "Pre-case occupancy snapshots cannot guarantee GPU exclusivity during each case.",
+    "Query timing measures full get_action action-chunk latency, not individual control steps.",
+    "GeoReuse diagnostic geometry timing and KV summary trace writes were disabled."
+  ]
+}

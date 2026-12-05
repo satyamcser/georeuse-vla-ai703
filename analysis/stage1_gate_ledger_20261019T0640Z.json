@@ -1,0 +1,83 @@
+{
+  "schema": "stage1-current-gate-ledger-v4",
+  "checked_at_utc": "2026-10-19T06:40:00Z",
+  "stage1_certified": false,
+  "gates": {
+    "1_actual_python_source_config": "FAIL",
+    "2_private_bytes_installed_consumption": "FAIL",
+    "3_processor_tokenizer_native_backend": "UNKNOWN",
+    "4_noninterference_ownership": "UNKNOWN",
+    "5_real_cli_file_effects": "FAIL",
+    "6_staging_capacity_duration": "UNKNOWN",
+    "7_gpu_exit_mirror": "PASS",
+    "8_predeclared_matched_protocol": "UNKNOWN / INADMISSIBLE"
+  },
+  "denominators": {
+    "fresh_private_copy": {"planned": 1, "attempted": 1, "completed": 1, "reusable": 0},
+    "initialization_witness": {"planned": 1, "attempted": 1, "returned": 1, "accepted": 0},
+    "required_loader_files": {"planned": 6, "attempted": 6, "completed": 6, "accepted": 0},
+    "inference": {"planned": 0, "attempted": 0, "completed": 0},
+    "get_action": {"planned": 0, "attempted": 0, "completed": 0},
+    "matched_full_inference": {"admissible": 0, "attempted": 0, "completed": 0}
+  },
+  "fresh_private_copy": {
+    "staging_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261019T0631Z",
+    "integrity_sha256": "2ad7b919b5a7bc9963f6ac8ef6fdf96f7f739d2edc0a87640d9ca2b3c63332b9",
+    "integrity_valid": true,
+    "source_file_count": 268,
+    "private_file_count": 25,
+    "private_copy_bytes": 15939159399,
+    "private_link_count_one": true,
+    "private_distinct_source_inodes": true,
+    "reusable_after_witness": false,
+    "upstream_added_file": "config.json.back.20261019_153741",
+    "upstream_added_sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+  },
+  "witness": {
+    "host": "143.248.201.68",
+    "hostname": "user-desktop",
+    "physical_gpu": 0,
+    "gpu_uuid": "GPU-248ba6e0-7e5a-413b-d9a8-48ab3f5d3554",
+    "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-gpu-init-20261019T0640Z",
+    "runner_pid": 2922864,
+    "runner_returncode": 1,
+    "runner_exited": true,
+    "gpu_release_verified": true,
+    "prelaunch_free_mib": 24086,
+    "post_exit_free_mib": 24086,
+    "post_exit_compute_pids": [],
+    "reference_sha256": "cb0874c61bf61c0c157ca465edbd7b0af6cd7899aa762002316886a31e978516",
+    "runtime_manifest_sha256": "d2bed6a4ea5a7062dd3b7b3b36969623883aa99a4f6fb1674e5a8841bec66512",
+    "runtime_source_reference_count": 41,
+    "runtime_source_actual_count": 41,
+    "runtime_source_keys_and_values_match": true,
+    "full_composition_extra_source_count": 1,
+    "full_composition_extra_source": "analysis/stage1_baseline_timing_report.py",
+    "generated_model_export_identity_matches": false,
+    "generated_model_direct_bases": [
+      "transformers_modules.openvla-7b-oft-finetuned-libero-spatial.modeling_prismatic.OpenVLAForActionPrediction",
+      "transformers.generation.utils.GenerationMixin"
+    ],
+    "initialize_calls": 1,
+    "inference_calls": 0,
+    "get_action_calls": 0,
+    "six_loader_calls_completed": 6,
+    "evidence_accepted": false,
+    "reconciliation_artifact": "analysis/stage1_actual_policy_gpu_init_reconciliation_20261019T0640Z.json"
+  },
+  "formal_acceptance_contract": "absent",
+  "pending": [
+    "Resolve the extra baseline_timing_report.py callable source against exact original API/source authority without broadening the source union.",
+    "Represent the post-loader generated model class narrowly and fail closed while preserving the loader-returned versus generated identity distinction.",
+    "Use a new isolated copy for any future witness; the 20261019T0631Z copy is permanently non-reusable.",
+    "Do not run matched full inference or claim formal certification without all prerequisite gates and an authoritative acceptance/statistical contract."
+  ],
+  "evidence_hashes": {
+    "runtime_delta": "bd5fa80fc57f5e9223c2e649dfcc9ba703be25170f1cb8fe7b9a011a5caa26b2",
+    "gpu_reference_v5": "cb0874c61bf61c0c157ca465edbd7b0af6cd7899aa762002316886a31e978516",
+    "fresh_integrity": "2ad7b919b5a7bc9963f6ac8ef6fdf96f7f739d2edc0a87640d9ca2b3c63332b9",
+    "gpu_witness": "0df702ba78c11cb98f30243e3cad7dbb97cd11e5c016115d9d2b1323a9b1fb3e",
+    "launch_status": "180e17feef59311050c87f4b8768937bb4367544d75406fd0f0f72eb92b8a89f",
+    "class_export_diagnostic": "6d59426cd426fd3350f197dbb1a77f4d9d7df7b49916fab90a04c13b413cb284"
+  }
+}

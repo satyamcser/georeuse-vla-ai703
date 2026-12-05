@@ -1,0 +1,55 @@
+{
+  "schema": "stage1-current-gate-ledger-v2",
+  "checked_at_utc": "2026-10-19T06:05:47Z",
+  "window": {
+    "start_utc": "2026-10-19T05:29:25Z",
+    "deadline_utc": "2026-10-19T08:29:25Z"
+  },
+  "stage1_certified": false,
+  "gates": {
+    "1_actual_python_source_config": "FAIL",
+    "2_private_bytes_installed_consumption": "UNKNOWN",
+    "3_processor_tokenizer_native_backend": "UNKNOWN",
+    "4_noninterference_ownership": "UNKNOWN",
+    "5_real_cli_file_effects": "FAIL",
+    "6_staging_capacity_duration": "UNKNOWN",
+    "7_gpu_exit_mirror": "PASS",
+    "8_predeclared_matched_protocol": "UNKNOWN"
+  },
+  "denominators": {
+    "fresh_private_copy": {"planned": 1, "attempted": 1, "completed": 1, "reusable": 0},
+    "initialization_witness": {"planned": 1, "attempted": 1, "returned": 1, "accepted": 0},
+    "required_loader_files": {"planned": 6, "attempted": 6, "completed": 6, "accepted": 0},
+    "inference": {"planned": 0, "attempted": 0, "completed": 0},
+    "get_action": {"planned": 0, "attempted": 0, "completed": 0},
+    "matched_full_inference": {"admissible": 0, "attempted": 0, "completed": 0}
+  },
+  "witness": {
+    "host": "143.248.201.68",
+    "physical_gpu": 0,
+    "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-gpu-init-20261019T0554Z",
+    "runner_exited": true,
+    "runner_exit_code": 1,
+    "gpu_released": true,
+    "source_reference_count": 37,
+    "required_loader_calls_completed": 6,
+    "inference_calls": 0,
+    "get_action_calls": 0,
+    "evidence_accepted": false
+  },
+  "file_effect": {
+    "source_unchanged": true,
+    "expected_private_files_unchanged": true,
+    "private_membership_unchanged": false,
+    "private_copy_reusable": false,
+    "upstream_added_file": "config.json.back.20261019_145312",
+    "upstream_added_sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6",
+    "repair_performed": false
+  },
+  "formal_acceptance_contract": "absent",
+  "pending": [
+    "Diagnose the live runtime-source mismatch from pinned original APIs.",
+    "Use a new isolated private copy for any future witness.",
+    "Do not run matched inference until all prerequisite gates are positive."
+  ]
+}

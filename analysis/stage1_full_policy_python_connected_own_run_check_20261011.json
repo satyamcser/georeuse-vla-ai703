@@ -1,0 +1,16 @@
+{
+  "host": "user-System-Product-Name-81",
+  "own_runner_pid": 2506962,
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-python-20261011-host81-cpu-031555",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-python-parent-20261011-host81-cpu-031555",
+  "started_utc": "2026-10-11T03:15:56.063561+00:00",
+  "gpu_launches": 0,
+  "timeout_seconds": 300,
+  "own_pid_ps": "2506962       01:18 90.0 /rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/bin/python -m analysis.stage1_full_policy_python_connection --execute --book /rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_full_policy_python_connected_source_book_20261011.json --book-sha256 e1b95becc924726e780953327822c66e714d5c513cac40f7d15dc6f63f96bddb --runroot /rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-python-20261011-host81-cpu-031555\n",
+  "exit_receipt_present": false,
+  "checked_at_utc": "2026-10-11T03:17:13.578887+00:00",
+  "expected_latest_exit_utc": "2026-10-11T03:21:25.577502+00:00",
+  "physical_gpu": null,
+  "gpu_job": false,
+  "scope": "exact own original config-class CPU import/negative diagnostic; not inference"
+}

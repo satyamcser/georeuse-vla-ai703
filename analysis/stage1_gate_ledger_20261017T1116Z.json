@@ -1,0 +1,151 @@
+{
+  "schema": "stage1-current-gate-ledger-v1",
+  "checked_at_utc": "2026-10-17T11:16:18Z",
+  "scope": "post-initialization-attempt ledger and independently derived source-reference correction",
+  "complete_gate_counts": {
+    "pass": 1,
+    "fail": 2,
+    "unknown": 5
+  },
+  "gates": {
+    "1_actual_python_source_config": {
+      "status": "fail",
+      "reason": "The one live initialization returned the real five-component policy but the post-setup required-role source comparison rejected the stale 35-source declaration.",
+      "verified": [
+        "The pinned 45-source runtime manifest remained exact and unchanged.",
+        "Offline AST derivation proved that _snapshot directly adds _inspect_callables and file_pin.",
+        "Corrected v4 reference contains 37 runtime sources and leaves the 49-source complete composition set unchanged."
+      ],
+      "pending": [
+        "A future separately authorized live initialization must validate the corrected 37-source reference."
+      ]
+    },
+    "2_private_bytes_installed_consumption": {
+      "status": "unknown",
+      "verified": [
+        "Fresh 25-file, 15939159399-byte copy passed complete hash, regular-file, link-count-one and distinct-inode checks.",
+        "All four model shards, the proprio projector and the action head completed exactly one loader call each."
+      ],
+      "pending": [
+        "The source gate rejected before installed model/head/proprio state and composite checkpoint consumption could be accepted."
+      ]
+    },
+    "3_processor_tokenizer_native_backend": {
+      "status": "unknown",
+      "verified": [
+        "The live policy returned the expected model, processor, action-head and proprio root classes.",
+        "The generated model class diagnostic passed its declared class-export scope."
+      ],
+      "pending": [
+        "Full tokenizer state, native binding and backend association did not reach accepted post-setup evidence."
+      ]
+    },
+    "4_noninterference_ownership": {
+      "status": "unknown",
+      "verified": [
+        "Owned hooks were restored, cleanup completed, the dynamic cache was unchanged and CUDA memory was released.",
+        "The witness requested zero inference and zero get_action calls."
+      ],
+      "pending": [
+        "The rejected post-setup path did not complete the full before/after tensor, config, RNG and counter proof."
+      ]
+    },
+    "5_real_cli_file_effects": {
+      "status": "fail",
+      "verified": [
+        "The complete 268-file original source tree remained byte-exact with no membership or symlink changes.",
+        "All 25 expected private files remained byte-exact, regular, single-link and distinct from source inodes.",
+        "Upstream initialization added config.json.back.20261017_200804 inside the private checkpoint.",
+        "The added 60711-byte regular file has SHA-256 bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6.",
+        "The altered private copy was preserved without repair and marked non-reusable."
+      ],
+      "pending": [
+        "A future live witness requires a new independently audited private copy and must preserve any new upstream write as evidence."
+      ]
+    },
+    "6_staging_capacity_duration": {
+      "status": "unknown",
+      "verified": [
+        "Full 268-file source audit took 76.5734154820675 seconds.",
+        "Private materialization took 89.92339063202962 seconds.",
+        "The rejected GPU witness exited in 265.91375929897185 seconds."
+      ],
+      "pending": [
+        "Accepted setup, observation, workload, cleanup and mirror upper bounds are incomplete."
+      ]
+    },
+    "7_gpu_exit_mirror": {
+      "status": "pass",
+      "verified": [
+        "Seven permitted hosts were inventoried with .66 excluded.",
+        "The selected .81 GPU0 UUID was checked before launch and after exit.",
+        "Runner and launcher exited, GPU0 returned to 24091 MiB free, zero utilization and no compute occupants.",
+        "The complete failed run was mirrored locally with exact hashes."
+      ],
+      "pending": []
+    },
+    "8_predeclared_matched_protocol": {
+      "status": "unknown",
+      "verified": [],
+      "pending": [
+        "All prior engineering gates are not positive, so matched inference remains inadmissible.",
+        "No authoritative tolerance or statistical acceptance contract exists."
+      ]
+    }
+  },
+  "denominators": {
+    "fresh_private_copy": {"planned": 1, "attempted": 1, "completed": 1, "reusable_after_initialization": 0},
+    "initialization_witness": {"planned": 1, "attempted": 1, "initialize_returned": 1, "accepted": 0},
+    "required_loader_files": {"planned": 6, "attempted": 6, "completed_calls": 6, "accepted_consumption": 0},
+    "get_action_calls": {"planned": 0, "attempted": 0, "completed": 0},
+    "inference_calls": {"planned": 0, "attempted": 0, "completed": 0},
+    "matched_full_inference_validation": {"conditionally_planned": 1, "admissible": 0, "attempted": 0, "completed": 0}
+  },
+  "source_reference_correction": {
+    "runtime_sources_before": 35,
+    "runtime_sources_after": 37,
+    "complete_expected_sources": 49,
+    "added": [
+      "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py",
+      "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_capture.py"
+    ],
+    "v4_reference_sha256": "52eeec23c72edadaf095d09b10e277703b4103d2401830b2b0af7e45415b6ac4",
+    "repair_evidence_sha256": "4064957a66c2bf4a464a12031794b34e20f3df06a17a8896d5d8b2fb2d09ee00",
+    "projection_evidence_sha256": "6bebfacc7d8e1967825745e6667652962f0255af91a4f3c3b1224bea3cf3c3f5",
+    "manifest_sources": 45,
+    "exact_runtime_projection_sources": 37,
+    "excluded_nonruntime_observer_sources": 8,
+    "broad_manifest_union_used": false,
+    "candidate_runtime_state_used": false
+  },
+  "gpu_witness": {
+    "host": "143.248.201.81",
+    "hostname": "user-System-Product-Name-81",
+    "physical_gpu": 0,
+    "gpu_uuid": "GPU-0e46d149-8a00-bc4c-26a6-2a0dae28eb68",
+    "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-gpu-init-20261017T1105Z",
+    "runner_pid": 910334,
+    "launcher_pid": 910224,
+    "runner_exited": true,
+    "launcher_exited": true,
+    "gpu_released": true,
+    "witness_sha256": "282748c8f49d1f5955349ea745d9149969575f8bdd73df7171fabb9b7d3daa97",
+    "launch_status_sha256": "deaa45755b06a64265b546016f3dba5e057c521c8b81dd7cf63af7fed0ec4965",
+    "evidence_valid": false
+  },
+  "postinit_file_effect": {
+    "audit_sha256": "bb84fd9b02ceef59c901ead8b7eea6e8471fbda8cac1d88321261ce7a1e86e75",
+    "source_unchanged": true,
+    "private_expected_files_unchanged": true,
+    "private_membership_unchanged": false,
+    "private_copy_reusable": false,
+    "added_path": "config.json.back.20261017_200804",
+    "added_bytes": 60711,
+    "added_sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6",
+    "repair_performed": false
+  },
+  "active_owned_jobs": [],
+  "matched_inference_launch_admissible": false,
+  "formal_stage1_acceptance": "not_certified",
+  "stage1_exit_certified": false
+}

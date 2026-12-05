@@ -1,0 +1,10 @@
+{
+  "scope": "Expanded CPU launcher controls, not live-policy validation",
+  "tests": 13,
+  "returncode": 1,
+  "errors": 1,
+  "elapsed_seconds": 0.012,
+  "blocker": "Misplaced inventory fixture assertions in newly added containment test raised NameError",
+  "gpu_launches": 0,
+  "stage1_exit_certified": false
+}

@@ -1,0 +1,74 @@
+{
+  "root": "artifacts/remote/stage1-3090-memory-fit-probe-20261003-host79-gpu0",
+  "complete": true,
+  "host": "user-System-Product-Name",
+  "physical_gpu": "0",
+  "gpu_uuid": "GPU-ca3860ed-7a33-490b-a167-f0874335b440",
+  "minimum_free_mib": 23000,
+  "transport_source_sha256": "5387a2f6c51880b4651b8fad4be5fc582d2eb91113da7552eda29f88d1cbb656",
+  "cases": [
+    {
+      "case": "case-00-official-seed-7",
+      "label": "official",
+      "successes": 4,
+      "episodes": 4,
+      "reported_mean_step_ms": 246.82565,
+      "all_query_timing": {
+        "queries": 52,
+        "mean_ms": 288.1873736538462,
+        "median_ms": 237.18427450000001,
+        "p95_ms": 476.6931082
+      },
+      "warmed_query_timing": {
+        "queries": 43,
+        "mean_ms": 248.77872553488373,
+        "median_ms": 236.957202,
+        "p95_ms": 272.144154
+      },
+      "runner_elapsed_seconds": 110.26076574996114,
+      "peak_allocated_gib": 16.179096698760986,
+      "peak_reserved_gib": 16.556640625,
+      "free_at_end_gib": 6.2503662109375,
+      "total_gib": 23.69110107421875,
+      "memory_scope": "PyTorch allocator peaks; final free memory includes other CUDA allocations."
+    },
+    {
+      "case": "case-01-georeuse-seed-7",
+      "label": "georeuse",
+      "successes": 4,
+      "episodes": 4,
+      "reported_mean_step_ms": 221.86165,
+      "all_query_timing": {
+        "queries": 52,
+        "mean_ms": 277.1082748846154,
+        "median_ms": 249.061356,
+        "p95_ms": 365.77236604999985
+      },
+      "warmed_query_timing": {
+        "queries": 43,
+        "mean_ms": 257.6423260697674,
+        "median_ms": 248.843961,
+        "p95_ms": 304.07924030000004
+      },
+      "runner_elapsed_seconds": 56.52536617219448,
+      "peak_allocated_gib": 16.173258304595947,
+      "peak_reserved_gib": 16.498046875,
+      "free_at_end_gib": 6.3089599609375,
+      "total_gib": 23.69110107421875,
+      "memory_scope": "PyTorch allocator peaks; final free memory includes other CUDA allocations."
+    }
+  ],
+  "total_probe_runtime_seconds": 166.78613192215562,
+  "projected_full_runtime_minutes": 16.67861319221556,
+  "max_peak_reserved_gib": 16.556640625,
+  "min_free_at_end_gib": 6.2503662109375,
+  "median_warmed_query_ms": {
+    "official": 236.957202,
+    "georeuse": 248.843961
+  },
+  "limitations": [
+    "This two-case probe checks runtime and allocator-memory fit only; it is not a full latency or quality comparison.",
+    "PyTorch allocator peaks exclude non-PyTorch allocations such as simulator or driver allocations.",
+    "Full-batch runtime projection assumes the same host/device conditions remain available and uncontended."
+  ]
+}

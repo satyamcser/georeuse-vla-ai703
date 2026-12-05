@@ -1,0 +1,97 @@
+{
+  "checked_at_utc": "2026-10-17T11:03:01Z",
+  "evidence_valid": true,
+  "scope": "pre-initialization gate ledger after fresh private-copy materialization and integrity audit",
+  "complete_gate_counts": {
+    "pass": 0,
+    "fail": 0,
+    "unknown": 8
+  },
+  "gates": {
+    "1_actual_python_source_config": {
+      "status": "unknown",
+      "verified": [
+        "offline pinned runtime manifest: 45 sources, 59 classes, 1600 nodes, 8 aliases, 49 wrappers, 57 observer callables",
+        "generated OpenVLA model subclass and dataclass wrapped-callable handling covered by focused tests"
+      ],
+      "pending": [
+        "corrected live initialized-policy source/config/class/global association"
+      ]
+    },
+    "2_private_bytes_installed_consumption": {
+      "status": "unknown",
+      "verified": [
+        "fresh 25-file, 15939159399-byte independent private copy",
+        "full destination hashes, regular files, link count one and distinct source inodes"
+      ],
+      "pending": [
+        "corrected live six-file loader consumption and installed model/head/proprio match"
+      ]
+    },
+    "3_processor_tokenizer_native_backend": {
+      "status": "unknown",
+      "verified": [
+        "prior scoped CPU references and focused regression tests"
+      ],
+      "pending": [
+        "one corrected live initialized backend association"
+      ]
+    },
+    "4_noninterference_ownership": {
+      "status": "unknown",
+      "verified": [
+        "prior failed witness preserved cleanup, config restoration, zero inference/get_action and GPU release"
+      ],
+      "pending": [
+        "corrected live return/error, state, RNG, counter, rollback and cleanup proof"
+      ]
+    },
+    "5_real_cli_file_effects": {
+      "status": "unknown",
+      "verified": [
+        "fresh source and private-copy membership and bytes are exact before setup"
+      ],
+      "pending": [
+        "actual setup file effects and preserved upstream writes"
+      ]
+    },
+    "6_staging_capacity_duration": {
+      "status": "unknown",
+      "verified": [
+        "fresh capacity and full 268-file source audit passed in 76.5734154820675 seconds",
+        "private materialization completed in 89.92339063202962 seconds"
+      ],
+      "pending": [
+        "complete setup, observation, workload, cleanup and mirror upper bounds"
+      ]
+    },
+    "7_gpu_exit_mirror": {
+      "status": "unknown",
+      "verified": [
+        "fresh seven-host read-only inventory completed with host .66 excluded"
+      ],
+      "pending": [
+        "immediate selected-device guard, owned exit/release and mirrored accepted witness"
+      ]
+    },
+    "8_predeclared_matched_protocol": {
+      "status": "unknown",
+      "verified": [],
+      "pending": [
+        "all prior seven gates positive",
+        "distinct matched inference/cache declaration and execution",
+        "authoritative tolerance and statistical acceptance contract"
+      ]
+    }
+  },
+  "evidence": {
+    "readiness_sha256": "f0208d0a0627144d518894538938df9a7f9f16fc47adca755efedbb22d437154",
+    "preparation_status_sha256": "e1ca2e0179cd184fd9a66349cff72059de77706213782356d21888622c1b9659",
+    "private_copy_integrity_sha256": "f5d9a5d10a93c2556502b7418afbf799d0fe47f23f079bbb52b283dced939548",
+    "runtime_manifest_sha256": "d2bed6a4ea5a7062dd3b7b3b36969623883aa99a4f6fb1674e5a8841bec66512"
+  },
+  "gpu_launch_admissible_for_initialization_witness_only": true,
+  "matched_inference_launch_admissible": false,
+  "formal_stage1_acceptance": "unknown",
+  "stage1_exit_certified": false
+}

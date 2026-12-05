@@ -1,0 +1,364 @@
+{
+  "analyzer_sha256": "00cd7fed9cc41d02652a86513f2b9895a28de789e4c5bdcc1b5b0981d32aac68",
+  "crop_resize_vs_current_full_grid_no_rotation": {
+    "max_l2_px": 10.287154195454942,
+    "max_x_abs_px": 7.984693877551024,
+    "max_y_abs_px": 6.704081632653072,
+    "mean_l2_px": 5.1075256572061445,
+    "mean_x_abs_px": 3.4366031568877555,
+    "mean_y_abs_px": 3.193857621173469
+  },
+  "crop_resize_vs_current_full_grid_with_existing_180_rotation": {
+    "interpretation": "Large by construction if comparing model image coordinates to the historical raw-camera rotated geometry convention; keep this separate from the crop/resize registration gap.",
+    "max_l2_px": 332.79923407507704,
+    "mean_l2_px": 190.78872640595765
+  },
+  "crop_resize_vs_sample_center_no_rotation": {
+    "max_l2_px": 9.582564450138921,
+    "mean_l2_px": 4.961477880376799
+  },
+  "current_geometry_full_grid_centers_first_row_xy": [
+    [
+      8.0,
+      8.0
+    ],
+    [
+      24.0,
+      8.0
+    ],
+    [
+      40.0,
+      8.0
+    ],
+    [
+      56.0,
+      8.0
+    ],
+    [
+      72.0,
+      8.0
+    ],
+    [
+      88.0,
+      8.0
+    ],
+    [
+      104.0,
+      8.0
+    ],
+    [
+      120.0,
+      8.0
+    ],
+    [
+      136.0,
+      8.0
+    ],
+    [
+      152.0,
+      8.0
+    ],
+    [
+      168.0,
+      8.0
+    ],
+    [
+      184.0,
+      8.0
+    ],
+    [
+      200.0,
+      8.0
+    ],
+    [
+      216.0,
+      8.0
+    ],
+    [
+      232.0,
+      8.0
+    ],
+    [
+      248.0,
+      8.0
+    ]
+  ],
+  "current_geometry_sample_centers_first_row_xy": [
+    [
+      7.5,
+      7.5
+    ],
+    [
+      23.5,
+      7.5
+    ],
+    [
+      39.5,
+      7.5
+    ],
+    [
+      55.5,
+      7.5
+    ],
+    [
+      71.5,
+      7.5
+    ],
+    [
+      87.5,
+      7.5
+    ],
+    [
+      103.5,
+      7.5
+    ],
+    [
+      119.5,
+      7.5
+    ],
+    [
+      135.5,
+      7.5
+    ],
+    [
+      151.5,
+      7.5
+    ],
+    [
+      167.5,
+      7.5
+    ],
+    [
+      183.5,
+      7.5
+    ],
+    [
+      199.5,
+      7.5
+    ],
+    [
+      215.5,
+      7.5
+    ],
+    [
+      231.5,
+      7.5
+    ],
+    [
+      247.5,
+      7.5
+    ]
+  ],
+  "limitations": [
+    "The coordinate ramp is synthetic, not simulator RGB/depth/pose or neural feature error.",
+    "JPEG/Lanczos/uint8 effects are intentionally included, so values are measured image content, not a closed-form camera ray map.",
+    "The existing 180-degree geometry rotation is reported separately; this audit does not prove or disprove that empirical convention.",
+    "No production geometry, policy, tensors, historical baselines or evaluation thresholds were changed."
+  ],
+  "patch_layout": {
+    "camera_order": [
+      "primary",
+      "wrist"
+    ],
+    "fused_streams": "DINO/SigLIP features share spatial patch ids and concatenate on hidden dimension",
+    "grid": [
+      16,
+      16
+    ],
+    "patch_size_pixels": 14,
+    "patches_per_camera": 256,
+    "token_order": "primary patches 0-255, wrist patches 256-511"
+  },
+  "prepared_ramp_patch_centers_first_row_xy": [
+    [
+      12.137755102040817,
+      13.214285714285714
+    ],
+    [
+      27.301020408163264,
+      13.214285714285714
+    ],
+    [
+      42.642857142857146,
+      13.193877551020408
+    ],
+    [
+      57.79081632653061,
+      13.08673469387755
+    ],
+    [
+      72.90816326530613,
+      13.127551020408163
+    ],
+    [
+      88.12244897959184,
+      13.255102040816327
+    ],
+    [
+      103.40816326530613,
+      13.244897959183673
+    ],
+    [
+      118.61734693877551,
+      13.137755102040817
+    ],
+    [
+      133.95408163265307,
+      13.16326530612245
+    ],
+    [
+      149.07142857142858,
+      13.14795918367347
+    ],
+    [
+      164.28571428571428,
+      13.178571428571429
+    ],
+    [
+      179.4387755102041,
+      13.204081632653061
+    ],
+    [
+      194.6326530612245,
+      13.260204081632653
+    ],
+    [
+      209.8673469387755,
+      13.178571428571429
+    ],
+    [
+      225.01530612244898,
+      13.14795918367347
+    ],
+    [
+      240.17857142857142,
+      13.16326530612245
+    ]
+  ],
+  "prepared_ramp_patch_centers_last_row_xy": [
+    [
+      12.03061224489796,
+      241.37244897959184
+    ],
+    [
+      27.21938775510204,
+      241.39285714285714
+    ],
+    [
+      42.42857142857143,
+      241.4387755102041
+    ],
+    [
+      57.69387755102041,
+      241.41326530612244
+    ],
+    [
+      72.8265306122449,
+      241.3673469387755
+    ],
+    [
+      87.98979591836735,
+      241.3622448979592
+    ],
+    [
+      103.25,
+      241.4591836734694
+    ],
+    [
+      118.53061224489795,
+      241.41836734693877
+    ],
+    [
+      133.78061224489795,
+      241.4591836734694
+    ],
+    [
+      149.00510204081633,
+      241.3112244897959
+    ],
+    [
+      164.1326530612245,
+      241.3826530612245
+    ],
+    [
+      179.35204081632654,
+      241.41326530612244
+    ],
+    [
+      194.57142857142858,
+      241.51020408163265
+    ],
+    [
+      209.69897959183675,
+      241.39795918367346
+    ],
+    [
+      224.85714285714286,
+      241.29591836734693
+    ],
+    [
+      240.15816326530611,
+      241.34183673469389
+    ]
+  ],
+  "preprocess_function_ast_sha256": "087102d7b3350520f25e4a61316d6f955690ca9d2e3cd85d72eb17f56f00db2a",
+  "processor_contract": {
+    "image_resize_strategy": "resize-naive",
+    "image_sizes": [
+      224,
+      224
+    ],
+    "model_concatenates_camera_patches": true,
+    "model_concatenates_fused_features": true,
+    "model_splits_two_cameras_by_six_channels": true,
+    "preprocessor_crop_output": [
+      [
+        224,
+        224
+      ],
+      [
+        224,
+        224
+      ]
+    ],
+    "preprocessor_input_sizes": [
+      [
+        3,
+        224,
+        224
+      ],
+      [
+        3,
+        224,
+        224
+      ]
+    ],
+    "preprocessor_resize_size": [
+      [
+        224,
+        224
+      ],
+      [
+        224,
+        224
+      ]
+    ],
+    "processor_applies_resize_crop_tensor_normalize": true,
+    "processor_resize_naive": true,
+    "processor_stacks_fused_channel_copies": true,
+    "timm_model_ids": [
+      "vit_large_patch14_reg4_dinov2.lvd142m",
+      "vit_so400m_patch14_siglip_224"
+    ],
+    "use_fused_vision_backbone": true
+  },
+  "scope": "CPU-only coordinate-ramp registration audit through unchanged pinned resize_image_for_policy and center_crop_image, plus actual processor/model source checks",
+  "source_root": "/rhome/satyam/projects/georeuse-vla",
+  "source_sha256": {
+    "config": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6",
+    "model": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+    "openvla_utils": "0ee61ce0eb79f9a661ec4a99454878d8842cc0d6d62fb00c4b2ba5de4573631c",
+    "preprocessor_config": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+    "processor": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+  }
+}

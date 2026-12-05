@@ -1,0 +1,734 @@
+{
+  "all_passed": true,
+  "hashes": {
+    "GeoReuse-VLA_Final_Research_Specification.md": {
+      "sha256": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+      "exact": true
+    },
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "sha256": "613429b0f02f71b6bd22f8ea0009d054b5ca57e3c13b73ff67d5a7f4988c020c",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_combined_checks_20261011.json": {
+      "sha256": "bf45df102e9d83a6107c5e32d509030466898ee8715cb31bca3cda41fec18074",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_cpu_20261011.md": {
+      "sha256": "365c04ba78e32875694bbdf97b27e59fcc35012131e837295e000fc14e902dd1",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_final_checks_20261011.json": {
+      "sha256": "f58c4e60d59e4ca9f2f08a6acaa933220653fa276975b64724faf45223712d0c",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_format_20261011.json": {
+      "sha256": "d332870ccc9d2ad6d6cd63af0e0354b1baa3f7f4b9491da1c7607a90b9d9406f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_initial_checks_20261011.json": {
+      "sha256": "fbcd6b8a12a46c60330fa404a3884b2aea3eb31edf908c01b6e1b15bccdc3782",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_remote_checks_20261011.json": {
+      "sha256": "ad73db0367735434cd196414cd1da843450e6adf4e6fc18317e7acee33915b38",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_validated_final_checks_20261011.json": {
+      "sha256": "f73f114b5ae7ebc36cb1711e6105da0f86de1364beb47f6eb2eb04a09f3e99ac",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_validated_final_remote_checks_20261011.json": {
+      "sha256": "f3d50d19df447839d348f6baa8af670248c74c2f0fc6eafc8153d7f3422a1017",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_calls_validated_remote_checks_20261011.json": {
+      "sha256": "6bdc69f9516bdb43c871771fa509ffddccf959b1feb5a84a236530685bbd95ce",
+      "exact": true
+    },
+    "analysis/stage1_baseline_input_audit.py": {
+      "sha256": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "exact": true
+    },
+    "analysis/stage1_baseline_loader_runtime_lineage_20261011.json": {
+      "sha256": "e4872f365188152a7b86f6e6781e06de33436bf609ebbc81e9edd1fc43d421b8",
+      "exact": true
+    },
+    "analysis/stage1_baseline_loader_source_archive_20261011.json": {
+      "sha256": "7941d9a4b3bd4ac85a7b3f0782033cd2be029c4c7ec1d3f31a0e992ad8b4993a",
+      "exact": true
+    },
+    "analysis/stage1_baseline_loader_sources_20261011.json": {
+      "sha256": "8e32ae8115252c2d5b812473ade13cd4e9e37c8561a40e0696c8d1cc76787cae",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_combined_checks_20261011.json": {
+      "sha256": "f9dbc78b3e5c70b085d17b04932c116bbd5c943a9915c8da8a35163bb7d791d2",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_cpu_20261011.md": {
+      "sha256": "ff2c3adcfd8acb5a4bf7f8ac840a02d882f6bb07683eae7ea7e9cd57a0015249",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_delivery_20261011.json": {
+      "sha256": "061316c65ccd4155af3ba672e9d0279e947ae78aea8d31405369f7f7382f95d9",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_explicit_lint_20261011.json": {
+      "sha256": "e9e7264941814848b1ee44db3e885abda91a654b2adac36570d1f2015dff605e",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_final_checks_20261011.json": {
+      "sha256": "ff42ea94eb501c2daa7f4b0be4493591b56845ca4aab0229ea8c981dde14dea1",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_final_remote_checks_20261011.json": {
+      "sha256": "c08312f276ca47a4a733acd15ebff4227dfc3df93eb5cf746447677a34255763",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_format_20261011.json": {
+      "sha256": "faedcaaec8038c4f2698e487a6ca241c2fe33e0b1678a73a30a4d54a9769485a",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_initial_checks_20261011.json": {
+      "sha256": "84ccd8a002e77a409e454136ea82a1fe62ece4e42ad99030178a4a86b3a62dfa",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_local_probe_20261011.json": {
+      "sha256": "e0c1df3f66b07ad9e9074fa3ff7ad1f7ba827f8d6b040ebfee9ab20b199a4e9d",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_probe_checks_20261011.json": {
+      "sha256": "a17fc262fd2d667b31343908cf829ce1c438632aee3b4c1c17e82f01ec028a09",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_remote_checks_20261011.json": {
+      "sha256": "57f612949d186a95370e6b51c10b144f39eb024df12c718c185440a0ddfae914",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_remote_precheck_20261011.json": {
+      "sha256": "ed1f6c5cd6795040af04e025ed374ac2c5310a909e67596b0341fc68263b809f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_remote_probe_20261011.json": {
+      "sha256": "b711dd5910ede447715508bc6516e27c2baabfa7590c18bdcab871a021efc148",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_bindings_source_archive_20261011.json": {
+      "sha256": "8460676e36c20001e5f1c74255e837404346fe3caf30b8488c23f809d336dc36",
+      "exact": true
+    },
+    "analysis/stage1_baseline_native_cpu_probe.py": {
+      "sha256": "3a727073c4d29fe6aa0129e572768ba8683280332d6be45e38ada71581a7b596",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_contract.py": {
+      "sha256": "d8319cf714317302c25a6a90d26d011557c58eb5ec9eaa639dd026ca91f0bc6f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_cpu_probe.py": {
+      "sha256": "f36ae5eb310f1c7635e6572214beefd51312bbc6e86c2b5e5f98d5796219d188",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_loaded_cpu_sources_20261011.json": {
+      "sha256": "44da528b99761c60ee719d55639426c68b5b9ad4114741e8ccdef91aa1961b18",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_preformat_20261011.json": {
+      "sha256": "881bf4981083d558590974fceb672c6e179d98fd963b57d3654ecb33f44a52e6",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_combined_checks_20261011.json": {
+      "sha256": "f33bed73c9f78e175c81e57989d2dde8384412d7e81c75c46877949dbdf4e67a",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_configs_20261011.json": {
+      "sha256": "cc4f13d26021cbd8b9d62945c5ce8f7a1c810fcbe1b19b6aedd2e5a7fc08f5da",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_contract_20261011.json": {
+      "sha256": "ca1d47ecf61283d33efd6a3009223a22db4df677fdd5081976868e636fb9f4b3",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_cpu_20261011.md": {
+      "sha256": "ebae736759c4db2afcf8f1f084a109ae033b0fba2833bf3606d435900e4cd1be",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_cpu_probe_execution_20261011.json": {
+      "sha256": "2f3816faa12dbcb1eb31513cf17b69c70a15ee88a614d4cca2cef88137cc998f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_cpu_probe_initial_20261011.json": {
+      "sha256": "faff10faae785322f27f70b028c6cdbe1582fe468cbca716ff6f9e38f709c0a6",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_delivery_20261011.json": {
+      "sha256": "186d0ac9fa5e3f48d734102cf7654eb2375e8bf98901e1d0fd2ae56c70024e5d",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_delivery_coverage_negative_20261011.json": {
+      "sha256": "4222fc3180f9bba3d68314ceb2cb2c4c6056d866dc9ed9b336107042dd58635f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_entry_checks_20261011.json": {
+      "sha256": "27d6c10dbca848424b76c4b9f3568d6f317162b0ec62823ab345b9b891a849aa",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_entry_remote_checks_20261011.json": {
+      "sha256": "813e85465a931092910eb0ed6c5f650b205729c6fd63ac41673efe7e25befa38",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_final_checks_20261011.json": {
+      "sha256": "d87b03ab6255178a868b522097473cd2100539449def43cd747f50dc2a01769a",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_final_remote_checks_20261011.json": {
+      "sha256": "b45561b4930f194f16b7639dcae51267a3540a17092eea0ce767680d8410e73b",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_initial_checks_20261011.json": {
+      "sha256": "4c1ba778fb0c66524c7e407f98a986d2fd9b73cf2535246e15727fc5fd41db74",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_pre_document_hashes_20261011.json": {
+      "sha256": "51b6ff14a8ef58100bc25f1e1de40d473f727240d7e2cbf69108128998da6529",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_proprio_draft_negative_20261011.json": {
+      "sha256": "268615539b6c81f6dd62a75e986a4abf4383f106af3c1ffcd188d06a4dacd35c",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_remote_checks_20261011.json": {
+      "sha256": "92e39e6bc34fb88f2302541bbf38e152a84625c0a2a9481011874912666cb399",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_remote_precheck_20261011.json": {
+      "sha256": "0f3c79f9ab0bdc8ef6498154c12679ca255eb3712d4d8b54edabdd7246e9d8c4",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_remote_source_contract_20261011.json": {
+      "sha256": "b24c825ec12cc86e170379cca68e6aa47628a37d63849e3578e4f35a699ff6b9",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_source_corrected_contract_20261011.json": {
+      "sha256": "b24c825ec12cc86e170379cca68e6aa47628a37d63849e3578e4f35a699ff6b9",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_sources_20261011.json": {
+      "sha256": "0dc6de149686a27b91a94f76e5d6512d5c7b2550e2f54a050432a319ca067dbb",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_validated_checks_20261011.json": {
+      "sha256": "48200c08fdd7e33c45694b14a2574bebd0cb38d70ade2e5930beba3158a2be07",
+      "exact": true
+    },
+    "analysis/stage1_baseline_prismatic_provider_validated_remote_checks_20261011.json": {
+      "sha256": "bd7d97eb4597bbc3fd855dab1f45cff31227032604753175a234c4dd0856db5f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_combined_checks_20261011.json": {
+      "sha256": "d166ba11df6d9f68c9a62329aa8be45a26fa24bd8f968aad6ac7f1c8256933b2",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_cpu_20261011.md": {
+      "sha256": "c2d6455fd16992c586fea7bc374fbabc3d90c73cfa937ca16ca661e94f0be19d",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_delivery_20261011.json": {
+      "sha256": "37dee7f3fc2b36f7c35a63ff687e1d6d3d9ff9e5e10e314eb9fd65be07938fa7",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_final_checks_20261011.json": {
+      "sha256": "27558b7932d75295d6250aa55e0cd1f2ce29510b6c20e52b2a986d13923cc273",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_final_remote_checks_20261011.json": {
+      "sha256": "c16477f1c86f85fd9e63ccd961699a00a2ea8c09f6c83ee6c97d7ec2369220bc",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_format_20261011.json": {
+      "sha256": "b43fdcce03fd1a01beecda9a85893d648158e949759cc69fa77b50372f55eab9",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_format_final_20261011.json": {
+      "sha256": "aee8862276b022b0b600eb7814610403f17dc561b70484ce9970a48b0593a194",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_format_refined_20261011.json": {
+      "sha256": "910974b67bcb7033435764892c996eb52d4427425765410adfdf7cc3e46df4ba",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_initial_checks_20261011.json": {
+      "sha256": "52569c96a61b83bca43ceb89dd11e112ed385120b7da123e89fbed90acc54d81",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_preformat_sources_20261011.json": {
+      "sha256": "3cb1b49590b84db548cb114f3f0201cab3734493a41cc607f3f74cd798107d4b",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_reader_fixture_checks_20261011.json": {
+      "sha256": "c947de071e5bb16e6a4813cfdfa2081d6258911e560ba4b929c077a7f16fdda8",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_remote_checks_20261011.json": {
+      "sha256": "e350173dcebc031feb819a6a2ed5c20e6d545971fd3b8f39687b38b73f0d1293",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_remote_precheck_20261011.json": {
+      "sha256": "6810b1702fd16a3c98370d12c1b0131effa4f8f66bfbd73c8d78d8dbf8eacf5f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_validated_remote_checks_20261011.json": {
+      "sha256": "bb6ebdb408d09550b5b8b2fe12e2b969c614ff771e3af73541ee82d1803a560a",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_verified_final_checks_20261011.json": {
+      "sha256": "1ad05b0e9aa3b47605b3fedf8318b490410646fa98c69d5f8bde5c5f651e1447",
+      "exact": true
+    },
+    "analysis/stage1_baseline_private_entry_verified_final_remote_checks_20261011.json": {
+      "sha256": "0a5b7902cc15a887226dc4a1de09d7dc2dc09d34f8f819db47dd916504cbead9",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_combined_checks_20261011.json": {
+      "sha256": "12b1b98ec218e2bdf674e8d18ec0606ac88fb05594f559c62639294bf00335ff",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_cpu_20261011.md": {
+      "sha256": "0f142090cc2d92cea55eaa08002376ed55a0aedaf0df4ca296ab5a649fb54108",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_final_checks_20261011.json": {
+      "sha256": "5cb1a51e952b5ad682ccf47d7c0146cff8fd8fa0de68388dc6e024d3459e7da6",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_format_20261011.json": {
+      "sha256": "49adaa590fb2c424bc99cf7825ad90c4c12bb1e8348a18444f377a3f69d2418a",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_format_final_20261011.json": {
+      "sha256": "777a19e0d59eb01cd176e307fbadb31b55ed57a6859416f5380938537ebbcec4",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_initial_checks_20261011.json": {
+      "sha256": "1c6f0f7ba7cabc6a1c5a2df0316a51abba481316232fddcf083a23981d06c259",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_remote_checks_20261011.json": {
+      "sha256": "1ed9c33c78c9fe6ef5eda606bdc5c435099ac9c64339baf17f930cbca69e34a0",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_validated_final_checks_20261011.json": {
+      "sha256": "4cde6493540cfe03d9501b9f7b6fd2802a264e1da9743daef37bb44682f03da8",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_validated_final_remote_checks_20261011.json": {
+      "sha256": "a2d4e1deefb77f04fd2633b03af101a388e43bf7bff742c315c915fdb53fc426",
+      "exact": true
+    },
+    "analysis/stage1_baseline_runtime_graph_validated_remote_checks_20261011.json": {
+      "sha256": "cfa7e712efddf1f2d939e4eaa8109f177a2a9990fc64c4126df77dee468a549e",
+      "exact": true
+    },
+    "analysis/stage1_baseline_six_hour_work_plan_20261011.md": {
+      "sha256": "52c6d72f1d4edaeac02c30247e7847cc197ed7b6e79f9e6b8f88658c549e727a",
+      "exact": true
+    },
+    "analysis/stage1_closure_decision_20261010.md": {
+      "sha256": "c58c8d6682753af0d07bced4f4b387a94b2debab0a6d4756596734b83be014ec",
+      "exact": true
+    },
+    "analysis/stage1_registration_boundary_five_hour_work_plan_20261004.md": {
+      "sha256": "f2b84f95d8be21358cb5d94f08d80cabf6b6c98dfa6c031f628d2f7bb6086fb3",
+      "exact": true
+    },
+    "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/torch.py": {
+      "sha256": "f3f476d1f8c04fe65fa3797426556a0b7afa43f8c4db9db6b799c7cf84748f3d",
+      "exact": true
+    },
+    "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/modeling_utils.py": {
+      "sha256": "69b79e56cce5493cd8f474c4a0a5c27a7d1b650a554b4abd48a3e5cf72db0b86",
+      "exact": true
+    },
+    "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py": {
+      "sha256": "c017394b364a5750b1c91dd1ce8712f55af89021c2a8cd17053aad8698e781bd",
+      "exact": true
+    },
+    "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/auto/processing_auto.py": {
+      "sha256": "67f728935888241f73f202c92604edbcd574206801a6d6039f1cb7765f8548b2",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_bindings_preformat_20261011/georeuse/experiments/baseline_native_bindings.py": {
+      "sha256": "d3888c7fb3e1c7c70f41921ba8849b049688417ac05bc1bcd3a61cd6dba0cae8",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_bindings_preformat_20261011/tests/test_baseline_native_bindings.py": {
+      "sha256": "3843246953cffbf8424f9e04223e4be3d64ec83b135e70593fe33ecd278b1bd1",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_loaded_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so": {
+      "sha256": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_loaded_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so": {
+      "sha256": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_loaded_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py": {
+      "sha256": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_loaded_sources_20261011/repo/analysis/stage1_baseline_input_audit.py": {
+      "sha256": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_loaded_sources_20261011/repo/analysis/stage1_baseline_native_cpu_probe.py": {
+      "sha256": "3a727073c4d29fe6aa0129e572768ba8683280332d6be45e38ada71581a7b596",
+      "exact": true
+    },
+    "artifacts/remote/baseline_native_loaded_sources_20261011/repo/georeuse/experiments/baseline_native_bindings.py": {
+      "sha256": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/00_mlp.py": {
+      "sha256": "daf34147a30be416d2d70ae5784baa99567ba511af3da659c27dab58f055f8bb",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/01_patch_embed.py": {
+      "sha256": "83f7355d1b139e2bfdc16dc36b46fd0311badbfeaf0ca9969a0d11a560b90ae7",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/02_vision_transformer.py": {
+      "sha256": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/03_grad_mode.py": {
+      "sha256": "53c3c7ec7ecd3434c13cc96a5aa008346f29c19fcbe9f98eec569ba3b728c52f",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/04_activation.py": {
+      "sha256": "4bbd8370c8b2c01a9199f1a4ba80221a3f9bd34d3025a0f2a42e624357e5c0fc",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/05_container.py": {
+      "sha256": "8e2a1829811af9845cb8bf9200ce66ebcac91efc7d6ba5d78b21cc70b34540f6",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/06_conv.py": {
+      "sha256": "2deae689a64b98de2750401fabd12da279c1dd9bbc96ed9aec3c439469d04fa8",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/07_dropout.py": {
+      "sha256": "da4f9c79d7289384fbaabd3c5be16dbe9950835705a11cd97119df292f9f63bd",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/08_linear.py": {
+      "sha256": "86ddc6010e944590eb39eb12bfcda6716be5da834a0f33c44c054e98ffad0c65",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/09_module.py": {
+      "sha256": "41e667d7e848b3f83e9e5a44d360d03ad129c1ff09f8f7c603d7c3ba59ce5f2a",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/10_normalization.py": {
+      "sha256": "91bc65019c5e2020d5a82d2d44e330d23ae84a48b9841a30518f7edcb4f02dbb",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/11_sparse.py": {
+      "sha256": "fea1b6dccb46df03799473142518f930cbd0bca97f137bdb40eea8ad1a60b425",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/12__contextlib.py": {
+      "sha256": "7e96d18a2ba0cff0edfb440ef90699358cb0633cf58f06013a7be3cf0087539e",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/13_cache_utils.py": {
+      "sha256": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/14_configuration_utils.py": {
+      "sha256": "98058b565aa4cf1505ecea5a25fcf3e815d9dd432ad0d387158edf0413bb5318",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/15_utils.py": {
+      "sha256": "e651b104d1cfbacf3b0af4d19e3d89c8d0c3d004aa5ed3e19c363d685ba929c3",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/16_peft.py": {
+      "sha256": "3de0c71f0f48f5d597c76b3e7db1cf56c67f66ac6e276eaab2ac671478af7afb",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/17_modeling_utils.py": {
+      "sha256": "69b79e56cce5493cd8f474c4a0a5c27a7d1b650a554b4abd48a3e5cf72db0b86",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/18_configuration_llama.py": {
+      "sha256": "61154d95e6be71d68279e60450a0e56a748f96dcc6efe39e7295db5f07d43832",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/19_modeling_llama.py": {
+      "sha256": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/20_deprecation.py": {
+      "sha256": "d571c42c4134b2a424ac1fc586d05cc008c793911370b542b0479a9196bc25dc",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/21_hub.py": {
+      "sha256": "1947c45ed7451ba155008b304e0a8130d89455a4f208560950173d3cf1b6ba7f",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/22_stage1_baseline_input_audit.py": {
+      "sha256": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/23_stage1_baseline_prismatic_cpu_probe.py": {
+      "sha256": "f36ae5eb310f1c7635e6572214beefd51312bbc6e86c2b5e5f98d5796219d188",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/24_baseline_prismatic_runtime.py": {
+      "sha256": "8b7e2c9e228410903493217ced64855297e11bfb33e5edb3d1df9ccc52239da6",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/25_baseline_runtime_capture.py": {
+      "sha256": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/26_baseline_runtime_graph.py": {
+      "sha256": "bfeafbe6b137cd225a3ba02f2807bf46fc08f14b256d3bc3a0c46f1071d083b0",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/27_test_baseline_prismatic_runtime.py": {
+      "sha256": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/28_modeling_prismatic.py": {
+      "sha256": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/29_action_heads.py": {
+      "sha256": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/30_projectors.py": {
+      "sha256": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_preformat_20261011/analysis/stage1_baseline_prismatic_contract.py": {
+      "sha256": "2354d5beba0281c5164b0cbd54c6858c84bd898f97197cf3f9e704639a99cef6",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_preformat_20261011/analysis/stage1_baseline_prismatic_cpu_probe.py": {
+      "sha256": "68ac28a3413740acd09b078097cb246021846ed0dca76f7cd9182533569e1b87",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_preformat_20261011/georeuse/experiments/baseline_prismatic_runtime.py": {
+      "sha256": "4e2c970cc7c6966de507d99210768ef934db726f5732dd238ee0fc8ad60faa2c",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_preformat_20261011/tests/test_baseline_prismatic_runtime.py": {
+      "sha256": "872602038b1532fea1ceb4fec52739f3c9722b9cc82bc1f2e9077779bb91e490",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_configs_20261011/config.json": {
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_configs_20261011/dataset_statistics.json": {
+      "sha256": "3f8b7854c8634ea6ccfd6ef6b8f983e3b30b067c2cdaf690b152c0899d5d9282",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_configs_20261011/preprocessor_config.json": {
+      "sha256": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_configs_20261011/tokenizer_config.json": {
+      "sha256": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/__init__.py": {
+      "sha256": "92c988289b8c225a92f25e487ad5d7a1eb7e326eec0fedfc6b75e6f04d85e32f",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py": {
+      "sha256": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py": {
+      "sha256": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/configuration_utils.py": {
+      "sha256": "98058b565aa4cf1505ecea5a25fcf3e815d9dd432ad0d387158edf0413bb5318",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/configuration_llama.py": {
+      "sha256": "61154d95e6be71d68279e60450a0e56a748f96dcc6efe39e7295db5f07d43832",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py": {
+      "sha256": "52ec7e10a051e5bb9b7f39af2ebca5c7e7f5e138043b458eba5633fc7f34ec1e",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/processing_utils.py": {
+      "sha256": "66813329dbf7de5558b14c086a1c8bf8642c217e05d4818a0649455989649fcc",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/tokenization_utils_base.py": {
+      "sha256": "5cc71b8c77e1affc7c8b85b74117d87cbe7db25fd0ef9e4dc0fef4aa76544141",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py": {
+      "sha256": "4b74573ec9f4c1620606dbef545844f521db6df96cf1ef6f9c84002651f54367",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/configuration_prismatic.py": {
+      "sha256": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/processing_prismatic.py": {
+      "sha256": "2474a5c3fdd4ff15234924636dc0ead6419c89f49699193be47dbb87510a5425",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/action_heads.py": {
+      "sha256": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/projectors.py": {
+      "sha256": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/vla/constants.py": {
+      "sha256": "5b53c3a07cf1ed27bf94a88da9929e82818792d6fdc32343d133afea1a0acf3d",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/analysis/stage1_baseline_prismatic_contract.py": {
+      "sha256": "fe71dfa5f2718dce8cb5ef66bc6b2905d95745c1d84c6c85d9cac54664d9de5f",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/analysis/stage1_baseline_prismatic_provider_contract_20261011.json": {
+      "sha256": "ca1d47ecf61283d33efd6a3009223a22db4df677fdd5081976868e636fb9f4b3",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/georeuse/experiments/baseline_prismatic_runtime.py": {
+      "sha256": "e8948386cac60c1bd97794af5b20809a91d9f2ece13a12261f2a5b5f7794612a",
+      "exact": true
+    },
+    "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/tests/test_baseline_prismatic_runtime.py": {
+      "sha256": "872602038b1532fea1ceb4fec52739f3c9722b9cc82bc1f2e9077779bb91e490",
+      "exact": true
+    },
+    "artifacts/remote/baseline_private_entry_preformat_20261011/baselines/vla_cache/run_libero_private_baseline.py": {
+      "sha256": "9cbef83937703eb2e725ca5080ccfafda537f093e167e8b06a065d154b312639",
+      "exact": true
+    },
+    "artifacts/remote/baseline_private_entry_preformat_20261011/georeuse/experiments/baseline_runtime_capture.py": {
+      "sha256": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+      "exact": true
+    },
+    "artifacts/remote/baseline_private_entry_preformat_20261011/tests/test_baseline_private_entry.py": {
+      "sha256": "5dca17b0707d166dba8b0bacd27c001515387ef788642c839248dcf0a6717612",
+      "exact": true
+    },
+    "artifacts/remote/baseline_private_entry_preformat_20261011/tests/test_baseline_runtime_capture.py": {
+      "sha256": "33d430cbdfbe060c1d2147d757bd8e40dd1a8a39bee4cd8e3f7ca288036e6d47",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_baseline_timing.py": {
+      "sha256": "50d26b4ded3ec5466d26cbd7a04a4d13cc9829a0dc733207992bdbb55f70ba2b",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_paired_profile.py": {
+      "sha256": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_private_baseline.py": {
+      "sha256": "67636efe902a8f5c1e17726ec5349b75991af73093f5f6bc3955e7428e968b3e",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_subset_eval.py": {
+      "sha256": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+      "exact": true
+    },
+    "context.md": {
+      "sha256": "f81c42cd4b830ef185e301d81fc083de70869e3e884a32f812fce90b928788b8",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_checkpoint_calls.py": {
+      "sha256": "df547ed07deb6b0132e52380de16909923a5f883ff3f13198e095b79db01d999",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_native_bindings.py": {
+      "sha256": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_prismatic_runtime.py": {
+      "sha256": "8b7e2c9e228410903493217ced64855297e11bfb33e5edb3d1df9ccc52239da6",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_runtime_capture.py": {
+      "sha256": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_runtime_graph.py": {
+      "sha256": "bfeafbe6b137cd225a3ba02f2807bf46fc08f14b256d3bc3a0c46f1071d083b0",
+      "exact": true
+    },
+    "pyproject.toml": {
+      "sha256": "889c938fc1b582d2c0c1dceec2524ac4e1c0988d0f85ffd033d5febd73bc1ae7",
+      "exact": true
+    },
+    "tests/test_baseline_checkpoint_calls.py": {
+      "sha256": "168a1a3a7ebf2c0ee92886fcc00dd8b0afea7c53baaf9b8d741d2544efbfc0c1",
+      "exact": true
+    },
+    "tests/test_baseline_native_bindings.py": {
+      "sha256": "da342fcae73fe09eab7340327b6b6e8ceec597c0e3ca8c76bcebe8322b32ccf1",
+      "exact": true
+    },
+    "tests/test_baseline_prismatic_entry.py": {
+      "sha256": "7a432e2d74701d69a3daff5a2153535460c78cbb6b1db16f4381b7d0f1a793e3",
+      "exact": true
+    },
+    "tests/test_baseline_prismatic_runtime.py": {
+      "sha256": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+      "exact": true
+    },
+    "tests/test_baseline_private_entry.py": {
+      "sha256": "5ff6d9fa35c6ca9a22f049df1d979a3616af6b96ec225a22ab50b8882db2338b",
+      "exact": true
+    },
+    "tests/test_baseline_runtime_capture.py": {
+      "sha256": "33d430cbdfbe060c1d2147d757bd8e40dd1a8a39bee4cd8e3f7ca288036e6d47",
+      "exact": true
+    },
+    "tests/test_baseline_runtime_graph.py": {
+      "sha256": "4f18e21aaf54aa936638c359f771847e3164967a18193e2712ce2d776a407aff",
+      "exact": true
+    }
+  },
+  "mismatches": [],
+  "protected_files_unchanged": true,
+  "selected_cpu_tests": 268,
+  "new_tests": 23,
+  "required_python_role_provider_cpu_passed": true,
+  "tiny_hybrid_actual_component_cpu_passed": true,
+  "python_reader_private_setup_cpu_connection_passed": true,
+  "actual_vla_provider_validated": false,
+  "tokenizer_native_state_verified": false,
+  "tiny_hybrid_loaded_source_count": 31,
+  "tiny_hybrid_loaded_source_bytes": 1500142,
+  "native_export_identity_cpu_passed": true,
+  "actual_cpu_export_discovery_passed": true,
+  "mapped_image_memory_verified": false,
+  "transitive_native_dependencies_verified": false,
+  "own_active_jobs": [],
+  "gpu_launches": 0,
+  "private_setup_entry_cpu_connection_passed": true,
+  "full_runtime_provider_implemented": false,
+  "connected_to_live_entry": false,
+  "actual_model_loader_validated": false,
+  "checkpoint_consumption_verified": false,
+  "real_checkpoint_materialized": false,
+  "stage1_exit_certified": false,
+  "working_version": "1.120"
+}

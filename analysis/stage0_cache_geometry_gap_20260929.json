@@ -1,0 +1,55 @@
+{
+  "gap_rows": [
+    {
+      "camera_shift_x_m": 0.0,
+      "geometry_limited_status": "observed_reuse_within_same_token_safe_budget",
+      "geometry_recoverable_moved_token_rate": 0.0,
+      "geometry_valid_minus_observed": 0.6804,
+      "geometry_valid_reuse_upper_bound": 1.0,
+      "image_token_false_miss_rate": 0.0,
+      "observed_minus_same_image_token_safe": -0.6804,
+      "observed_vla_cache_primary_reuse_rate": 0.3196,
+      "same_image_token_safe_rate": 1.0
+    },
+    {
+      "camera_shift_x_m": 0.01,
+      "geometry_limited_status": "observed_reuse_within_same_token_safe_budget",
+      "geometry_recoverable_moved_token_rate": 0.0,
+      "geometry_valid_minus_observed": 0.602275,
+      "geometry_valid_reuse_upper_bound": 0.921875,
+      "image_token_false_miss_rate": 0.0,
+      "observed_minus_same_image_token_safe": -0.602275,
+      "observed_vla_cache_primary_reuse_rate": 0.3196,
+      "same_image_token_safe_rate": 0.921875
+    },
+    {
+      "camera_shift_x_m": 0.03,
+      "geometry_limited_status": "observed_reuse_within_same_token_safe_budget",
+      "geometry_recoverable_moved_token_rate": 0.0390625,
+      "geometry_valid_minus_observed": 0.09055625,
+      "geometry_valid_reuse_upper_bound": 0.41015625,
+      "image_token_false_miss_rate": 0.09523809523809523,
+      "observed_minus_same_image_token_safe": -0.051493750000000005,
+      "observed_vla_cache_primary_reuse_rate": 0.3196,
+      "same_image_token_safe_rate": 0.37109375
+    },
+    {
+      "camera_shift_x_m": 0.05,
+      "geometry_limited_status": "observed_reuse_exceeds_same_token_safe_budget",
+      "geometry_recoverable_moved_token_rate": 0.15234375,
+      "geometry_valid_minus_observed": 0.071025,
+      "geometry_valid_reuse_upper_bound": 0.390625,
+      "image_token_false_miss_rate": 0.39,
+      "observed_minus_same_image_token_safe": 0.08131875,
+      "observed_vla_cache_primary_reuse_rate": 0.3196,
+      "same_image_token_safe_rate": 0.23828125
+    }
+  ],
+  "method_note": "Observed VLA-Cache reuse is from the official OpenVLA-OFT/VLA-Cache paired subset. Geometry budgets are from a separate LIBERO camera-motion sweep on task 0. Rows are a stress projection, not a direct perturbed-frame VLA-Cache measurement.",
+  "observed_vla_cache": {
+    "episode_count": 6,
+    "primary_reuse_percent": 31.959999999999997,
+    "success_rate": 1.0,
+    "wrist_reuse_percent": 33.47333333333333
+  }
+}

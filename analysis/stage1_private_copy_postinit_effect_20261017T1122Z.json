@@ -1,0 +1,51 @@
+{
+  "actual_policy_initialized": true,
+  "checkpoint": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T1213Z/openvla-7b-oft-finetuned-libero-spatial",
+  "evidence_valid": false,
+  "gpu_launch_authorized": false,
+  "gpu_used": true,
+  "prepared_sha256": "e1ca2e0179cd184fd9a66349cff72059de77706213782356d21888622c1b9659",
+  "private_actual_count": 26,
+  "private_copy_reusable": false,
+  "private_expected_count": 25,
+  "private_expected_files_unchanged": true,
+  "private_extra": [
+    {
+      "bytes": 60711,
+      "mode": "0o664",
+      "nlink": 1,
+      "path": "config.json.back.20261017_200804",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    }
+  ],
+  "private_membership_unchanged": false,
+  "private_mismatches": {},
+  "private_missing": [],
+  "private_symlinks": [],
+  "schema": "stage1-private-copy-postinit-effect-audit-v1",
+  "scope": "complete post-initialization source/private bytes and membership",
+  "source": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial",
+  "source_actual_count": 268,
+  "source_expected_count": 268,
+  "source_extra": [],
+  "source_mismatches": {},
+  "source_missing": [],
+  "source_symlinks": [],
+  "source_unchanged": true,
+  "stage1_exit_certified": false,
+  "stage_actual_count": 28,
+  "stage_expected_count": 27,
+  "stage_extra": [
+    {
+      "bytes": 60711,
+      "mode": "0o664",
+      "nlink": 1,
+      "path": "openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261017_200804",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    }
+  ],
+  "stage_membership_unchanged": false,
+  "stage_missing": [],
+  "stage_symlinks": [],
+  "staging_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T1213Z"
+}

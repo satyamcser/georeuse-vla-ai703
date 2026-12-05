@@ -1,0 +1,32 @@
+{
+  "initial_lint": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (102 > 100)\n   --> analysis/stage1_baseline_tokenizer_state_probe.py:145:101\n    |\n143 |     with output.open(\"x\") as sink:\n144 |         json.dump(record, sink, indent=2)\n145 |     print(json.dumps({\"tokenizer_state_verified\": record[\"observation\"][\"tokenizer_state_verified\"]}))\n    |                                                                                                     ^^\n\nFound 1 error.\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n   --> analysis/stage1_baseline_tokenizer_state_probe.py:145:11\n    |\n144 |         json.dump(record, sink, indent=2)\n    -     print(json.dumps({\"tokenizer_state_verified\": record[\"observation\"][\"tokenizer_state_verified\"]}))\n145 +     print(\n146 +         json.dumps({\"tokenizer_state_verified\": record[\"observation\"][\"tokenizer_state_verified\"]})\n147 +     )\n148 |\n    |\n\nunformatted: File would be reformatted\n   --> tests/test_baseline_tokenizer_state.py:108:30\n    |\n107 |                 for key in (\n    -                     \"TMPDIR\", \"PYTHONPYCACHEPREFIX\", \"XDG_CACHE_HOME\", \"XDG_CONFIG_HOME\",\n    -                     \"HF_HOME\", \"HF_HUB_CACHE\", \"TRANSFORMERS_CACHE\", \"MPLCONFIGDIR\",\n    -                     \"TORCH_HOME\", \"LIBERO_CONFIG_PATH\",\n108 +                     \"TMPDIR\",\n109 +                     \"PYTHONPYCACHEPREFIX\",\n110 +                     \"XDG_CACHE_HOME\",\n111 +                     \"XDG_CONFIG_HOME\",\n112 +                     \"HF_HOME\",\n113 +                     \"HF_HUB_CACHE\",\n114 +                     \"TRANSFORMERS_CACHE\",\n115 +                     \"MPLCONFIGDIR\",\n116 +                     \"TORCH_HOME\",\n117 +                     \"LIBERO_CONFIG_PATH\",\n118 |                 )\n    |\n\n2 files would be reformatted, 1 file already formatted\n",
+    "stderr": ""
+  },
+  "import_sort": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format_apply": {
+    "returncode": 0,
+    "stdout": "2 files reformatted, 1 file left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "hashes": {
+    "georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "tests/test_baseline_tokenizer_state.py": "eceebb20438fcc2707bb6838e6cbee089b5f58d10e7ee28c9cacba2ff9a830c7",
+    "analysis/stage1_baseline_tokenizer_state_probe.py": "510783e556e6f89954a351bb349846bda1a5945898ece8325d95f87c834a50c0"
+  }
+}

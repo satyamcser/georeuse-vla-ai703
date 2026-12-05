@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-10-11T02:36:15.469776+00:00",
+  "all_original_remote_mirrors_exact": true,
+  "hashes": {
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-cli-gates-20261011-host81-cpu-023411": {
+      "disabled-stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "disabled-stdout.log": "186b4e8a5b41cc2021db4148fecbed678e5173f8403b845a2df130df0a7705d6",
+      "incomplete_readiness-stderr.log": "e8045e1a7a6aaa3f089276756fd886a9a42e169df1ec722e082807196aa5d3b5",
+      "incomplete_readiness-stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "incomplete-launch-book.json": "caee291ddda812c947c2df3a8f699a54f61b349215ffdcedd371ed2b100a4bbb"
+    },
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-cli-refusal-20261011-host81-cpu-023411": {
+      "launcher-status.json": "e838c7b00627462cf13aca5ad9ab93118f2c198a312e982f0b927a10195839f4"
+    }
+  },
+  "own_runner_exits": {
+    "disabled": true,
+    "incomplete_readiness": true
+  },
+  "gpu_launches": 0,
+  "no_gpu_release_claim_required_for_cpu_only_controls": true,
+  "own_active_jobs": []
+}

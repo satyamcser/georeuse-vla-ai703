@@ -1,0 +1,18 @@
+{
+  "georeuse/experiments/baseline_prismatic_runtime.py": {
+    "sha256": "4e2c970cc7c6966de507d99210768ef934db726f5732dd238ee0fc8ad60faa2c",
+    "archive": "artifacts/remote/baseline_prismatic_preformat_20261011/georeuse/experiments/baseline_prismatic_runtime.py"
+  },
+  "tests/test_baseline_prismatic_runtime.py": {
+    "sha256": "872602038b1532fea1ceb4fec52739f3c9722b9cc82bc1f2e9077779bb91e490",
+    "archive": "artifacts/remote/baseline_prismatic_preformat_20261011/tests/test_baseline_prismatic_runtime.py"
+  },
+  "analysis/stage1_baseline_prismatic_contract.py": {
+    "sha256": "2354d5beba0281c5164b0cbd54c6858c84bd898f97197cf3f9e704639a99cef6",
+    "archive": "artifacts/remote/baseline_prismatic_preformat_20261011/analysis/stage1_baseline_prismatic_contract.py"
+  },
+  "analysis/stage1_baseline_prismatic_cpu_probe.py": {
+    "sha256": "68ac28a3413740acd09b078097cb246021846ed0dca76f7cd9182533569e1b87",
+    "archive": "artifacts/remote/baseline_prismatic_preformat_20261011/analysis/stage1_baseline_prismatic_cpu_probe.py"
+  }
+}

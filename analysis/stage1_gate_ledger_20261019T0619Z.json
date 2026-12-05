@@ -1,0 +1,82 @@
+{
+  "schema": "stage1-current-gate-ledger-v3",
+  "checked_at_utc": "2026-10-19T06:19:32Z",
+  "stage1_certified": false,
+  "gates": {
+    "1_actual_python_source_config": "FAIL",
+    "2_private_bytes_installed_consumption": "UNKNOWN",
+    "3_processor_tokenizer_native_backend": "UNKNOWN",
+    "4_noninterference_ownership": "UNKNOWN",
+    "5_real_cli_file_effects": "FAIL",
+    "6_staging_capacity_duration": "UNKNOWN",
+    "7_gpu_exit_mirror": "PASS",
+    "8_predeclared_matched_protocol": "UNKNOWN / INADMISSIBLE"
+  },
+  "denominators": {
+    "fresh_private_copy": {"planned": 1, "attempted": 1, "completed": 1, "reusable": 0},
+    "initialization_witness": {"planned": 1, "attempted": 1, "returned": 1, "accepted": 0},
+    "required_loader_files": {"planned": 6, "attempted": 6, "completed": 6, "accepted": 0},
+    "inference": {"planned": 0, "attempted": 0, "completed": 0},
+    "get_action": {"planned": 0, "attempted": 0, "completed": 0},
+    "matched_full_inference": {"admissible": 0, "attempted": 0, "completed": 0}
+  },
+  "fresh_copy": {
+    "staging_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261019T0630Z",
+    "integrity_sha256": "508818d94f422ccdb407f83739259618f451f449f1aa17caac00b3866c54bbdb",
+    "integrity_valid": true,
+    "source_file_count": 268,
+    "private_file_count": 25,
+    "private_copy_bytes": 15939159399,
+    "private_link_count_one": true,
+    "private_distinct_source_inodes": true,
+    "reusable_after_witness": false,
+    "upstream_added_file": "config.json.back.20261019_151803",
+    "upstream_added_sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+  },
+  "witness": {
+    "host": "143.248.201.68",
+    "hostname": "user-desktop",
+    "physical_gpu": 0,
+    "gpu_uuid": "GPU-248ba6e0-7e5a-413b-d9a8-48ab3f5d3554",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-gpu-init-20261019T0652Z",
+    "runner_pid": 2905374,
+    "runner_returncode": 1,
+    "runner_exited": true,
+    "gpu_release_verified": true,
+    "prelaunch_free_mib": 24086,
+    "post_exit_free_mib": 24086,
+    "post_exit_compute_pids": [],
+    "reference_sha256": "dfabaa99c08b01f646e108577e83203c19b8a5b2fb09bc306715fbb7d29a8705",
+    "runtime_manifest_sha256": "d2bed6a4ea5a7062dd3b7b3b36969623883aa99a4f6fb1674e5a8841bec66512",
+    "runtime_source_reference_count": 37,
+    "runtime_source_actual_count": 41,
+    "runtime_source_unexpected_count": 4,
+    "runtime_source_unexpected": [
+      "contextlib.py",
+      "torch/autograd/grad_mode.py",
+      "torch/utils/_contextlib.py",
+      "transformers/utils/deprecation.py"
+    ],
+    "generated_model_export_identity_matches": false,
+    "generated_model_direct_bases": [
+      "transformers_modules.openvla-7b-oft-finetuned-libero-spatial.modeling_prismatic.OpenVLAForActionPrediction",
+      "transformers.generation.utils.GenerationMixin"
+    ],
+    "initialize_calls": 1,
+    "inference_calls": 0,
+    "get_action_calls": 0,
+    "six_loader_calls_completed": 6,
+    "evidence_accepted": false,
+    "witness_sha256": "7ccb2e5eaef5f8837548a201b68f144ac5579f46faccb344dfeffbd8a241d23a",
+    "runtime_difference_sha256": "2693e0821bda29d4e111d891ed7ab5bb5192898b913ae5ef08d864aa564b696b",
+    "launch_status_sha256": "041ca8d8d2e53b5a2a3d6f547dafd7ea97c108d7350d07d6d30aae92b15250d5"
+  },
+  "formal_acceptance_contract": "absent",
+  "pending": [
+    "Narrowly incorporate the four independently observed runtime sources only if exact pinned original APIs authorize them.",
+    "Reconcile the generated post-loader OpenVLAForActionPrediction subclass identity against the pinned original factory behavior.",
+    "Use a new isolated private copy for any future witness; the 20261019T0630Z copy is permanently non-reusable.",
+    "Do not run matched full inference or claim formal certification without all prerequisite gates and an authoritative acceptance/statistical contract."
+  ]
+}

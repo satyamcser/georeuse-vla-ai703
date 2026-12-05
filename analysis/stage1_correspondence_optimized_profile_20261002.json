@@ -1,0 +1,616 @@
+{
+  "after": {
+    "aggregate": {
+      "episodes": 12,
+      "mean_primary_reuse_pct": 30.65,
+      "mean_step_ms": 243.86733333333333,
+      "mean_wrist_reuse_pct": 32.177499999999995,
+      "std_step_ms": 123.11368950112285,
+      "success_rate": 1.0,
+      "successes": 12
+    },
+    "by_task": {
+      "0": {
+        "episodes": 3,
+        "mean_step_ms": 434.9908,
+        "successes": 3
+      },
+      "1": {
+        "episodes": 3,
+        "mean_step_ms": 201.72833333333332,
+        "successes": 3
+      },
+      "2": {
+        "episodes": 3,
+        "mean_step_ms": 168.40460000000002,
+        "successes": 3
+      },
+      "9": {
+        "episodes": 3,
+        "mean_step_ms": 170.3456,
+        "successes": 3
+      }
+    },
+    "episodes": [
+      {
+        "average_step_ms": 581.7501,
+        "control_frequency_hz": 13.75,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 7,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 179.7885,
+        "control_frequency_hz": 44.5,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 7,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 170.0903,
+        "control_frequency_hz": 47.03,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 7,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 170.1779,
+        "control_frequency_hz": 47.01,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 7,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 378.246,
+        "control_frequency_hz": 21.15,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 11,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 212.3728,
+        "control_frequency_hz": 37.67,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 11,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 173.7801,
+        "control_frequency_hz": 46.04,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 11,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 168.5357,
+        "control_frequency_hz": 47.47,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 11,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 344.9763,
+        "control_frequency_hz": 23.19,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 13,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 213.0237,
+        "control_frequency_hz": 37.55,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 13,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 161.3434,
+        "control_frequency_hz": 49.58,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 13,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 172.3232,
+        "control_frequency_hz": 46.42,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 13,
+        "success": true,
+        "task_id": 9
+      }
+    ],
+    "kv_trace": {
+      "by_seed": {
+        "11": 3,
+        "13": 3,
+        "7": 3
+      },
+      "max_applied_move_count": 36,
+      "mean_applied_move_count": 30.666666666666668,
+      "mean_requested_move_count": 30.666666666666668,
+      "min_applied_move_count": 24,
+      "record_count": 9
+    },
+    "label": "Correspondence optimized",
+    "root": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-kv-dynamic-wrist-risk-mixed-profile-correspondence-optimized",
+    "timing_trace": {
+      "counts": {
+        "geometry_join_cache_hits": {
+          "mean": 1.9615384615384615,
+          "sum": 306
+        },
+        "geometry_join_calls": {
+          "mean": 1.8461538461538463,
+          "sum": 288
+        },
+        "kv_move_staging_calls": {
+          "mean": 0.9807692307692307,
+          "sum": 153
+        },
+        "kv_move_staging_moves": {
+          "mean": 1.7692307692307692,
+          "sum": 276
+        },
+        "selection_count": {
+          "mean": 1.8461538461538463,
+          "sum": 288
+        }
+      },
+      "record_count": 156,
+      "timing": {
+        "after_get_action_ms": {
+          "mean_all_ms": 0.0121151813520835,
+          "mean_nonzero_ms": 0.0121151813520835,
+          "nonzero_records": 156
+        },
+        "before_get_action_ms": {
+          "mean_all_ms": 6.893230375284568,
+          "mean_nonzero_ms": 6.893230375284568,
+          "nonzero_records": 156
+        },
+        "capture_frame_batch_ms": {
+          "mean_all_ms": 5.512414374746955,
+          "mean_nonzero_ms": 5.512414374746955,
+          "nonzero_records": 156
+        },
+        "capture_frames_ms": {
+          "mean_all_ms": 5.512414374746955,
+          "mean_nonzero_ms": 5.512414374746955,
+          "nonzero_records": 156
+        },
+        "correspondence_ms": {
+          "mean_all_ms": 0.7652620164056619,
+          "mean_nonzero_ms": 0.8290338511061337,
+          "nonzero_records": 144
+        },
+        "correspondence_primary_ms": {
+          "mean_all_ms": 0.4231092364837726,
+          "mean_nonzero_ms": 0.45836833952408695,
+          "nonzero_records": 144
+        },
+        "correspondence_summary_ms": {
+          "mean_all_ms": 0.400754282824122,
+          "mean_nonzero_ms": 0.43415047305946547,
+          "nonzero_records": 144
+        },
+        "correspondence_wrist_ms": {
+          "mean_all_ms": 0.34967508429709154,
+          "mean_nonzero_ms": 0.3788146746551825,
+          "nonzero_records": 144
+        },
+        "geometry_join_ms": {
+          "mean_all_ms": 2.0720145891969786,
+          "mean_nonzero_ms": 2.24468247163006,
+          "nonzero_records": 144
+        },
+        "geometry_join_primary_ms": {
+          "mean_all_ms": 1.1808732046912878,
+          "mean_nonzero_ms": 1.2792793050822284,
+          "nonzero_records": 144
+        },
+        "geometry_join_wrist_ms": {
+          "mean_all_ms": 0.8985751057760074,
+          "mean_nonzero_ms": 0.9734563645906746,
+          "nonzero_records": 144
+        },
+        "kv_move_staging_ms": {
+          "mean_all_ms": 0.617427178300344,
+          "mean_nonzero_ms": 0.6688794431587061,
+          "nonzero_records": 144
+        },
+        "kv_transport_record_ms": {
+          "mean_all_ms": 0.06663597499330838,
+          "mean_nonzero_ms": 1.1550235665506787,
+          "nonzero_records": 9
+        },
+        "model_action_ms": {
+          "mean_all_ms": 550.0173692304927,
+          "mean_nonzero_ms": 550.0173692304927,
+          "nonzero_records": 156
+        },
+        "wrist_risk_decision_ms": {
+          "mean_all_ms": 0.11052326179849796,
+          "mean_nonzero_ms": 0.11973353361503945,
+          "nonzero_records": 144
+        },
+        "wrist_risk_decision_primary_ms": {
+          "mean_all_ms": 0.05289149852708364,
+          "mean_nonzero_ms": 0.05729912340434061,
+          "nonzero_records": 144
+        },
+        "wrist_risk_decision_wrist_ms": {
+          "mean_all_ms": 0.06186080953249565,
+          "mean_nonzero_ms": 0.06701587699353695,
+          "nonzero_records": 144
+        }
+      }
+    }
+  },
+  "before": {
+    "aggregate": {
+      "episodes": 12,
+      "mean_primary_reuse_pct": 30.65,
+      "mean_step_ms": 250.14278333333334,
+      "mean_wrist_reuse_pct": 32.177499999999995,
+      "std_step_ms": 155.4684005432928,
+      "success_rate": 1.0,
+      "successes": 12
+    },
+    "by_task": {
+      "0": {
+        "episodes": 3,
+        "mean_step_ms": 495.07393333333334,
+        "successes": 3
+      },
+      "1": {
+        "episodes": 3,
+        "mean_step_ms": 213.5143,
+        "successes": 3
+      },
+      "2": {
+        "episodes": 3,
+        "mean_step_ms": 153.99869999999999,
+        "successes": 3
+      },
+      "9": {
+        "episodes": 3,
+        "mean_step_ms": 137.9842,
+        "successes": 3
+      }
+    },
+    "episodes": [
+      {
+        "average_step_ms": 619.3359,
+        "control_frequency_hz": 12.92,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 7,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 208.7272,
+        "control_frequency_hz": 38.33,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 7,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 191.5274,
+        "control_frequency_hz": 41.77,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 7,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 139.8154,
+        "control_frequency_hz": 57.22,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 7,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 519.9677,
+        "control_frequency_hz": 15.39,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 11,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 223.5222,
+        "control_frequency_hz": 35.79,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 11,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 135.3688,
+        "control_frequency_hz": 59.1,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 11,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 136.5828,
+        "control_frequency_hz": 58.57,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 11,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 345.9182,
+        "control_frequency_hz": 23.13,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 13,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 208.2935,
+        "control_frequency_hz": 38.41,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 13,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 135.0999,
+        "control_frequency_hz": 59.22,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 13,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 137.5544,
+        "control_frequency_hz": 58.16,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 13,
+        "success": true,
+        "task_id": 9
+      }
+    ],
+    "kv_trace": {
+      "by_seed": {
+        "11": 3,
+        "13": 3,
+        "7": 3
+      },
+      "max_applied_move_count": 36,
+      "mean_applied_move_count": 30.666666666666668,
+      "mean_requested_move_count": 30.666666666666668,
+      "min_applied_move_count": 24,
+      "record_count": 9
+    },
+    "label": "Batched frame capture",
+    "root": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-kv-dynamic-wrist-risk-mixed-profile-batched-capture",
+    "timing_trace": {
+      "counts": {
+        "geometry_join_cache_hits": {
+          "mean": 1.9615384615384615,
+          "sum": 306
+        },
+        "geometry_join_calls": {
+          "mean": 1.8461538461538463,
+          "sum": 288
+        },
+        "kv_move_staging_calls": {
+          "mean": 0.9807692307692307,
+          "sum": 153
+        },
+        "kv_move_staging_moves": {
+          "mean": 1.7692307692307692,
+          "sum": 276
+        },
+        "selection_count": {
+          "mean": 1.8461538461538463,
+          "sum": 288
+        }
+      },
+      "record_count": 156,
+      "timing": {
+        "after_get_action_ms": {
+          "mean_all_ms": 0.007601992155496891,
+          "mean_nonzero_ms": 0.007601992155496891,
+          "nonzero_records": 156
+        },
+        "before_get_action_ms": {
+          "mean_all_ms": 6.228421772949589,
+          "mean_nonzero_ms": 6.228421772949589,
+          "nonzero_records": 156
+        },
+        "capture_frame_batch_ms": {
+          "mean_all_ms": 4.367798745918733,
+          "mean_nonzero_ms": 4.367798745918733,
+          "nonzero_records": 156
+        },
+        "capture_frames_ms": {
+          "mean_all_ms": 4.367798745918733,
+          "mean_nonzero_ms": 4.367798745918733,
+          "nonzero_records": 156
+        },
+        "correspondence_ms": {
+          "mean_all_ms": 1.5015017587500505,
+          "mean_nonzero_ms": 1.6266269053125546,
+          "nonzero_records": 144
+        },
+        "correspondence_primary_ms": {
+          "mean_all_ms": 0.7974433306700144,
+          "mean_nonzero_ms": 0.8638969415591823,
+          "nonzero_records": 144
+        },
+        "correspondence_summary_ms": {
+          "mean_all_ms": 0.25089985380570096,
+          "mean_nonzero_ms": 0.27180817495617604,
+          "nonzero_records": 144
+        },
+        "correspondence_wrist_ms": {
+          "mean_all_ms": 0.7103321094734546,
+          "mean_nonzero_ms": 0.7695264519295759,
+          "nonzero_records": 144
+        },
+        "geometry_join_ms": {
+          "mean_all_ms": 1.9622365824687176,
+          "mean_nonzero_ms": 2.125756297674444,
+          "nonzero_records": 144
+        },
+        "geometry_join_primary_ms": {
+          "mean_all_ms": 1.074745277993572,
+          "mean_nonzero_ms": 1.1643073844930365,
+          "nonzero_records": 144
+        },
+        "geometry_join_wrist_ms": {
+          "mean_all_ms": 0.8934645985181515,
+          "mean_nonzero_ms": 0.9679199817279974,
+          "nonzero_records": 144
+        },
+        "kv_move_staging_ms": {
+          "mean_all_ms": 0.4834543662862136,
+          "mean_nonzero_ms": 0.523742230143398,
+          "nonzero_records": 144
+        },
+        "kv_transport_record_ms": {
+          "mean_all_ms": 0.16098406213598374,
+          "mean_nonzero_ms": 2.7903904103570514,
+          "nonzero_records": 9
+        },
+        "model_action_ms": {
+          "mean_all_ms": 433.54496735936175,
+          "mean_nonzero_ms": 433.54496735936175,
+          "nonzero_records": 156
+        },
+        "wrist_risk_decision_ms": {
+          "mean_all_ms": 0.12158858589828014,
+          "mean_nonzero_ms": 0.13172096805647016,
+          "nonzero_records": 144
+        },
+        "wrist_risk_decision_primary_ms": {
+          "mean_all_ms": 0.04472351895693021,
+          "mean_nonzero_ms": 0.048450478870007724,
+          "nonzero_records": 144
+        },
+        "wrist_risk_decision_wrist_ms": {
+          "mean_all_ms": 0.08128761934737365,
+          "mean_nonzero_ms": 0.08806158762632145,
+          "nonzero_records": 144
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "before_get_action_ms": {
+      "after_mean_ms": 6.893230375284568,
+      "before_mean_ms": 6.228421772949589,
+      "delta_ms": 0.6648086023349791,
+      "delta_pct": 10.673789068400648
+    },
+    "capture_frames_ms": {
+      "after_mean_ms": 5.512414374746955,
+      "before_mean_ms": 4.367798745918733,
+      "delta_ms": 1.1446156288282223,
+      "delta_pct": 26.205777679151318
+    },
+    "correspondence_ms": {
+      "after_mean_ms": 0.7652620164056619,
+      "before_mean_ms": 1.5015017587500505,
+      "delta_ms": -0.7362397423443886,
+      "delta_pct": -49.03355843933765
+    },
+    "geometry_join_ms": {
+      "after_mean_ms": 2.0720145891969786,
+      "before_mean_ms": 1.9622365824687176,
+      "delta_ms": 0.10977800672826099,
+      "delta_pct": 5.594534711515149
+    },
+    "kv_move_staging_ms": {
+      "after_mean_ms": 0.617427178300344,
+      "before_mean_ms": 0.4834543662862136,
+      "delta_ms": 0.13397281201413042,
+      "delta_pct": 27.71157349209173
+    },
+    "mean_step_ms": {
+      "after_mean_ms": 243.86733333333333,
+      "before_mean_ms": 250.14278333333334,
+      "delta_ms": -6.275450000000006,
+      "delta_pct": -2.5087471708658153
+    },
+    "model_action_ms": {
+      "after_mean_ms": 550.0173692304927,
+      "before_mean_ms": 433.54496735936175,
+      "delta_ms": 116.47240187113096,
+      "delta_pct": 26.865126028458302
+    },
+    "wrist_risk_decision_ms": {
+      "after_mean_ms": 0.11052326179849796,
+      "before_mean_ms": 0.12158858589828014,
+      "delta_ms": -0.011065324099782184,
+      "delta_pct": -9.10062734756972
+    }
+  },
+  "finding": {
+    "caution": "This is still a short mixed-subset profile, not a final latency claim against official VLA-Cache.",
+    "main_result": "Token correspondence fell from 1.50 ms/query to 0.77 ms/query, while geometry join stayed roughly flat.",
+    "summary": "Correspondence CPU optimization preserved 12/12 success and reduced the measured correspondence bucket, but end-to-end step timing remains noisy."
+  },
+  "scope": {
+    "date": "2026-10-02",
+    "gpu_training_launched": false,
+    "host": "143.248.201.62",
+    "local_root": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-kv-dynamic-wrist-risk-mixed-profile-correspondence-optimized",
+    "mode": "kv-transport-inline-filter-dynamic-wrist-risk",
+    "physical_gpu": 7,
+    "remote_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-kv-dynamic-wrist-risk-mixed-profile-correspondence-optimized",
+    "seeds": [
+      7,
+      11,
+      13
+    ],
+    "suite": "LIBERO-Spatial",
+    "task_ids": [
+      0,
+      1,
+      2,
+      9
+    ]
+  }
+}

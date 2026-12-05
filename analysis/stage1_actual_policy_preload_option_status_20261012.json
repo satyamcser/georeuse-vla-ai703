@@ -1,0 +1,170 @@
+{
+  "schema": "georeuse-stage1-actual-policy-preload-option-status-v1",
+  "recorded_at_utc": "2026-10-12T11:35:31Z",
+  "scope": "source-pinned pre-initialize FullPolicyReader option audit; no import, initialization, staging, GPU, or inference",
+  "source_contract": {
+    "reader": {
+      "path": "georeuse/experiments/baseline_full_policy.py",
+      "sha256": "b9f3cca22736b3ea1156c7cb698c7013677b0c403bf73bdf0ad6a2d2e0cd475f",
+      "class": "FullPolicyReader",
+      "constructor_fields": [
+        "contract",
+        "runtime_sources",
+        "weight_references",
+        "tokenizer_bindings",
+        "tokenizer_native_reference",
+        "tokenizer_state_reference",
+        "backend_native_reference",
+        "backend_flags",
+        "expected_sources",
+        "torch",
+        "numpy",
+        "device",
+        "generated_bindings"
+      ]
+    },
+    "launcher": {
+      "path": "baselines/vla_cache/run_libero_full_policy_baseline.py",
+      "sha256": "c1308a2e0a331e1f7d15750224d3ce60c3e713ffff94a98b0ab0e88594def357",
+      "entry": "run_connected",
+      "lines": [
+        596,
+        844
+      ],
+      "book_fields_forbidden_from_policy_options": [
+        "torch",
+        "numpy",
+        "tokenizer_bindings",
+        "device",
+        "generated_bindings"
+      ],
+      "launcher_injected_fields": {
+        "torch": "actual imported torch module",
+        "numpy": "actual imported numpy module",
+        "tokenizer_bindings": "actual tokenizers.Tokenizer export and tokenizers.tokenizers image",
+        "tokenizer_state_reference": "text read from independently pinned book[tokenizer_state]",
+        "device": "cuda:0",
+        "generated_bindings": "PythonReferenceWitness.generated_bindings"
+      }
+    }
+  },
+  "candidate_records": {
+    "provider_contract": {
+      "path": "analysis/stage1_baseline_prismatic_provider_contract_20261011.json",
+      "sha256": "ca1d47ecf61283d33efd6a3009223a22db4df677fdd5081976868e636fb9f4b3",
+      "scope": "source-derived required Python role reference, not live backend evidence"
+    },
+    "weight_references": {
+      "path": "analysis/stage1_actual_policy_weight_references_20261012.json",
+      "sha256": "9a23d33053349037c9f65f86bcd5ee57d97c06ffda74c2af156d9d54520d3b0e"
+    },
+    "processor_source_book": {
+      "path": "analysis/stage1_full_policy_processor_source_book_20261011.json",
+      "sha256": "9ac6e32ae0a5458ce20a2148313c615f129b2a8dc7ad736fb50bcea89d16c290",
+      "scope": "original processor CPU connection only, NOT policy/GPU readiness"
+    },
+    "native_probe": {
+      "path": "analysis/stage1_baseline_native_bindings_remote_probe_20261011.json",
+      "sha256": "b711dd5910ede447715508bc6516e27c2baabfa7590c18bdcab871a021efc148",
+      "scope": "CPU export/file association discovery, no native operator invocation"
+    },
+    "generated_source_book": {
+      "path": "analysis/stage1_full_policy_generated_source_book_20261011.json",
+      "sha256": "be109d7be2c911423d2857c3afbc4079439908acd742e4e5c6ad6e7461a980b2",
+      "scope": "DISTINCT original generated config code/default/source-reader connection only; no full-policy/GPU authority"
+    },
+    "validated_backend_reference": {
+      "path": "artifacts/remote/stage1_actual_policy_backend_validation_20261012/validated.json",
+      "sha256": "0b1b03c8ffd231cdd05fb1b0643d61311a6907f25cf287cdf566db65a0036b3f",
+      "scope": "complete policy backend export/flag CPU binding; not policy/backend execution"
+    },
+    "runtime_source_candidate_audit": {
+      "path": "analysis/stage1_actual_policy_runtime_source_status_20261012.json",
+      "scope": "exact-set candidate rejection without model import or initialization"
+    }
+  },
+  "policy_option_fields": {
+    "contract": {
+      "status": "SCOPED_REFERENCE_ONLY",
+      "evidence": "provider_contract#/contracts/full_inference and provider_contract#/contracts/faithful_cache",
+      "blocker": "No same-reader actual initialized tuple has been associated with either declared condition contract."
+    },
+    "runtime_sources": {
+      "status": "UNKNOWN",
+      "evidence": "runtime_source_candidate_audit",
+      "blocker": "Saved 14/30/86/100/110-path candidates have different scopes and memberships; exact equality forbids subset/superset substitution, and the actual dynamic processing source byte hash differs from the static upstream candidate."
+    },
+    "weight_references": {
+      "status": "DECLARED_NOT_CONSUMED",
+      "evidence": "weight_references#/model, #/head, and #/proprio",
+      "blocker": "The 982/16/4 declarations have not been observed against one actual initialized policy instance."
+    },
+    "tokenizer_native_reference": {
+      "status": "SCOPED_REFERENCE_ONLY",
+      "evidence": "processor_source_book#/tokenizer_cpu_record and the independently pinned tokenizer CPU record",
+      "blocker": "The saved native manifest explicitly disclaims independent full-policy launch authority and has not been joined to the actual initialized policy."
+    },
+    "tokenizer_state_reference": {
+      "status": "SCOPED_REFERENCE_ONLY_LAUNCHER_INJECTED",
+      "evidence": "processor_source_book#/tokenizer_state",
+      "blocker": "Complete CPU state exists, but same-policy post-initialize association has not occurred."
+    },
+    "backend_native_reference": {
+      "status": "SCOPED_CPU_REFERENCE_VALIDATED",
+      "evidence": "validated_backend_reference#/manifest",
+      "blocker": "All eleven loaded export/image bindings were independently revalidated in a fresh CPU process, but they have not been joined to one actual initialized policy instance."
+    },
+    "backend_flags": {
+      "status": "SCOPED_CPU_REFERENCE_VALIDATED",
+      "evidence": "validated_backend_reference#/backend_flags",
+      "blocker": "All nine booleans were independently revalidated in a fresh CPU process, but actual post-initialize equality is unobserved."
+    },
+    "expected_sources": {
+      "status": "UNKNOWN",
+      "evidence": null,
+      "blocker": "The complete exact union depends on unresolved runtime, tokenizer-native, backend-native, generated, weight-reader, and observer source associations."
+    }
+  },
+  "launcher_owned_fields": {
+    "tokenizer_bindings": {
+      "status": "DEFERRED_TO_ACTUAL_IMPORT",
+      "must_not_appear_in_policy_options": true
+    },
+    "torch": {
+      "status": "DEFERRED_TO_ACTUAL_IMPORT",
+      "must_not_appear_in_policy_options": true
+    },
+    "numpy": {
+      "status": "DEFERRED_TO_ACTUAL_IMPORT",
+      "must_not_appear_in_policy_options": true
+    },
+    "device": {
+      "status": "FIXED_BY_LAUNCHER",
+      "value": "cuda:0",
+      "must_not_appear_in_policy_options": true
+    },
+    "generated_bindings": {
+      "status": "DEFERRED_TO_PYTHON_REFERENCE_WITNESS",
+      "must_not_appear_in_policy_options": true
+    }
+  },
+  "decision": {
+    "policy_options_emitted": false,
+    "policy_options_complete": false,
+    "actual_policy_initialized": false,
+    "actual_checkpoint_consumption_verified": false,
+    "private_staging_performed": false,
+    "staging_admissible": false,
+    "gpu_launch_admissible": false,
+    "stage1_exit_certified": false,
+    "reason": "runtime_sources and expected_sources remain UNKNOWN; the other references remain scoped declarations rather than one actual initialized-policy association."
+  },
+  "remote_state_observed_at_utc": "2026-10-12T11:35:31Z",
+  "remote_state": {
+    "host": "143.248.201.81",
+    "planned_staging_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261012-1718",
+    "planned_staging_root_absent": true,
+    "own_active_job": false,
+    "matching_process_note": "Only the read-only pgrep shell itself matched; no prior GeoReuse job was present."
+  }
+}

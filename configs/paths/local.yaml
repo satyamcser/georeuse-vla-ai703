@@ -1,0 +1,6 @@
+workspace_root: /home/satyam/Documents/AI.703
+data_root: /home/satyam/Documents/AI.703/data
+checkpoint_root: /home/satyam/Documents/AI.703/checkpoints
+run_root: /home/satyam/Documents/AI.703/runs
+artifact_root: /home/satyam/Documents/AI.703/artifacts
+

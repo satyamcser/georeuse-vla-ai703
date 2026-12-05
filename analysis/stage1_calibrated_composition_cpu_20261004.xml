@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="17" time="0.501" timestamp="2026-10-04T15:03:39.921852+09:00" hostname="user-System-Product-Name-81"><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[1.0-False-opengl]" time="0.054"><failure message="AssertionError: &#10;Not equal to tolerance rtol=1e-07, atol=0&#10;&#10;Mismatched elements: 1 / 9 (11.1%)&#10;Max absolute difference: 1.35341473e-16&#10;Max relative difference: 1.&#10; x: array([[-0.714286,  0.453488,  1.      ],&#10;       [ 0.      ,  0.      ,  1.      ],&#10;       [ 0.714286, -0.453488,  1.      ]])&#10; y: array([[-7.142857e-01,  4.534884e-01,  1.000000e+00],&#10;       [ 1.353415e-16,  0.000000e+00,  1.000000e+00],&#10;       [ 7.142857e-01, -4.534884e-01,  1.000000e+00]])">convention = 'opengl', rotate = False, crop = 1.0
+
+    @pytest.mark.parametrize("convention", ["opengl", "opencv"])
+    @pytest.mark.parametrize("rotate", [False, True])
+    @pytest.mark.parametrize("crop", [1.0, 0.9])
+    def test_composition_matches_independent_cv_ray_and_world_roundtrip(convention, rotate, crop):
+        contract = registration(convention, rotate, crop)
+        model = np.array([[6.5, 20.5], [111.5, 111.5], [216.5, 202.5]])
+        depths = np.array([0.7, 1.2, 3.5])
+        raw = np.array([contract.samples.model_to_raw(*pixel) for pixel in model])
+        expected_cv = raw + 0.5
+        if convention == "opengl":
+            expected_cv[:, 1] = contract.samples.raw_height - raw[:, 1] - 0.5
+        np.testing.assert_allclose(contract.model_to_cv(model), expected_cv)
+        np.testing.assert_allclose(contract.raw_to_cv(raw), expected_cv)
+        np.testing.assert_allclose(contract.cv_to_raw(expected_cv), raw)
+        np.testing.assert_allclose(contract.cv_to_model(expected_cv), model)
+        k = contract.cv_intrinsics
+        expected_rays = np.column_stack(
+            ((expected_cv[:, 0] - k.cx) / k.fx, (expected_cv[:, 1] - k.cy) / k.fy,
+             np.ones(len(model)))
+        )
+        angle = 0.19
+        pose = SE3Transform(
+            np.array([[cos(angle), 0, sin(angle)], [0, 1, 0], [-sin(angle), 0, cos(angle)]]),
+            np.array([0.1, -0.2, 0.3]),
+        )
+        expected_world = pose.transform_points(expected_rays * depths[:, None])
+        np.testing.assert_allclose(contract.backproject_model(model, depths, pose), expected_world)
+        homogeneous = np.column_stack((model, np.ones(len(model))))
+&gt;       np.testing.assert_allclose(homogeneous @ np.linalg.inv(contract.model_intrinsic_matrix).T,
+                                   expected_rays)
+
+tests/test_calibrated_model_registration.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (&lt;function assert_allclose.&lt;locals&gt;.compare at 0x7fef4700b2e0&gt;, array([[-0.71428571,  0.45348837,  1.        ],
+      ...     [ 1.35341473e-16,  0.00000000e+00,  1.00000000e+00],
+       [ 7.14285714e-01, -4.53488372e-01,  1.00000000e+00]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Not equal to tolerance rtol=1e-07, atol=0', 'equal_nan': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+&gt;           return func(*args, **kwds)
+E           AssertionError: 
+E           Not equal to tolerance rtol=1e-07, atol=0
+E           
+E           Mismatched elements: 1 / 9 (11.1%)
+E           Max absolute difference: 1.35341473e-16
+E           Max relative difference: 1.
+E            x: array([[-0.714286,  0.453488,  1.      ],
+E                  [ 0.      ,  0.      ,  1.      ],
+E                  [ 0.714286, -0.453488,  1.      ]])
+E            y: array([[-7.142857e-01,  4.534884e-01,  1.000000e+00],
+E                  [ 1.353415e-16,  0.000000e+00,  1.000000e+00],
+E                  [ 7.142857e-01, -4.534884e-01,  1.000000e+00]])
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py:79: AssertionError</failure></testcase><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[1.0-False-opencv]" time="0.003"><failure message="AssertionError: &#10;Not equal to tolerance rtol=1e-07, atol=0&#10;&#10;Mismatched elements: 1 / 9 (11.1%)&#10;Max absolute difference: 1.35341473e-16&#10;Max relative difference: 1.&#10; x: array([[-0.714286, -0.453488,  1.      ],&#10;       [ 0.      ,  0.      ,  1.      ],&#10;       [ 0.714286,  0.453488,  1.      ]])&#10; y: array([[-7.142857e-01, -4.534884e-01,  1.000000e+00],&#10;       [ 1.353415e-16,  0.000000e+00,  1.000000e+00],&#10;       [ 7.142857e-01,  4.534884e-01,  1.000000e+00]])">convention = 'opencv', rotate = False, crop = 1.0
+
+    @pytest.mark.parametrize("convention", ["opengl", "opencv"])
+    @pytest.mark.parametrize("rotate", [False, True])
+    @pytest.mark.parametrize("crop", [1.0, 0.9])
+    def test_composition_matches_independent_cv_ray_and_world_roundtrip(convention, rotate, crop):
+        contract = registration(convention, rotate, crop)
+        model = np.array([[6.5, 20.5], [111.5, 111.5], [216.5, 202.5]])
+        depths = np.array([0.7, 1.2, 3.5])
+        raw = np.array([contract.samples.model_to_raw(*pixel) for pixel in model])
+        expected_cv = raw + 0.5
+        if convention == "opengl":
+            expected_cv[:, 1] = contract.samples.raw_height - raw[:, 1] - 0.5
+        np.testing.assert_allclose(contract.model_to_cv(model), expected_cv)
+        np.testing.assert_allclose(contract.raw_to_cv(raw), expected_cv)
+        np.testing.assert_allclose(contract.cv_to_raw(expected_cv), raw)
+        np.testing.assert_allclose(contract.cv_to_model(expected_cv), model)
+        k = contract.cv_intrinsics
+        expected_rays = np.column_stack(
+            ((expected_cv[:, 0] - k.cx) / k.fx, (expected_cv[:, 1] - k.cy) / k.fy,
+             np.ones(len(model)))
+        )
+        angle = 0.19
+        pose = SE3Transform(
+            np.array([[cos(angle), 0, sin(angle)], [0, 1, 0], [-sin(angle), 0, cos(angle)]]),
+            np.array([0.1, -0.2, 0.3]),
+        )
+        expected_world = pose.transform_points(expected_rays * depths[:, None])
+        np.testing.assert_allclose(contract.backproject_model(model, depths, pose), expected_world)
+        homogeneous = np.column_stack((model, np.ones(len(model))))
+&gt;       np.testing.assert_allclose(homogeneous @ np.linalg.inv(contract.model_intrinsic_matrix).T,
+                                   expected_rays)
+
+tests/test_calibrated_model_registration.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (&lt;function assert_allclose.&lt;locals&gt;.compare at 0x7fef436e1240&gt;, array([[-0.71428571, -0.45348837,  1.        ],
+      ...     [ 1.35341473e-16,  0.00000000e+00,  1.00000000e+00],
+       [ 7.14285714e-01,  4.53488372e-01,  1.00000000e+00]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Not equal to tolerance rtol=1e-07, atol=0', 'equal_nan': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+&gt;           return func(*args, **kwds)
+E           AssertionError: 
+E           Not equal to tolerance rtol=1e-07, atol=0
+E           
+E           Mismatched elements: 1 / 9 (11.1%)
+E           Max absolute difference: 1.35341473e-16
+E           Max relative difference: 1.
+E            x: array([[-0.714286, -0.453488,  1.      ],
+E                  [ 0.      ,  0.      ,  1.      ],
+E                  [ 0.714286,  0.453488,  1.      ]])
+E            y: array([[-7.142857e-01, -4.534884e-01,  1.000000e+00],
+E                  [ 1.353415e-16,  0.000000e+00,  1.000000e+00],
+E                  [ 7.142857e-01,  4.534884e-01,  1.000000e+00]])
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py:79: AssertionError</failure></testcase><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[1.0-True-opengl]" time="0.003"><failure message="AssertionError: &#10;Not equal to tolerance rtol=1e-07, atol=0&#10;&#10;Mismatched elements: 1 / 9 (11.1%)&#10;Max absolute difference: 3.33066907e-16&#10;Max relative difference: 0.640625&#10; x: array([[ 7.142857e-01, -4.534884e-01,  1.000000e+00],&#10;       [-2.220446e-16,  0.000000e+00,  1.000000e+00],&#10;       [-7.142857e-01,  4.534884e-01,  1.000000e+00]])&#10; y: array([[ 7.142857e-01, -4.534884e-01,  1.000000e+00],&#10;       [-1.353415e-16,  0.000000e+00,  1.000000e+00],&#10;       [-7.142857e-01,  4.534884e-01,  1.000000e+00]])">convention = 'opengl', rotate = True, crop = 1.0
+
+    @pytest.mark.parametrize("convention", ["opengl", "opencv"])
+    @pytest.mark.parametrize("rotate", [False, True])
+    @pytest.mark.parametrize("crop", [1.0, 0.9])
+    def test_composition_matches_independent_cv_ray_and_world_roundtrip(convention, rotate, crop):
+        contract = registration(convention, rotate, crop)
+        model = np.array([[6.5, 20.5], [111.5, 111.5], [216.5, 202.5]])
+        depths = np.array([0.7, 1.2, 3.5])
+        raw = np.array([contract.samples.model_to_raw(*pixel) for pixel in model])
+        expected_cv = raw + 0.5
+        if convention == "opengl":
+            expected_cv[:, 1] = contract.samples.raw_height - raw[:, 1] - 0.5
+        np.testing.assert_allclose(contract.model_to_cv(model), expected_cv)
+        np.testing.assert_allclose(contract.raw_to_cv(raw), expected_cv)
+        np.testing.assert_allclose(contract.cv_to_raw(expected_cv), raw)
+        np.testing.assert_allclose(contract.cv_to_model(expected_cv), model)
+        k = contract.cv_intrinsics
+        expected_rays = np.column_stack(
+            ((expected_cv[:, 0] - k.cx) / k.fx, (expected_cv[:, 1] - k.cy) / k.fy,
+             np.ones(len(model)))
+        )
+        angle = 0.19
+        pose = SE3Transform(
+            np.array([[cos(angle), 0, sin(angle)], [0, 1, 0], [-sin(angle), 0, cos(angle)]]),
+            np.array([0.1, -0.2, 0.3]),
+        )
+        expected_world = pose.transform_points(expected_rays * depths[:, None])
+        np.testing.assert_allclose(contract.backproject_model(model, depths, pose), expected_world)
+        homogeneous = np.column_stack((model, np.ones(len(model))))
+&gt;       np.testing.assert_allclose(homogeneous @ np.linalg.inv(contract.model_intrinsic_matrix).T,
+                                   expected_rays)
+
+tests/test_calibrated_model_registration.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (&lt;function assert_allclose.&lt;locals&gt;.compare at 0x7fef4372b130&gt;, array([[ 7.14285714e-01, -4.53488372e-01,  1.00000000e...     [-1.35341473e-16,  0.00000000e+00,  1.00000000e+00],
+       [-7.14285714e-01,  4.53488372e-01,  1.00000000e+00]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Not equal to tolerance rtol=1e-07, atol=0', 'equal_nan': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+&gt;           return func(*args, **kwds)
+E           AssertionError: 
+E           Not equal to tolerance rtol=1e-07, atol=0
+E           
+E           Mismatched elements: 1 / 9 (11.1%)
+E           Max absolute difference: 3.33066907e-16
+E           Max relative difference: 0.640625
+E            x: array([[ 7.142857e-01, -4.534884e-01,  1.000000e+00],
+E                  [-2.220446e-16,  0.000000e+00,  1.000000e+00],
+E                  [-7.142857e-01,  4.534884e-01,  1.000000e+00]])
+E            y: array([[ 7.142857e-01, -4.534884e-01,  1.000000e+00],
+E                  [-1.353415e-16,  0.000000e+00,  1.000000e+00],
+E                  [-7.142857e-01,  4.534884e-01,  1.000000e+00]])
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py:79: AssertionError</failure></testcase><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[1.0-True-opencv]" time="0.003"><failure message="AssertionError: &#10;Not equal to tolerance rtol=1e-07, atol=0&#10;&#10;Mismatched elements: 1 / 9 (11.1%)&#10;Max absolute difference: 3.33066907e-16&#10;Max relative difference: 0.640625&#10; x: array([[ 7.142857e-01,  4.534884e-01,  1.000000e+00],&#10;       [-2.220446e-16,  0.000000e+00,  1.000000e+00],&#10;       [-7.142857e-01, -4.534884e-01,  1.000000e+00]])&#10; y: array([[ 7.142857e-01,  4.534884e-01,  1.000000e+00],&#10;       [-1.353415e-16,  0.000000e+00,  1.000000e+00],&#10;       [-7.142857e-01, -4.534884e-01,  1.000000e+00]])">convention = 'opencv', rotate = True, crop = 1.0
+
+    @pytest.mark.parametrize("convention", ["opengl", "opencv"])
+    @pytest.mark.parametrize("rotate", [False, True])
+    @pytest.mark.parametrize("crop", [1.0, 0.9])
+    def test_composition_matches_independent_cv_ray_and_world_roundtrip(convention, rotate, crop):
+        contract = registration(convention, rotate, crop)
+        model = np.array([[6.5, 20.5], [111.5, 111.5], [216.5, 202.5]])
+        depths = np.array([0.7, 1.2, 3.5])
+        raw = np.array([contract.samples.model_to_raw(*pixel) for pixel in model])
+        expected_cv = raw + 0.5
+        if convention == "opengl":
+            expected_cv[:, 1] = contract.samples.raw_height - raw[:, 1] - 0.5
+        np.testing.assert_allclose(contract.model_to_cv(model), expected_cv)
+        np.testing.assert_allclose(contract.raw_to_cv(raw), expected_cv)
+        np.testing.assert_allclose(contract.cv_to_raw(expected_cv), raw)
+        np.testing.assert_allclose(contract.cv_to_model(expected_cv), model)
+        k = contract.cv_intrinsics
+        expected_rays = np.column_stack(
+            ((expected_cv[:, 0] - k.cx) / k.fx, (expected_cv[:, 1] - k.cy) / k.fy,
+             np.ones(len(model)))
+        )
+        angle = 0.19
+        pose = SE3Transform(
+            np.array([[cos(angle), 0, sin(angle)], [0, 1, 0], [-sin(angle), 0, cos(angle)]]),
+            np.array([0.1, -0.2, 0.3]),
+        )
+        expected_world = pose.transform_points(expected_rays * depths[:, None])
+        np.testing.assert_allclose(contract.backproject_model(model, depths, pose), expected_world)
+        homogeneous = np.column_stack((model, np.ones(len(model))))
+&gt;       np.testing.assert_allclose(homogeneous @ np.linalg.inv(contract.model_intrinsic_matrix).T,
+                                   expected_rays)
+
+tests/test_calibrated_model_registration.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (&lt;function assert_allclose.&lt;locals&gt;.compare at 0x7fef4372ba30&gt;, array([[ 7.14285714e-01,  4.53488372e-01,  1.00000000e...     [-1.35341473e-16,  0.00000000e+00,  1.00000000e+00],
+       [-7.14285714e-01, -4.53488372e-01,  1.00000000e+00]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Not equal to tolerance rtol=1e-07, atol=0', 'equal_nan': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+&gt;           return func(*args, **kwds)
+E           AssertionError: 
+E           Not equal to tolerance rtol=1e-07, atol=0
+E           
+E           Mismatched elements: 1 / 9 (11.1%)
+E           Max absolute difference: 3.33066907e-16
+E           Max relative difference: 0.640625
+E            x: array([[ 7.142857e-01,  4.534884e-01,  1.000000e+00],
+E                  [-2.220446e-16,  0.000000e+00,  1.000000e+00],
+E                  [-7.142857e-01, -4.534884e-01,  1.000000e+00]])
+E            y: array([[ 7.142857e-01,  4.534884e-01,  1.000000e+00],
+E                  [-1.353415e-16,  0.000000e+00,  1.000000e+00],
+E                  [-7.142857e-01, -4.534884e-01,  1.000000e+00]])
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py:79: AssertionError</failure></testcase><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[0.9-False-opengl]" time="0.003" /><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[0.9-False-opencv]" time="0.003"><failure message="AssertionError: &#10;Not equal to tolerance rtol=1e-07, atol=0&#10;&#10;Mismatched elements: 1 / 9 (11.1%)&#10;Max absolute difference: 1.11022302e-16&#10;Max relative difference: 2.58061264e-16&#10; x: array([[-6.776309e-01, -4.302168e-01,  1.000000e+00],&#10;       [ 0.000000e+00, -1.110223e-16,  1.000000e+00],&#10;       [ 6.776309e-01,  4.302168e-01,  1.000000e+00]])&#10; y: array([[-0.677631, -0.430217,  1.      ],&#10;       [ 0.      ,  0.      ,  1.      ],&#10;       [ 0.677631,  0.430217,  1.      ]])">convention = 'opencv', rotate = False, crop = 0.9
+
+    @pytest.mark.parametrize("convention", ["opengl", "opencv"])
+    @pytest.mark.parametrize("rotate", [False, True])
+    @pytest.mark.parametrize("crop", [1.0, 0.9])
+    def test_composition_matches_independent_cv_ray_and_world_roundtrip(convention, rotate, crop):
+        contract = registration(convention, rotate, crop)
+        model = np.array([[6.5, 20.5], [111.5, 111.5], [216.5, 202.5]])
+        depths = np.array([0.7, 1.2, 3.5])
+        raw = np.array([contract.samples.model_to_raw(*pixel) for pixel in model])
+        expected_cv = raw + 0.5
+        if convention == "opengl":
+            expected_cv[:, 1] = contract.samples.raw_height - raw[:, 1] - 0.5
+        np.testing.assert_allclose(contract.model_to_cv(model), expected_cv)
+        np.testing.assert_allclose(contract.raw_to_cv(raw), expected_cv)
+        np.testing.assert_allclose(contract.cv_to_raw(expected_cv), raw)
+        np.testing.assert_allclose(contract.cv_to_model(expected_cv), model)
+        k = contract.cv_intrinsics
+        expected_rays = np.column_stack(
+            ((expected_cv[:, 0] - k.cx) / k.fx, (expected_cv[:, 1] - k.cy) / k.fy,
+             np.ones(len(model)))
+        )
+        angle = 0.19
+        pose = SE3Transform(
+            np.array([[cos(angle), 0, sin(angle)], [0, 1, 0], [-sin(angle), 0, cos(angle)]]),
+            np.array([0.1, -0.2, 0.3]),
+        )
+        expected_world = pose.transform_points(expected_rays * depths[:, None])
+        np.testing.assert_allclose(contract.backproject_model(model, depths, pose), expected_world)
+        homogeneous = np.column_stack((model, np.ones(len(model))))
+&gt;       np.testing.assert_allclose(homogeneous @ np.linalg.inv(contract.model_intrinsic_matrix).T,
+                                   expected_rays)
+
+tests/test_calibrated_model_registration.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (&lt;function assert_allclose.&lt;locals&gt;.compare at 0x7fef4372bd00&gt;, array([[-6.77630927e-01, -4.30216844e-01,  1.00000000e...021684,  1.        ],
+       [ 0.        ,  0.        ,  1.        ],
+       [ 0.67763093,  0.43021684,  1.        ]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Not equal to tolerance rtol=1e-07, atol=0', 'equal_nan': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+&gt;           return func(*args, **kwds)
+E           AssertionError: 
+E           Not equal to tolerance rtol=1e-07, atol=0
+E           
+E           Mismatched elements: 1 / 9 (11.1%)
+E           Max absolute difference: 1.11022302e-16
+E           Max relative difference: 2.58061264e-16
+E            x: array([[-6.776309e-01, -4.302168e-01,  1.000000e+00],
+E                  [ 0.000000e+00, -1.110223e-16,  1.000000e+00],
+E                  [ 6.776309e-01,  4.302168e-01,  1.000000e+00]])
+E            y: array([[-0.677631, -0.430217,  1.      ],
+E                  [ 0.      ,  0.      ,  1.      ],
+E                  [ 0.677631,  0.430217,  1.      ]])
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py:79: AssertionError</failure></testcase><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[0.9-True-opengl]" time="0.003"><failure message="AssertionError: &#10;Not equal to tolerance rtol=1e-07, atol=0&#10;&#10;Mismatched elements: 1 / 9 (11.1%)&#10;Max absolute difference: 1.66533454e-16&#10;Max relative difference: 3.87091895e-16&#10; x: array([[ 6.776309e-01, -4.302168e-01,  1.000000e+00],&#10;       [ 1.110223e-16,  0.000000e+00,  1.000000e+00],&#10;       [-6.776309e-01,  4.302168e-01,  1.000000e+00]])&#10; y: array([[ 0.677631, -0.430217,  1.      ],&#10;       [ 0.      ,  0.      ,  1.      ],&#10;       [-0.677631,  0.430217,  1.      ]])">convention = 'opengl', rotate = True, crop = 0.9
+
+    @pytest.mark.parametrize("convention", ["opengl", "opencv"])
+    @pytest.mark.parametrize("rotate", [False, True])
+    @pytest.mark.parametrize("crop", [1.0, 0.9])
+    def test_composition_matches_independent_cv_ray_and_world_roundtrip(convention, rotate, crop):
+        contract = registration(convention, rotate, crop)
+        model = np.array([[6.5, 20.5], [111.5, 111.5], [216.5, 202.5]])
+        depths = np.array([0.7, 1.2, 3.5])
+        raw = np.array([contract.samples.model_to_raw(*pixel) for pixel in model])
+        expected_cv = raw + 0.5
+        if convention == "opengl":
+            expected_cv[:, 1] = contract.samples.raw_height - raw[:, 1] - 0.5
+        np.testing.assert_allclose(contract.model_to_cv(model), expected_cv)
+        np.testing.assert_allclose(contract.raw_to_cv(raw), expected_cv)
+        np.testing.assert_allclose(contract.cv_to_raw(expected_cv), raw)
+        np.testing.assert_allclose(contract.cv_to_model(expected_cv), model)
+        k = contract.cv_intrinsics
+        expected_rays = np.column_stack(
+            ((expected_cv[:, 0] - k.cx) / k.fx, (expected_cv[:, 1] - k.cy) / k.fy,
+             np.ones(len(model)))
+        )
+        angle = 0.19
+        pose = SE3Transform(
+            np.array([[cos(angle), 0, sin(angle)], [0, 1, 0], [-sin(angle), 0, cos(angle)]]),
+            np.array([0.1, -0.2, 0.3]),
+        )
+        expected_world = pose.transform_points(expected_rays * depths[:, None])
+        np.testing.assert_allclose(contract.backproject_model(model, depths, pose), expected_world)
+        homogeneous = np.column_stack((model, np.ones(len(model))))
+&gt;       np.testing.assert_allclose(homogeneous @ np.linalg.inv(contract.model_intrinsic_matrix).T,
+                                   expected_rays)
+
+tests/test_calibrated_model_registration.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (&lt;function assert_allclose.&lt;locals&gt;.compare at 0x7fef415ccc10&gt;, array([[ 6.77630927e-01, -4.30216844e-01,  1.00000000e...021684,  1.        ],
+       [ 0.        ,  0.        ,  1.        ],
+       [-0.67763093,  0.43021684,  1.        ]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Not equal to tolerance rtol=1e-07, atol=0', 'equal_nan': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+&gt;           return func(*args, **kwds)
+E           AssertionError: 
+E           Not equal to tolerance rtol=1e-07, atol=0
+E           
+E           Mismatched elements: 1 / 9 (11.1%)
+E           Max absolute difference: 1.66533454e-16
+E           Max relative difference: 3.87091895e-16
+E            x: array([[ 6.776309e-01, -4.302168e-01,  1.000000e+00],
+E                  [ 1.110223e-16,  0.000000e+00,  1.000000e+00],
+E                  [-6.776309e-01,  4.302168e-01,  1.000000e+00]])
+E            y: array([[ 0.677631, -0.430217,  1.      ],
+E                  [ 0.      ,  0.      ,  1.      ],
+E                  [-0.677631,  0.430217,  1.      ]])
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py:79: AssertionError</failure></testcase><testcase classname="tests.test_calibrated_model_registration" name="test_composition_matches_independent_cv_ray_and_world_roundtrip[0.9-True-opencv]" time="0.003"><failure message="AssertionError: &#10;Not equal to tolerance rtol=1e-07, atol=0&#10;&#10;Mismatched elements: 1 / 9 (11.1%)&#10;Max absolute difference: 1.11022302e-16&#10;Max relative difference: 2.58061264e-16&#10; x: array([[ 6.776309e-01,  4.302168e-01,  1.000000e+00],&#10;       [ 1.110223e-16,  0.000000e+00,  1.000000e+00],&#10;       [-6.776309e-01, -4.302168e-01,  1.000000e+00]])&#10; y: array([[ 0.677631,  0.430217,  1.      ],&#10;       [ 0.      ,  0.      ,  1.      ],&#10;       [-0.677631, -0.430217,  1.      ]])">convention = 'opencv', rotate = True, crop = 0.9
+
+    @pytest.mark.parametrize("convention", ["opengl", "opencv"])
+    @pytest.mark.parametrize("rotate", [False, True])
+    @pytest.mark.parametrize("crop", [1.0, 0.9])
+    def test_composition_matches_independent_cv_ray_and_world_roundtrip(convention, rotate, crop):
+        contract = registration(convention, rotate, crop)
+        model = np.array([[6.5, 20.5], [111.5, 111.5], [216.5, 202.5]])
+        depths = np.array([0.7, 1.2, 3.5])
+        raw = np.array([contract.samples.model_to_raw(*pixel) for pixel in model])
+        expected_cv = raw + 0.5
+        if convention == "opengl":
+            expected_cv[:, 1] = contract.samples.raw_height - raw[:, 1] - 0.5
+        np.testing.assert_allclose(contract.model_to_cv(model), expected_cv)
+        np.testing.assert_allclose(contract.raw_to_cv(raw), expected_cv)
+        np.testing.assert_allclose(contract.cv_to_raw(expected_cv), raw)
+        np.testing.assert_allclose(contract.cv_to_model(expected_cv), model)
+        k = contract.cv_intrinsics
+        expected_rays = np.column_stack(
+            ((expected_cv[:, 0] - k.cx) / k.fx, (expected_cv[:, 1] - k.cy) / k.fy,
+             np.ones(len(model)))
+        )
+        angle = 0.19
+        pose = SE3Transform(
+            np.array([[cos(angle), 0, sin(angle)], [0, 1, 0], [-sin(angle), 0, cos(angle)]]),
+            np.array([0.1, -0.2, 0.3]),
+        )
+        expected_world = pose.transform_points(expected_rays * depths[:, None])
+        np.testing.assert_allclose(contract.backproject_model(model, depths, pose), expected_world)
+        homogeneous = np.column_stack((model, np.ones(len(model))))
+&gt;       np.testing.assert_allclose(homogeneous @ np.linalg.inv(contract.model_intrinsic_matrix).T,
+                                   expected_rays)
+
+tests/test_calibrated_model_registration.py:48: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+args = (&lt;function assert_allclose.&lt;locals&gt;.compare at 0x7fef415cd120&gt;, array([[ 6.77630927e-01,  4.30216844e-01,  1.00000000e...021684,  1.        ],
+       [ 0.        ,  0.        ,  1.        ],
+       [-0.67763093, -0.43021684,  1.        ]]))
+kwds = {'err_msg': '', 'verbose': True, 'header': 'Not equal to tolerance rtol=1e-07, atol=0', 'equal_nan': True}
+
+    @wraps(func)
+    def inner(*args, **kwds):
+        with self._recreate_cm():
+&gt;           return func(*args, **kwds)
+E           AssertionError: 
+E           Not equal to tolerance rtol=1e-07, atol=0
+E           
+E           Mismatched elements: 1 / 9 (11.1%)
+E           Max absolute difference: 1.11022302e-16
+E           Max relative difference: 2.58061264e-16
+E            x: array([[ 6.776309e-01,  4.302168e-01,  1.000000e+00],
+E                  [ 1.110223e-16,  0.000000e+00,  1.000000e+00],
+E                  [-6.776309e-01, -4.302168e-01,  1.000000e+00]])
+E            y: array([[ 0.677631,  0.430217,  1.      ],
+E                  [ 0.      ,  0.      ,  1.      ],
+E                  [-0.677631, -0.430217,  1.      ]])
+
+../envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py:79: AssertionError</failure></testcase><testcase classname="tests.test_calibrated_model_registration" name="test_both_camera_corner_centers_rotation_and_half_open_crop_bounds" time="0.003" /><testcase classname="tests.test_calibrated_model_registration" name="test_sensor_row_reversal_composes_to_same_cv_coordinate" time="0.001" /><testcase classname="tests.test_calibrated_model_registration" name="test_projection_excludes_behind_camera_and_outside_model_crop" time="0.001" /><testcase classname="tests.test_calibrated_model_registration" name="test_inputs_and_calibration_matrices_are_not_mutated" time="0.001" /><testcase classname="tests.test_calibrated_model_registration" name="test_unknown_image_convention_fails_closed[None]" time="0.001" /><testcase classname="tests.test_calibrated_model_registration" name="test_unknown_image_convention_fails_closed[unknown]" time="0.001" /><testcase classname="tests.test_calibrated_model_registration" name="test_unknown_image_convention_fails_closed[OpenGL]" time="0.002" /><testcase classname="tests.test_calibrated_model_registration" name="test_bad_dimensions_and_nonfinite_calibration_fails_closed" time="0.001" /><testcase classname="tests.test_calibrated_model_registration" name="test_bad_samples_depths_and_pose_fail_closed" time="0.002" /></testsuite></testsuites>

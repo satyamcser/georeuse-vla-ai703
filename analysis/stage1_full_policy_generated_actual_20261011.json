@@ -1,0 +1,56 @@
+{
+  "host": "user-System-Product-Name-81",
+  "own_runner_pid": 2552777,
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-generated-20261011-host81-cpu-035219",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-generated-parent-20261011-host81-cpu-035219",
+  "started_utc": "2026-10-11T03:52:20.408232+00:00",
+  "gpu_launches": 0,
+  "timeout_seconds": 300,
+  "returncode": 0,
+  "seconds": 41.43721729100798,
+  "own_runner_exited": true,
+  "finished_utc": "2026-10-11T03:53:01.844846+00:00",
+  "stdout": "Using LIBERO constants:\n  NUM_ACTIONS_CHUNK = 8\n  ACTION_DIM = 7\n  PROPRIO_DIM = 8\n  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99\nIf needed, manually set the correct constants in `prismatic/vla/constants.py`!\n10/11 [12:52:58] INFO     | >> Failed to extract font       font_manager.py:1107\n                          properties from                                       \n                          /usr/share/fonts/truetype/noto/No                     \n                          toColorEmoji.ttf: Can not load                        \n                          face (unknown file format; error                      \n                          code 0x2)                                             \n                 INFO     | >> generated new fontManager    font_manager.py:1639\n",
+  "stderr": "2026-10-11 12:52:26.625471: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\n2026-10-11 12:52:26.655208: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2026-10-11 12:52:26.655240: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2026-10-11 12:52:26.656321: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2026-10-11 12:52:26.661573: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2026-10-11 12:52:30.079589: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\nGym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.\nPlease upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.\nSee the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.\n/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n  warnings.warn(\n2026-10-11 12:52:45.673847: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:274] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\n2026-10-11 12:52:45.673885: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:129] retrieving CUDA diagnostic information for host: user-System-Product-Name-81\n2026-10-11 12:52:45.673890: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:136] hostname: user-System-Product-Name-81\n2026-10-11 12:52:45.673956: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:159] libcuda reported version is: 570.133.7\n2026-10-11 12:52:45.673970: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:163] kernel reported version is: 570.133.7\n2026-10-11 12:52:45.673973: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:241] kernel version seems to match DSO: 570.133.7\n",
+  "class_status": {
+    "scope": "original config-class generated-code negative diagnostic only",
+    "diagnostic_completed": true,
+    "required_python_gate_passed": false,
+    "own_runner_exited": false,
+    "stage1_exit_certified": false,
+    "generated_config_reference_and_source_reader_passed": true,
+    "negative_control": null,
+    "generated_method_origins": {
+      "__init__": {
+        "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/<string>",
+        "firstlineno": 2,
+        "name": "__init__"
+      },
+      "__repr__": {
+        "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/<string>",
+        "firstlineno": 2,
+        "name": "__repr__"
+      },
+      "__eq__": {
+        "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/<string>",
+        "firstlineno": 2,
+        "name": "__eq__"
+      }
+    },
+    "raw_code_filenames": {
+      "__init__": "<string>",
+      "__repr__": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/dataclasses.py",
+      "__eq__": "<string>"
+    },
+    "source_pins_unchanged": true,
+    "original_checkpoint_stat_membership_unchanged": true,
+    "rng_unchanged_during_diagnostic": true,
+    "actual_config_constructions": 0,
+    "actual_initialize_calls": 0,
+    "actual_get_action_calls": 0,
+    "complete_policy_reference_available": false,
+    "gpu_job": false,
+    "torch_cuda_initialized": false,
+    "elapsed_seconds": 39.610630857991055
+  }
+}

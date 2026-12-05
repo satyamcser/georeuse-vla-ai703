@@ -1,0 +1,5 @@
+{
+  "scope": "local SSH spawn only, no remote job launched",
+  "error": "OSError [Errno 7] argument list too long from embedding full checkpoint manifest",
+  "fix": "send only existing source/state roles, exclude checkpoint inventory"
+}

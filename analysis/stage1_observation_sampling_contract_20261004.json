@@ -1,0 +1,3287 @@
+{
+  "analyzer_sha256": "8b845e9a0bf26237f7a1e6a98430e117571ad6d69aa50b9bd78841423665a801",
+  "cases": [
+    {
+      "control_hz": 10,
+      "events": [
+        {
+          "control_step": 1,
+          "ordinary_lag_s": 0.098,
+          "ordinary_sensor_tag": 0.002,
+          "sim_time": 0.1
+        },
+        {
+          "control_step": 2,
+          "ordinary_lag_s": 0.098,
+          "ordinary_sensor_tag": 0.10200000000000001,
+          "sim_time": 0.2
+        },
+        {
+          "control_step": 3,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.202,
+          "sim_time": 0.3
+        },
+        {
+          "control_step": 4,
+          "ordinary_lag_s": 0.09800000000000003,
+          "ordinary_sensor_tag": 0.302,
+          "sim_time": 0.4
+        },
+        {
+          "control_step": 5,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.402,
+          "sim_time": 0.5
+        },
+        {
+          "control_step": 6,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.502,
+          "sim_time": 0.6
+        },
+        {
+          "control_step": 7,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 0.602,
+          "sim_time": 0.7000000000000001
+        },
+        {
+          "control_step": 8,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.7020000000000001,
+          "sim_time": 0.8
+        },
+        {
+          "control_step": 9,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.802,
+          "sim_time": 0.9
+        },
+        {
+          "control_step": 10,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.902,
+          "sim_time": 1.0
+        },
+        {
+          "control_step": 11,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 1.002,
+          "sim_time": 1.1
+        },
+        {
+          "control_step": 12,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 1.102,
+          "sim_time": 1.2
+        },
+        {
+          "control_step": 13,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 1.202,
+          "sim_time": 1.3
+        },
+        {
+          "control_step": 14,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 1.302,
+          "sim_time": 1.4000000000000001
+        },
+        {
+          "control_step": 15,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 1.4020000000000001,
+          "sim_time": 1.5
+        },
+        {
+          "control_step": 16,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 1.502,
+          "sim_time": 1.6
+        },
+        {
+          "control_step": 17,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 1.602,
+          "sim_time": 1.7
+        },
+        {
+          "control_step": 18,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 1.702,
+          "sim_time": 1.8
+        },
+        {
+          "control_step": 19,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 1.802,
+          "sim_time": 1.9000000000000001
+        },
+        {
+          "control_step": 20,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 1.9020000000000001,
+          "sim_time": 2.0
+        },
+        {
+          "control_step": 21,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 2.0020000000000002,
+          "sim_time": 2.1
+        },
+        {
+          "control_step": 22,
+          "ordinary_lag_s": 0.09800000000000031,
+          "ordinary_sensor_tag": 2.102,
+          "sim_time": 2.2
+        },
+        {
+          "control_step": 23,
+          "ordinary_lag_s": 0.09800000000000031,
+          "ordinary_sensor_tag": 2.202,
+          "sim_time": 2.3000000000000003
+        },
+        {
+          "control_step": 24,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 2.302,
+          "sim_time": 2.4
+        },
+        {
+          "control_step": 25,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 2.402,
+          "sim_time": 2.5
+        },
+        {
+          "control_step": 26,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 2.5020000000000002,
+          "sim_time": 2.6
+        },
+        {
+          "control_step": 27,
+          "ordinary_lag_s": 0.09800000000000031,
+          "ordinary_sensor_tag": 2.602,
+          "sim_time": 2.7
+        },
+        {
+          "control_step": 28,
+          "ordinary_lag_s": 0.09800000000000031,
+          "ordinary_sensor_tag": 2.702,
+          "sim_time": 2.8000000000000003
+        },
+        {
+          "control_step": 29,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 2.802,
+          "sim_time": 2.9
+        },
+        {
+          "control_step": 30,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 2.902,
+          "sim_time": 3.0
+        },
+        {
+          "control_step": 31,
+          "ordinary_lag_s": 0.09799999999999986,
+          "ordinary_sensor_tag": 3.0020000000000002,
+          "sim_time": 3.1
+        },
+        {
+          "control_step": 32,
+          "ordinary_lag_s": 0.09800000000000031,
+          "ordinary_sensor_tag": 3.102,
+          "sim_time": 3.2
+        }
+      ],
+      "forced_refresh_every_control_steps": null,
+      "max_ordinary_lag_s": 0.09800000000000031,
+      "min_ordinary_lag_s": 0.09799999999999986,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 10,
+      "events": [
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 1,
+          "forced_sensor_tag": 0.1,
+          "ordinary_lag_s": 0.098,
+          "ordinary_sensor_tag": 0.002,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 4,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.1,
+          "timer_after_force": 0.0020000000000000694,
+          "timer_before_force": 6.938893903907228e-17
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 2,
+          "forced_sensor_tag": 0.2,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.2,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 8,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.2,
+          "timer_after_force": 0.004000000000000139,
+          "timer_before_force": 0.002000000000000139
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 3,
+          "forced_sensor_tag": 0.3,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.298,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 12,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.3,
+          "timer_after_force": 0.006000000000000208,
+          "timer_before_force": 0.004000000000000208
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 4,
+          "forced_sensor_tag": 0.4,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.396,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 16,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.4,
+          "timer_after_force": 0.008000000000000278,
+          "timer_before_force": 0.006000000000000278
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 5,
+          "forced_sensor_tag": 0.5,
+          "ordinary_lag_s": 0.006000000000000005,
+          "ordinary_sensor_tag": 0.494,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 20,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.5,
+          "timer_after_force": 0.010000000000000347,
+          "timer_before_force": 0.008000000000000347
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 6,
+          "forced_sensor_tag": 0.6,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.592,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 24,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.6,
+          "timer_after_force": 0.012000000000000417,
+          "timer_before_force": 0.010000000000000417
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 7,
+          "forced_sensor_tag": 0.7000000000000001,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 0.6900000000000001,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 28,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.7000000000000001,
+          "timer_after_force": 0.014000000000000486,
+          "timer_before_force": 0.012000000000000486
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 8,
+          "forced_sensor_tag": 0.8,
+          "ordinary_lag_s": 0.01200000000000001,
+          "ordinary_sensor_tag": 0.788,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 32,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.8,
+          "timer_after_force": 0.016000000000000555,
+          "timer_before_force": 0.014000000000000555
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 9,
+          "forced_sensor_tag": 0.9,
+          "ordinary_lag_s": 0.014000000000000012,
+          "ordinary_sensor_tag": 0.886,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 36,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.9,
+          "timer_after_force": 0.018000000000000627,
+          "timer_before_force": 0.016000000000000625
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 10,
+          "forced_sensor_tag": 1.0,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.984,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 40,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.0,
+          "timer_after_force": 0.020000000000000698,
+          "timer_before_force": 0.018000000000000696
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 11,
+          "forced_sensor_tag": 1.1,
+          "ordinary_lag_s": 0.018000000000000016,
+          "ordinary_sensor_tag": 1.082,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 44,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.1,
+          "timer_after_force": 0.02200000000000077,
+          "timer_before_force": 0.020000000000000767
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 12,
+          "forced_sensor_tag": 1.2,
+          "ordinary_lag_s": 0.020000000000000018,
+          "ordinary_sensor_tag": 1.18,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 48,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.2,
+          "timer_after_force": 0.02400000000000084,
+          "timer_before_force": 0.02200000000000084
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 13,
+          "forced_sensor_tag": 1.3,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 1.278,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 52,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.3,
+          "timer_after_force": 0.02600000000000091,
+          "timer_before_force": 0.02400000000000091
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 14,
+          "forced_sensor_tag": 1.4000000000000001,
+          "ordinary_lag_s": 0.02400000000000002,
+          "ordinary_sensor_tag": 1.3760000000000001,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 56,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.4000000000000001,
+          "timer_after_force": 0.028000000000000982,
+          "timer_before_force": 0.02600000000000098
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 15,
+          "forced_sensor_tag": 1.5,
+          "ordinary_lag_s": 0.026000000000000023,
+          "ordinary_sensor_tag": 1.474,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 60,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.5,
+          "timer_after_force": 0.030000000000001054,
+          "timer_before_force": 0.028000000000001052
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 16,
+          "forced_sensor_tag": 1.6,
+          "ordinary_lag_s": 0.028000000000000025,
+          "ordinary_sensor_tag": 1.572,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 64,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.6,
+          "timer_after_force": 0.032000000000001125,
+          "timer_before_force": 0.030000000000001123
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 17,
+          "forced_sensor_tag": 1.7,
+          "ordinary_lag_s": 0.030000000000000027,
+          "ordinary_sensor_tag": 1.67,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 68,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.7,
+          "timer_after_force": 0.034000000000001196,
+          "timer_before_force": 0.032000000000001194
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 18,
+          "forced_sensor_tag": 1.8,
+          "ordinary_lag_s": 0.03200000000000003,
+          "ordinary_sensor_tag": 1.768,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 72,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.8,
+          "timer_after_force": 0.03600000000000127,
+          "timer_before_force": 0.034000000000001265
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 19,
+          "forced_sensor_tag": 1.9000000000000001,
+          "ordinary_lag_s": 0.03400000000000003,
+          "ordinary_sensor_tag": 1.866,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 76,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.9000000000000001,
+          "timer_after_force": 0.03800000000000134,
+          "timer_before_force": 0.036000000000001336
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 20,
+          "forced_sensor_tag": 2.0,
+          "ordinary_lag_s": 0.03600000000000003,
+          "ordinary_sensor_tag": 1.964,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 80,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.0,
+          "timer_after_force": 0.04000000000000141,
+          "timer_before_force": 0.03800000000000141
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 21,
+          "forced_sensor_tag": 2.1,
+          "ordinary_lag_s": 0.038000000000000256,
+          "ordinary_sensor_tag": 2.062,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 84,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.1,
+          "timer_after_force": 0.04200000000000148,
+          "timer_before_force": 0.04000000000000148
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 22,
+          "forced_sensor_tag": 2.2,
+          "ordinary_lag_s": 0.040000000000000036,
+          "ordinary_sensor_tag": 2.16,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 88,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.2,
+          "timer_after_force": 0.04400000000000155,
+          "timer_before_force": 0.04200000000000155
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 23,
+          "forced_sensor_tag": 2.3000000000000003,
+          "ordinary_lag_s": 0.04200000000000026,
+          "ordinary_sensor_tag": 2.258,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 92,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.3000000000000003,
+          "timer_after_force": 0.04600000000000162,
+          "timer_before_force": 0.04400000000000162
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 24,
+          "forced_sensor_tag": 2.4,
+          "ordinary_lag_s": 0.04400000000000004,
+          "ordinary_sensor_tag": 2.356,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 96,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.4,
+          "timer_after_force": 0.048000000000001694,
+          "timer_before_force": 0.04600000000000169
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 25,
+          "forced_sensor_tag": 2.5,
+          "ordinary_lag_s": 0.04599999999999982,
+          "ordinary_sensor_tag": 2.454,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 100,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.5,
+          "timer_after_force": 0.050000000000001765,
+          "timer_before_force": 0.048000000000001763
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 26,
+          "forced_sensor_tag": 2.6,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 2.552,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 104,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.6,
+          "timer_after_force": 0.052000000000001836,
+          "timer_before_force": 0.050000000000001835
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 27,
+          "forced_sensor_tag": 2.7,
+          "ordinary_lag_s": 0.050000000000000266,
+          "ordinary_sensor_tag": 2.65,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 108,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.7,
+          "timer_after_force": 0.05400000000000191,
+          "timer_before_force": 0.052000000000001906
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 28,
+          "forced_sensor_tag": 2.8000000000000003,
+          "ordinary_lag_s": 0.052000000000000046,
+          "ordinary_sensor_tag": 2.748,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 112,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.8000000000000003,
+          "timer_after_force": 0.05600000000000198,
+          "timer_before_force": 0.05400000000000198
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 29,
+          "forced_sensor_tag": 2.9,
+          "ordinary_lag_s": 0.053999999999999826,
+          "ordinary_sensor_tag": 2.846,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 116,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.9,
+          "timer_after_force": 0.05800000000000205,
+          "timer_before_force": 0.05600000000000205
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 30,
+          "forced_sensor_tag": 3.0,
+          "ordinary_lag_s": 0.05600000000000005,
+          "ordinary_sensor_tag": 2.944,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 120,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 3.0,
+          "timer_after_force": 0.06000000000000212,
+          "timer_before_force": 0.05800000000000212
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 31,
+          "forced_sensor_tag": 3.1,
+          "ordinary_lag_s": 0.05799999999999983,
+          "ordinary_sensor_tag": 3.0420000000000003,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 124,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 3.1,
+          "timer_after_force": 0.06200000000000219,
+          "timer_before_force": 0.06000000000000219
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 32,
+          "forced_sensor_tag": 3.2,
+          "ordinary_lag_s": 0.06000000000000005,
+          "ordinary_sensor_tag": 3.14,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 128,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 3.2,
+          "timer_after_force": 0.06400000000000226,
+          "timer_before_force": 0.06200000000000226
+        }
+      ],
+      "forced_refresh_every_control_steps": 1,
+      "max_ordinary_lag_s": 0.098,
+      "min_ordinary_lag_s": 0.0,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 10,
+      "events": [
+        {
+          "control_step": 1,
+          "ordinary_lag_s": 0.098,
+          "ordinary_sensor_tag": 0.002,
+          "sim_time": 0.1
+        },
+        {
+          "control_step": 2,
+          "ordinary_lag_s": 0.098,
+          "ordinary_sensor_tag": 0.10200000000000001,
+          "sim_time": 0.2
+        },
+        {
+          "control_step": 3,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.202,
+          "sim_time": 0.3
+        },
+        {
+          "control_step": 4,
+          "ordinary_lag_s": 0.09800000000000003,
+          "ordinary_sensor_tag": 0.302,
+          "sim_time": 0.4
+        },
+        {
+          "control_step": 5,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.402,
+          "sim_time": 0.5
+        },
+        {
+          "control_step": 6,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.502,
+          "sim_time": 0.6
+        },
+        {
+          "control_step": 7,
+          "ordinary_lag_s": 0.09800000000000009,
+          "ordinary_sensor_tag": 0.602,
+          "sim_time": 0.7000000000000001
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 8,
+          "forced_sensor_tag": 0.8,
+          "ordinary_lag_s": 0.09799999999999998,
+          "ordinary_sensor_tag": 0.7020000000000001,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 18,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.8,
+          "timer_after_force": 0.002000000000000555,
+          "timer_before_force": 5.551115123125783e-16
+        },
+        {
+          "control_step": 9,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.9,
+          "sim_time": 0.9
+        },
+        {
+          "control_step": 10,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.0,
+          "sim_time": 1.0
+        },
+        {
+          "control_step": 11,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.1,
+          "sim_time": 1.1
+        },
+        {
+          "control_step": 12,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.2,
+          "sim_time": 1.2
+        },
+        {
+          "control_step": 13,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.3,
+          "sim_time": 1.3
+        },
+        {
+          "control_step": 14,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.4000000000000001,
+          "sim_time": 1.4000000000000001
+        },
+        {
+          "control_step": 15,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.5,
+          "sim_time": 1.5
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 16,
+          "forced_sensor_tag": 1.6,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.6,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 36,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.6,
+          "timer_after_force": 0.00400000000000111,
+          "timer_before_force": 0.0020000000000011103
+        },
+        {
+          "control_step": 17,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.698,
+          "sim_time": 1.7
+        },
+        {
+          "control_step": 18,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.798,
+          "sim_time": 1.8
+        },
+        {
+          "control_step": 19,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.8980000000000001,
+          "sim_time": 1.9000000000000001
+        },
+        {
+          "control_step": 20,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.998,
+          "sim_time": 2.0
+        },
+        {
+          "control_step": 21,
+          "ordinary_lag_s": 0.002000000000000224,
+          "ordinary_sensor_tag": 2.098,
+          "sim_time": 2.1
+        },
+        {
+          "control_step": 22,
+          "ordinary_lag_s": 0.002000000000000224,
+          "ordinary_sensor_tag": 2.198,
+          "sim_time": 2.2
+        },
+        {
+          "control_step": 23,
+          "ordinary_lag_s": 0.002000000000000224,
+          "ordinary_sensor_tag": 2.298,
+          "sim_time": 2.3000000000000003
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 24,
+          "forced_sensor_tag": 2.4,
+          "ordinary_lag_s": 0.0019999999999997797,
+          "ordinary_sensor_tag": 2.398,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 54,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 2.4,
+          "timer_after_force": 0.0060000000000016655,
+          "timer_before_force": 0.004000000000001665
+        },
+        {
+          "control_step": 25,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 2.496,
+          "sim_time": 2.5
+        },
+        {
+          "control_step": 26,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 2.596,
+          "sim_time": 2.6
+        },
+        {
+          "control_step": 27,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 2.696,
+          "sim_time": 2.7
+        },
+        {
+          "control_step": 28,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 2.7960000000000003,
+          "sim_time": 2.8000000000000003
+        },
+        {
+          "control_step": 29,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 2.896,
+          "sim_time": 2.9
+        },
+        {
+          "control_step": 30,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 2.996,
+          "sim_time": 3.0
+        },
+        {
+          "control_step": 31,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 3.096,
+          "sim_time": 3.1
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 32,
+          "forced_sensor_tag": 3.2,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 3.196,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 72,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 3.2,
+          "timer_after_force": 0.00800000000000222,
+          "timer_before_force": 0.006000000000002221
+        }
+      ],
+      "forced_refresh_every_control_steps": 8,
+      "max_ordinary_lag_s": 0.09800000000000009,
+      "min_ordinary_lag_s": 0.0,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 20,
+      "events": [
+        {
+          "control_step": 1,
+          "ordinary_lag_s": 0.048,
+          "ordinary_sensor_tag": 0.002,
+          "sim_time": 0.05
+        },
+        {
+          "control_step": 2,
+          "ordinary_lag_s": 0.048,
+          "ordinary_sensor_tag": 0.052000000000000005,
+          "sim_time": 0.1
+        },
+        {
+          "control_step": 3,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.10200000000000001,
+          "sim_time": 0.15
+        },
+        {
+          "control_step": 4,
+          "ordinary_lag_s": 0.048000000000000015,
+          "ordinary_sensor_tag": 0.152,
+          "sim_time": 0.2
+        },
+        {
+          "control_step": 5,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.202,
+          "sim_time": 0.25
+        },
+        {
+          "control_step": 6,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.252,
+          "sim_time": 0.3
+        },
+        {
+          "control_step": 7,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.302,
+          "sim_time": 0.35000000000000003
+        },
+        {
+          "control_step": 8,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.352,
+          "sim_time": 0.4
+        },
+        {
+          "control_step": 9,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.402,
+          "sim_time": 0.45
+        },
+        {
+          "control_step": 10,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.452,
+          "sim_time": 0.5
+        },
+        {
+          "control_step": 11,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.502,
+          "sim_time": 0.55
+        },
+        {
+          "control_step": 12,
+          "ordinary_lag_s": 0.04799999999999993,
+          "ordinary_sensor_tag": 0.552,
+          "sim_time": 0.6
+        },
+        {
+          "control_step": 13,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.602,
+          "sim_time": 0.65
+        },
+        {
+          "control_step": 14,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.652,
+          "sim_time": 0.7000000000000001
+        },
+        {
+          "control_step": 15,
+          "ordinary_lag_s": 0.04799999999999993,
+          "ordinary_sensor_tag": 0.7020000000000001,
+          "sim_time": 0.75
+        },
+        {
+          "control_step": 16,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.752,
+          "sim_time": 0.8
+        },
+        {
+          "control_step": 17,
+          "ordinary_lag_s": 0.04799999999999993,
+          "ordinary_sensor_tag": 0.802,
+          "sim_time": 0.85
+        },
+        {
+          "control_step": 18,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.852,
+          "sim_time": 0.9
+        },
+        {
+          "control_step": 19,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.902,
+          "sim_time": 0.9500000000000001
+        },
+        {
+          "control_step": 20,
+          "ordinary_lag_s": 0.04799999999999993,
+          "ordinary_sensor_tag": 0.9520000000000001,
+          "sim_time": 1.0
+        },
+        {
+          "control_step": 21,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.002,
+          "sim_time": 1.05
+        },
+        {
+          "control_step": 22,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.052,
+          "sim_time": 1.1
+        },
+        {
+          "control_step": 23,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.102,
+          "sim_time": 1.1500000000000001
+        },
+        {
+          "control_step": 24,
+          "ordinary_lag_s": 0.04799999999999982,
+          "ordinary_sensor_tag": 1.1520000000000001,
+          "sim_time": 1.2
+        },
+        {
+          "control_step": 25,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.202,
+          "sim_time": 1.25
+        },
+        {
+          "control_step": 26,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.252,
+          "sim_time": 1.3
+        },
+        {
+          "control_step": 27,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.302,
+          "sim_time": 1.35
+        },
+        {
+          "control_step": 28,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.352,
+          "sim_time": 1.4000000000000001
+        },
+        {
+          "control_step": 29,
+          "ordinary_lag_s": 0.04799999999999982,
+          "ordinary_sensor_tag": 1.4020000000000001,
+          "sim_time": 1.45
+        },
+        {
+          "control_step": 30,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.452,
+          "sim_time": 1.5
+        },
+        {
+          "control_step": 31,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.502,
+          "sim_time": 1.55
+        },
+        {
+          "control_step": 32,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.552,
+          "sim_time": 1.6
+        }
+      ],
+      "forced_refresh_every_control_steps": null,
+      "max_ordinary_lag_s": 0.04800000000000004,
+      "min_ordinary_lag_s": 0.04799999999999982,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 20,
+      "events": [
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 1,
+          "forced_sensor_tag": 0.05,
+          "ordinary_lag_s": 0.048,
+          "ordinary_sensor_tag": 0.002,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 4,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.05,
+          "timer_after_force": 0.002000000000000028,
+          "timer_before_force": 2.7755575615628914e-17
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 2,
+          "forced_sensor_tag": 0.1,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.1,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 8,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.1,
+          "timer_after_force": 0.004000000000000056,
+          "timer_before_force": 0.0020000000000000556
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 3,
+          "forced_sensor_tag": 0.15,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.148,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 12,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.15,
+          "timer_after_force": 0.006000000000000083,
+          "timer_before_force": 0.004000000000000083
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 4,
+          "forced_sensor_tag": 0.2,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.196,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 16,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.2,
+          "timer_after_force": 0.008000000000000111,
+          "timer_before_force": 0.006000000000000111
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 5,
+          "forced_sensor_tag": 0.25,
+          "ordinary_lag_s": 0.006000000000000005,
+          "ordinary_sensor_tag": 0.244,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 20,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.25,
+          "timer_after_force": 0.010000000000000139,
+          "timer_before_force": 0.008000000000000139
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 6,
+          "forced_sensor_tag": 0.3,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.292,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 24,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.3,
+          "timer_after_force": 0.012000000000000167,
+          "timer_before_force": 0.010000000000000167
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 7,
+          "forced_sensor_tag": 0.35000000000000003,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 0.34,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 28,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.35000000000000003,
+          "timer_after_force": 0.014000000000000195,
+          "timer_before_force": 0.012000000000000195
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 8,
+          "forced_sensor_tag": 0.4,
+          "ordinary_lag_s": 0.01200000000000001,
+          "ordinary_sensor_tag": 0.388,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 32,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.4,
+          "timer_after_force": 0.016000000000000222,
+          "timer_before_force": 0.014000000000000222
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 9,
+          "forced_sensor_tag": 0.45,
+          "ordinary_lag_s": 0.014000000000000012,
+          "ordinary_sensor_tag": 0.436,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 36,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.45,
+          "timer_after_force": 0.018000000000000252,
+          "timer_before_force": 0.01600000000000025
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 10,
+          "forced_sensor_tag": 0.5,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.484,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 40,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.5,
+          "timer_after_force": 0.02000000000000028,
+          "timer_before_force": 0.01800000000000028
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 11,
+          "forced_sensor_tag": 0.55,
+          "ordinary_lag_s": 0.018000000000000016,
+          "ordinary_sensor_tag": 0.532,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 44,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.55,
+          "timer_after_force": 0.02200000000000031,
+          "timer_before_force": 0.02000000000000031
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 12,
+          "forced_sensor_tag": 0.6,
+          "ordinary_lag_s": 0.020000000000000018,
+          "ordinary_sensor_tag": 0.58,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 48,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.6,
+          "timer_after_force": 0.02400000000000034,
+          "timer_before_force": 0.02200000000000034
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 13,
+          "forced_sensor_tag": 0.65,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 0.628,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 52,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.65,
+          "timer_after_force": 0.02600000000000037,
+          "timer_before_force": 0.024000000000000368
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 14,
+          "forced_sensor_tag": 0.7000000000000001,
+          "ordinary_lag_s": 0.02400000000000002,
+          "ordinary_sensor_tag": 0.676,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 56,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.7000000000000001,
+          "timer_after_force": 0.0280000000000004,
+          "timer_before_force": 0.026000000000000398
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 15,
+          "forced_sensor_tag": 0.75,
+          "ordinary_lag_s": 0.026000000000000023,
+          "ordinary_sensor_tag": 0.724,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 60,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.75,
+          "timer_after_force": 0.03000000000000043,
+          "timer_before_force": 0.028000000000000427
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 16,
+          "forced_sensor_tag": 0.8,
+          "ordinary_lag_s": 0.028000000000000025,
+          "ordinary_sensor_tag": 0.772,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 64,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.8,
+          "timer_after_force": 0.03200000000000046,
+          "timer_before_force": 0.030000000000000457
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 17,
+          "forced_sensor_tag": 0.85,
+          "ordinary_lag_s": 0.029999999999999916,
+          "ordinary_sensor_tag": 0.8200000000000001,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 68,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.85,
+          "timer_after_force": 0.03400000000000049,
+          "timer_before_force": 0.032000000000000486
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 18,
+          "forced_sensor_tag": 0.9,
+          "ordinary_lag_s": 0.03200000000000003,
+          "ordinary_sensor_tag": 0.868,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 72,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.9,
+          "timer_after_force": 0.03600000000000052,
+          "timer_before_force": 0.034000000000000516
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 19,
+          "forced_sensor_tag": 0.9500000000000001,
+          "ordinary_lag_s": 0.03400000000000003,
+          "ordinary_sensor_tag": 0.916,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 76,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.9500000000000001,
+          "timer_after_force": 0.03800000000000055,
+          "timer_before_force": 0.036000000000000545
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 20,
+          "forced_sensor_tag": 1.0,
+          "ordinary_lag_s": 0.03600000000000003,
+          "ordinary_sensor_tag": 0.964,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 80,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.0,
+          "timer_after_force": 0.04000000000000058,
+          "timer_before_force": 0.038000000000000575
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 21,
+          "forced_sensor_tag": 1.05,
+          "ordinary_lag_s": 0.038000000000000034,
+          "ordinary_sensor_tag": 1.012,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 84,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.05,
+          "timer_after_force": 0.042000000000000606,
+          "timer_before_force": 0.040000000000000605
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 22,
+          "forced_sensor_tag": 1.1,
+          "ordinary_lag_s": 0.040000000000000036,
+          "ordinary_sensor_tag": 1.06,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 88,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.1,
+          "timer_after_force": 0.044000000000000636,
+          "timer_before_force": 0.042000000000000634
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 23,
+          "forced_sensor_tag": 1.1500000000000001,
+          "ordinary_lag_s": 0.04200000000000004,
+          "ordinary_sensor_tag": 1.108,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 92,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.1500000000000001,
+          "timer_after_force": 0.046000000000000665,
+          "timer_before_force": 0.044000000000000664
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 24,
+          "forced_sensor_tag": 1.2,
+          "ordinary_lag_s": 0.04400000000000004,
+          "ordinary_sensor_tag": 1.156,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 96,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.2,
+          "timer_after_force": 0.048000000000000695,
+          "timer_before_force": 0.04600000000000069
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 25,
+          "forced_sensor_tag": 1.25,
+          "ordinary_lag_s": 0.04600000000000004,
+          "ordinary_sensor_tag": 1.204,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 100,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.25,
+          "timer_after_force": 7.216449660063518e-16,
+          "timer_before_force": 0.04800000000000072
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 26,
+          "forced_sensor_tag": 1.3,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 1.252,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 104,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.3,
+          "timer_after_force": 0.0020000000000007494,
+          "timer_before_force": 7.494005416219807e-16
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 27,
+          "forced_sensor_tag": 1.35,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 1.35,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 108,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.35,
+          "timer_after_force": 0.004000000000000777,
+          "timer_before_force": 0.002000000000000777
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 28,
+          "forced_sensor_tag": 1.4000000000000001,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.3980000000000001,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 112,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.4000000000000001,
+          "timer_after_force": 0.006000000000000805,
+          "timer_before_force": 0.004000000000000805
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 29,
+          "forced_sensor_tag": 1.45,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.446,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 116,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.45,
+          "timer_after_force": 0.008000000000000833,
+          "timer_before_force": 0.006000000000000833
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 30,
+          "forced_sensor_tag": 1.5,
+          "ordinary_lag_s": 0.006000000000000005,
+          "ordinary_sensor_tag": 1.494,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 120,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.5,
+          "timer_after_force": 0.01000000000000086,
+          "timer_before_force": 0.00800000000000086
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 31,
+          "forced_sensor_tag": 1.55,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 1.542,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 124,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.55,
+          "timer_after_force": 0.012000000000000888,
+          "timer_before_force": 0.010000000000000888
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 32,
+          "forced_sensor_tag": 1.6,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 1.59,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 128,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.6,
+          "timer_after_force": 0.014000000000000916,
+          "timer_before_force": 0.012000000000000916
+        }
+      ],
+      "forced_refresh_every_control_steps": 1,
+      "max_ordinary_lag_s": 0.04800000000000004,
+      "min_ordinary_lag_s": 0.0,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 20,
+      "events": [
+        {
+          "control_step": 1,
+          "ordinary_lag_s": 0.048,
+          "ordinary_sensor_tag": 0.002,
+          "sim_time": 0.05
+        },
+        {
+          "control_step": 2,
+          "ordinary_lag_s": 0.048,
+          "ordinary_sensor_tag": 0.052000000000000005,
+          "sim_time": 0.1
+        },
+        {
+          "control_step": 3,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.10200000000000001,
+          "sim_time": 0.15
+        },
+        {
+          "control_step": 4,
+          "ordinary_lag_s": 0.048000000000000015,
+          "ordinary_sensor_tag": 0.152,
+          "sim_time": 0.2
+        },
+        {
+          "control_step": 5,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.202,
+          "sim_time": 0.25
+        },
+        {
+          "control_step": 6,
+          "ordinary_lag_s": 0.04799999999999999,
+          "ordinary_sensor_tag": 0.252,
+          "sim_time": 0.3
+        },
+        {
+          "control_step": 7,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.302,
+          "sim_time": 0.35000000000000003
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 8,
+          "forced_sensor_tag": 0.4,
+          "ordinary_lag_s": 0.04800000000000004,
+          "ordinary_sensor_tag": 0.352,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 18,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.4,
+          "timer_after_force": 0.002000000000000222,
+          "timer_before_force": 2.220446049250313e-16
+        },
+        {
+          "control_step": 9,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.45,
+          "sim_time": 0.45
+        },
+        {
+          "control_step": 10,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.5,
+          "sim_time": 0.5
+        },
+        {
+          "control_step": 11,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.55,
+          "sim_time": 0.55
+        },
+        {
+          "control_step": 12,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.6,
+          "sim_time": 0.6
+        },
+        {
+          "control_step": 13,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.65,
+          "sim_time": 0.65
+        },
+        {
+          "control_step": 14,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.7000000000000001,
+          "sim_time": 0.7000000000000001
+        },
+        {
+          "control_step": 15,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.75,
+          "sim_time": 0.75
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 16,
+          "forced_sensor_tag": 0.8,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.8,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 36,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.8,
+          "timer_after_force": 0.004000000000000444,
+          "timer_before_force": 0.002000000000000444
+        },
+        {
+          "control_step": 17,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.848,
+          "sim_time": 0.85
+        },
+        {
+          "control_step": 18,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.898,
+          "sim_time": 0.9
+        },
+        {
+          "control_step": 19,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.9480000000000001,
+          "sim_time": 0.9500000000000001
+        },
+        {
+          "control_step": 20,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.998,
+          "sim_time": 1.0
+        },
+        {
+          "control_step": 21,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.048,
+          "sim_time": 1.05
+        },
+        {
+          "control_step": 22,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.098,
+          "sim_time": 1.1
+        },
+        {
+          "control_step": 23,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.1480000000000001,
+          "sim_time": 1.1500000000000001
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 24,
+          "forced_sensor_tag": 1.2,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 1.198,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 54,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.2,
+          "timer_after_force": 0.006000000000000666,
+          "timer_before_force": 0.004000000000000666
+        },
+        {
+          "control_step": 25,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.246,
+          "sim_time": 1.25
+        },
+        {
+          "control_step": 26,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.296,
+          "sim_time": 1.3
+        },
+        {
+          "control_step": 27,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.346,
+          "sim_time": 1.35
+        },
+        {
+          "control_step": 28,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.3960000000000001,
+          "sim_time": 1.4000000000000001
+        },
+        {
+          "control_step": 29,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.446,
+          "sim_time": 1.45
+        },
+        {
+          "control_step": 30,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.496,
+          "sim_time": 1.5
+        },
+        {
+          "control_step": 31,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.546,
+          "sim_time": 1.55
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 32,
+          "forced_sensor_tag": 1.6,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 1.596,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 72,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 1.6,
+          "timer_after_force": 0.008000000000000888,
+          "timer_before_force": 0.006000000000000888
+        }
+      ],
+      "forced_refresh_every_control_steps": 8,
+      "max_ordinary_lag_s": 0.04800000000000004,
+      "min_ordinary_lag_s": 0.0,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 40,
+      "events": [
+        {
+          "control_step": 1,
+          "ordinary_lag_s": 0.022,
+          "ordinary_sensor_tag": 0.002,
+          "sim_time": 0.024
+        },
+        {
+          "control_step": 2,
+          "ordinary_lag_s": 0.02,
+          "ordinary_sensor_tag": 0.028,
+          "sim_time": 0.048
+        },
+        {
+          "control_step": 3,
+          "ordinary_lag_s": 0.020000000000000004,
+          "ordinary_sensor_tag": 0.052000000000000005,
+          "sim_time": 0.07200000000000001
+        },
+        {
+          "control_step": 4,
+          "ordinary_lag_s": 0.018000000000000002,
+          "ordinary_sensor_tag": 0.078,
+          "sim_time": 0.096
+        },
+        {
+          "control_step": 5,
+          "ordinary_lag_s": 0.017999999999999988,
+          "ordinary_sensor_tag": 0.10200000000000001,
+          "sim_time": 0.12
+        },
+        {
+          "control_step": 6,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.128,
+          "sim_time": 0.14400000000000002
+        },
+        {
+          "control_step": 7,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.152,
+          "sim_time": 0.168
+        },
+        {
+          "control_step": 8,
+          "ordinary_lag_s": 0.014000000000000012,
+          "ordinary_sensor_tag": 0.178,
+          "sim_time": 0.192
+        },
+        {
+          "control_step": 9,
+          "ordinary_lag_s": 0.013999999999999985,
+          "ordinary_sensor_tag": 0.202,
+          "sim_time": 0.216
+        },
+        {
+          "control_step": 10,
+          "ordinary_lag_s": 0.011999999999999983,
+          "ordinary_sensor_tag": 0.228,
+          "sim_time": 0.24
+        },
+        {
+          "control_step": 11,
+          "ordinary_lag_s": 0.01200000000000001,
+          "ordinary_sensor_tag": 0.252,
+          "sim_time": 0.264
+        },
+        {
+          "control_step": 12,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 0.278,
+          "sim_time": 0.28800000000000003
+        },
+        {
+          "control_step": 13,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 0.302,
+          "sim_time": 0.312
+        },
+        {
+          "control_step": 14,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.328,
+          "sim_time": 0.336
+        },
+        {
+          "control_step": 15,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.352,
+          "sim_time": 0.36
+        },
+        {
+          "control_step": 16,
+          "ordinary_lag_s": 0.006000000000000005,
+          "ordinary_sensor_tag": 0.378,
+          "sim_time": 0.384
+        },
+        {
+          "control_step": 17,
+          "ordinary_lag_s": 0.006000000000000005,
+          "ordinary_sensor_tag": 0.402,
+          "sim_time": 0.40800000000000003
+        },
+        {
+          "control_step": 18,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.428,
+          "sim_time": 0.432
+        },
+        {
+          "control_step": 19,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.452,
+          "sim_time": 0.456
+        },
+        {
+          "control_step": 20,
+          "ordinary_lag_s": 0.0019999999999999463,
+          "ordinary_sensor_tag": 0.47800000000000004,
+          "sim_time": 0.48
+        },
+        {
+          "control_step": 21,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.502,
+          "sim_time": 0.504
+        },
+        {
+          "control_step": 22,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.528,
+          "sim_time": 0.528
+        },
+        {
+          "control_step": 23,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.552,
+          "sim_time": 0.552
+        },
+        {
+          "control_step": 24,
+          "ordinary_lag_s": 0.02400000000000002,
+          "ordinary_sensor_tag": 0.552,
+          "sim_time": 0.5760000000000001
+        },
+        {
+          "control_step": 25,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 0.578,
+          "sim_time": 0.6
+        },
+        {
+          "control_step": 26,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 0.602,
+          "sim_time": 0.624
+        },
+        {
+          "control_step": 27,
+          "ordinary_lag_s": 0.020000000000000018,
+          "ordinary_sensor_tag": 0.628,
+          "sim_time": 0.648
+        },
+        {
+          "control_step": 28,
+          "ordinary_lag_s": 0.020000000000000018,
+          "ordinary_sensor_tag": 0.652,
+          "sim_time": 0.672
+        },
+        {
+          "control_step": 29,
+          "ordinary_lag_s": 0.018000000000000016,
+          "ordinary_sensor_tag": 0.678,
+          "sim_time": 0.6960000000000001
+        },
+        {
+          "control_step": 30,
+          "ordinary_lag_s": 0.017999999999999905,
+          "ordinary_sensor_tag": 0.7020000000000001,
+          "sim_time": 0.72
+        },
+        {
+          "control_step": 31,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.728,
+          "sim_time": 0.744
+        },
+        {
+          "control_step": 32,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.752,
+          "sim_time": 0.768
+        }
+      ],
+      "forced_refresh_every_control_steps": null,
+      "max_ordinary_lag_s": 0.02400000000000002,
+      "min_ordinary_lag_s": 0.0,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 40,
+      "events": [
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 1,
+          "forced_sensor_tag": 0.024,
+          "ordinary_lag_s": 0.022,
+          "ordinary_sensor_tag": 0.002,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 4,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.024,
+          "timer_after_force": 0.0010000000000000078,
+          "timer_before_force": 0.024000000000000007
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 2,
+          "forced_sensor_tag": 0.048,
+          "ordinary_lag_s": 0.022,
+          "ordinary_sensor_tag": 0.026000000000000002,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 8,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.048,
+          "timer_after_force": 0.002000000000000014,
+          "timer_before_force": 1.3877787807814457e-17
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 3,
+          "forced_sensor_tag": 0.07200000000000001,
+          "ordinary_lag_s": 0.024000000000000007,
+          "ordinary_sensor_tag": 0.048,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 10,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.07200000000000001,
+          "timer_after_force": 0.0030000000000000217,
+          "timer_before_force": 0.0010000000000000217
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 4,
+          "forced_sensor_tag": 0.096,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.096,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 14,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.096,
+          "timer_after_force": 0.004000000000000028,
+          "timer_before_force": 0.002000000000000028
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 5,
+          "forced_sensor_tag": 0.12,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.12,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 18,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.12,
+          "timer_after_force": 0.005000000000000036,
+          "timer_before_force": 0.0030000000000000356
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 6,
+          "forced_sensor_tag": 0.14400000000000002,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.14200000000000002,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 22,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.14400000000000002,
+          "timer_after_force": 0.006000000000000042,
+          "timer_before_force": 0.004000000000000042
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 7,
+          "forced_sensor_tag": 0.168,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.166,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 26,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.168,
+          "timer_after_force": 0.00700000000000005,
+          "timer_before_force": 0.0050000000000000495
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 8,
+          "forced_sensor_tag": 0.192,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.188,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 30,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.192,
+          "timer_after_force": 0.008000000000000056,
+          "timer_before_force": 0.006000000000000056
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 9,
+          "forced_sensor_tag": 0.216,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.212,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 34,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.216,
+          "timer_after_force": 0.009000000000000064,
+          "timer_before_force": 0.0070000000000000635
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 10,
+          "forced_sensor_tag": 0.24,
+          "ordinary_lag_s": 0.005999999999999978,
+          "ordinary_sensor_tag": 0.234,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 38,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.24,
+          "timer_after_force": 0.01000000000000007,
+          "timer_before_force": 0.00800000000000007
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 11,
+          "forced_sensor_tag": 0.264,
+          "ordinary_lag_s": 0.006000000000000005,
+          "ordinary_sensor_tag": 0.258,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 42,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.264,
+          "timer_after_force": 0.011000000000000077,
+          "timer_before_force": 0.009000000000000077
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 12,
+          "forced_sensor_tag": 0.28800000000000003,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.28,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 46,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.28800000000000003,
+          "timer_after_force": 0.012000000000000084,
+          "timer_before_force": 0.010000000000000083
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 13,
+          "forced_sensor_tag": 0.312,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.304,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 50,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.312,
+          "timer_after_force": 0.013000000000000091,
+          "timer_before_force": 0.011000000000000091
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 14,
+          "forced_sensor_tag": 0.336,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 0.326,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 54,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.336,
+          "timer_after_force": 0.014000000000000097,
+          "timer_before_force": 0.012000000000000097
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 15,
+          "forced_sensor_tag": 0.36,
+          "ordinary_lag_s": 0.009999999999999953,
+          "ordinary_sensor_tag": 0.35000000000000003,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 58,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.36,
+          "timer_after_force": 0.015000000000000105,
+          "timer_before_force": 0.013000000000000105
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 16,
+          "forced_sensor_tag": 0.384,
+          "ordinary_lag_s": 0.01200000000000001,
+          "ordinary_sensor_tag": 0.372,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 62,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.384,
+          "timer_after_force": 0.01600000000000011,
+          "timer_before_force": 0.014000000000000111
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 17,
+          "forced_sensor_tag": 0.40800000000000003,
+          "ordinary_lag_s": 0.01200000000000001,
+          "ordinary_sensor_tag": 0.396,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 66,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.40800000000000003,
+          "timer_after_force": 0.01700000000000012,
+          "timer_before_force": 0.01500000000000012
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 18,
+          "forced_sensor_tag": 0.432,
+          "ordinary_lag_s": 0.014000000000000012,
+          "ordinary_sensor_tag": 0.418,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 70,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.432,
+          "timer_after_force": 0.018000000000000127,
+          "timer_before_force": 0.016000000000000125
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 19,
+          "forced_sensor_tag": 0.456,
+          "ordinary_lag_s": 0.014000000000000012,
+          "ordinary_sensor_tag": 0.442,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 74,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.456,
+          "timer_after_force": 0.019000000000000135,
+          "timer_before_force": 0.017000000000000133
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 20,
+          "forced_sensor_tag": 0.48,
+          "ordinary_lag_s": 0.01599999999999996,
+          "ordinary_sensor_tag": 0.464,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 78,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.48,
+          "timer_after_force": 0.020000000000000143,
+          "timer_before_force": 0.01800000000000014
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 21,
+          "forced_sensor_tag": 0.504,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.488,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 82,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.504,
+          "timer_after_force": 0.02100000000000015,
+          "timer_before_force": 0.01900000000000015
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 22,
+          "forced_sensor_tag": 0.528,
+          "ordinary_lag_s": 0.018000000000000016,
+          "ordinary_sensor_tag": 0.51,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 86,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.528,
+          "timer_after_force": 0.02200000000000016,
+          "timer_before_force": 0.020000000000000157
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 23,
+          "forced_sensor_tag": 0.552,
+          "ordinary_lag_s": 0.018000000000000016,
+          "ordinary_sensor_tag": 0.534,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 90,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.552,
+          "timer_after_force": 0.023000000000000166,
+          "timer_before_force": 0.021000000000000164
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 24,
+          "forced_sensor_tag": 0.5760000000000001,
+          "ordinary_lag_s": 0.020000000000000018,
+          "ordinary_sensor_tag": 0.556,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 94,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.5760000000000001,
+          "timer_after_force": 0.024000000000000174,
+          "timer_before_force": 0.022000000000000172
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 25,
+          "forced_sensor_tag": 0.6,
+          "ordinary_lag_s": 0.020000000000000018,
+          "ordinary_sensor_tag": 0.58,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 98,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.6,
+          "timer_after_force": 1.8041124150158794e-16,
+          "timer_before_force": 0.02300000000000018
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 26,
+          "forced_sensor_tag": 0.624,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 0.602,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 102,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.624,
+          "timer_after_force": 0.0010000000000001882,
+          "timer_before_force": 0.024000000000000188
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 27,
+          "forced_sensor_tag": 0.648,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 0.626,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 106,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.648,
+          "timer_after_force": 0.0020000000000001943,
+          "timer_before_force": 1.942890293094024e-16
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 28,
+          "forced_sensor_tag": 0.672,
+          "ordinary_lag_s": 0.02400000000000002,
+          "ordinary_sensor_tag": 0.648,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 108,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.672,
+          "timer_after_force": 0.003000000000000202,
+          "timer_before_force": 0.0010000000000002021
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 29,
+          "forced_sensor_tag": 0.6960000000000001,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.6960000000000001,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 112,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.6960000000000001,
+          "timer_after_force": 0.004000000000000208,
+          "timer_before_force": 0.002000000000000208
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 30,
+          "forced_sensor_tag": 0.72,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.72,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 116,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.72,
+          "timer_after_force": 0.005000000000000216,
+          "timer_before_force": 0.003000000000000216
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 31,
+          "forced_sensor_tag": 0.744,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.742,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 120,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.744,
+          "timer_after_force": 0.006000000000000222,
+          "timer_before_force": 0.004000000000000222
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 32,
+          "forced_sensor_tag": 0.768,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.766,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 124,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.768,
+          "timer_after_force": 0.00700000000000023,
+          "timer_before_force": 0.00500000000000023
+        }
+      ],
+      "forced_refresh_every_control_steps": 1,
+      "max_ordinary_lag_s": 0.02400000000000002,
+      "min_ordinary_lag_s": 0.0,
+      "model_timestep_s": 0.002
+    },
+    {
+      "control_hz": 40,
+      "events": [
+        {
+          "control_step": 1,
+          "ordinary_lag_s": 0.022,
+          "ordinary_sensor_tag": 0.002,
+          "sim_time": 0.024
+        },
+        {
+          "control_step": 2,
+          "ordinary_lag_s": 0.02,
+          "ordinary_sensor_tag": 0.028,
+          "sim_time": 0.048
+        },
+        {
+          "control_step": 3,
+          "ordinary_lag_s": 0.020000000000000004,
+          "ordinary_sensor_tag": 0.052000000000000005,
+          "sim_time": 0.07200000000000001
+        },
+        {
+          "control_step": 4,
+          "ordinary_lag_s": 0.018000000000000002,
+          "ordinary_sensor_tag": 0.078,
+          "sim_time": 0.096
+        },
+        {
+          "control_step": 5,
+          "ordinary_lag_s": 0.017999999999999988,
+          "ordinary_sensor_tag": 0.10200000000000001,
+          "sim_time": 0.12
+        },
+        {
+          "control_step": 6,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.128,
+          "sim_time": 0.14400000000000002
+        },
+        {
+          "control_step": 7,
+          "ordinary_lag_s": 0.016000000000000014,
+          "ordinary_sensor_tag": 0.152,
+          "sim_time": 0.168
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 8,
+          "forced_sensor_tag": 0.192,
+          "ordinary_lag_s": 0.014000000000000012,
+          "ordinary_sensor_tag": 0.178,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 18,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.192,
+          "timer_after_force": 0.01900000000000005,
+          "timer_before_force": 0.01700000000000005
+        },
+        {
+          "control_step": 9,
+          "ordinary_lag_s": 0.015999999999999986,
+          "ordinary_sensor_tag": 0.2,
+          "sim_time": 0.216
+        },
+        {
+          "control_step": 10,
+          "ordinary_lag_s": 0.013999999999999985,
+          "ordinary_sensor_tag": 0.226,
+          "sim_time": 0.24
+        },
+        {
+          "control_step": 11,
+          "ordinary_lag_s": 0.014000000000000012,
+          "ordinary_sensor_tag": 0.25,
+          "sim_time": 0.264
+        },
+        {
+          "control_step": 12,
+          "ordinary_lag_s": 0.01200000000000001,
+          "ordinary_sensor_tag": 0.276,
+          "sim_time": 0.28800000000000003
+        },
+        {
+          "control_step": 13,
+          "ordinary_lag_s": 0.01200000000000001,
+          "ordinary_sensor_tag": 0.3,
+          "sim_time": 0.312
+        },
+        {
+          "control_step": 14,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 0.326,
+          "sim_time": 0.336
+        },
+        {
+          "control_step": 15,
+          "ordinary_lag_s": 0.009999999999999953,
+          "ordinary_sensor_tag": 0.35000000000000003,
+          "sim_time": 0.36
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 16,
+          "forced_sensor_tag": 0.384,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.376,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 36,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.384,
+          "timer_after_force": 0.013000000000000105,
+          "timer_before_force": 0.011000000000000105
+        },
+        {
+          "control_step": 17,
+          "ordinary_lag_s": 0.010000000000000009,
+          "ordinary_sensor_tag": 0.398,
+          "sim_time": 0.40800000000000003
+        },
+        {
+          "control_step": 18,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.424,
+          "sim_time": 0.432
+        },
+        {
+          "control_step": 19,
+          "ordinary_lag_s": 0.008000000000000007,
+          "ordinary_sensor_tag": 0.448,
+          "sim_time": 0.456
+        },
+        {
+          "control_step": 20,
+          "ordinary_lag_s": 0.00599999999999995,
+          "ordinary_sensor_tag": 0.47400000000000003,
+          "sim_time": 0.48
+        },
+        {
+          "control_step": 21,
+          "ordinary_lag_s": 0.006000000000000005,
+          "ordinary_sensor_tag": 0.498,
+          "sim_time": 0.504
+        },
+        {
+          "control_step": 22,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.524,
+          "sim_time": 0.528
+        },
+        {
+          "control_step": 23,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.548,
+          "sim_time": 0.552
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 24,
+          "forced_sensor_tag": 0.5760000000000001,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.5740000000000001,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 54,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.5760000000000001,
+          "timer_after_force": 0.007000000000000161,
+          "timer_before_force": 0.0050000000000001606
+        },
+        {
+          "control_step": 25,
+          "ordinary_lag_s": 0.0040000000000000036,
+          "ordinary_sensor_tag": 0.596,
+          "sim_time": 0.6
+        },
+        {
+          "control_step": 26,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.622,
+          "sim_time": 0.624
+        },
+        {
+          "control_step": 27,
+          "ordinary_lag_s": 0.0020000000000000018,
+          "ordinary_sensor_tag": 0.646,
+          "sim_time": 0.648
+        },
+        {
+          "control_step": 28,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.672,
+          "sim_time": 0.672
+        },
+        {
+          "control_step": 29,
+          "ordinary_lag_s": 0.0,
+          "ordinary_sensor_tag": 0.6960000000000001,
+          "sim_time": 0.6960000000000001
+        },
+        {
+          "control_step": 30,
+          "ordinary_lag_s": 0.02399999999999991,
+          "ordinary_sensor_tag": 0.6960000000000001,
+          "sim_time": 0.72
+        },
+        {
+          "control_step": 31,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 0.722,
+          "sim_time": 0.744
+        },
+        {
+          "clock_unchanged_by_force": true,
+          "control_step": 32,
+          "forced_sensor_tag": 0.768,
+          "ordinary_lag_s": 0.02200000000000002,
+          "ordinary_sensor_tag": 0.746,
+          "render_calls_added_by_force": 2,
+          "render_calls_before_force": 70,
+          "rgb_depth_tag_equal": true,
+          "sim_time": 0.768,
+          "timer_after_force": 0.001000000000000216,
+          "timer_before_force": 0.024000000000000216
+        }
+      ],
+      "forced_refresh_every_control_steps": 8,
+      "max_ordinary_lag_s": 0.02399999999999991,
+      "min_ordinary_lag_s": 0.0,
+      "model_timestep_s": 0.002
+    }
+  ],
+  "forced_events": 108,
+  "limitations": [
+    "Synthetic tags are not RGB, metric depth or physical pose evidence.",
+    "Source scheduling can explain differing samples but does not date0455frames.",
+    "Actual runtime method overrides/timers/delays were not pinned in0455trace.",
+    "Forced refresh advances observable timers without advancing this fake clock."
+  ],
+  "real_renderer_or_runtime_sensor_ages_measured": false,
+  "saved_state_audit": {
+    "model_raw_sensor_pose_epoch_determined": false,
+    "observations": [
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 0,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 7.676236797315994e-07,
+            "mean_absolute": 5.032035897654941e-07
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 1.320593561088268e-05,
+            "mean_absolute": 4.805193345090459e-06
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 6.382860449551109e-06,
+            "mean_absolute": 6.376464748034105e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 0,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 7.676236797315994e-07,
+            "mean_absolute": 5.032035897654941e-07
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 1.320593561088268e-05,
+            "mean_absolute": 4.805193345090459e-06
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 6.382860449551109e-06,
+            "mean_absolute": 6.376464748034105e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 1,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0007728332488985412,
+            "mean_absolute": 0.00043470972676172326
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.00020941510891566914,
+            "mean_absolute": 7.643067455748642e-05
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.928453661225905e-06,
+            "mean_absolute": 2.9017582037181577e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 1,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0007728332488985412,
+            "mean_absolute": 0.00043470972676172326
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.00020941510891566914,
+            "mean_absolute": 7.643067455748642e-05
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.928453661225905e-06,
+            "mean_absolute": 2.9017582037181577e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 2,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0013386147479520077,
+            "mean_absolute": 0.0007919720099636476
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 4.5346809801893005e-05,
+            "mean_absolute": 2.696239728031607e-05
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 3.125849234432432e-06,
+            "mean_absolute": 3.0686888516720523e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 2,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0013386147479520077,
+            "mean_absolute": 0.0007919720099636476
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 4.5346809801893005e-05,
+            "mean_absolute": 2.696239728031607e-05
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 3.125849234432432e-06,
+            "mean_absolute": 3.0686888516720523e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 3,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0017260684090230072,
+            "mean_absolute": 0.0010235323796870775
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0003170580710785825,
+            "mean_absolute": 0.0001246853547770526
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.942557022628245e-06,
+            "mean_absolute": 2.8864403192226107e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 3,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0017260684090230072,
+            "mean_absolute": 0.0010235323796870775
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0003170580710785825,
+            "mean_absolute": 0.0001246853547770526
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.942557022628245e-06,
+            "mean_absolute": 2.8864403192226107e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 4,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.002053412733668436,
+            "mean_absolute": 0.0013456023886863856
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0006212468213261935,
+            "mean_absolute": 0.00024124039523700349
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.716658982604425e-06,
+            "mean_absolute": 2.542806503774697e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 4,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.002053412733668436,
+            "mean_absolute": 0.0013456023886863856
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0006212468213261935,
+            "mean_absolute": 0.00024124039523700349
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.716658982604425e-06,
+            "mean_absolute": 2.542806503774697e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 5,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.00219430099696849,
+            "mean_absolute": 0.0013320827208894899
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0008696291622260904,
+            "mean_absolute": 0.00038090766713049385
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.202997767077053e-06,
+            "mean_absolute": 2.1514207509433503e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 5,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.00219430099696849,
+            "mean_absolute": 0.0013320827208894899
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0008696291622260904,
+            "mean_absolute": 0.00038090766713049385
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 2.202997767077053e-06,
+            "mean_absolute": 2.1514207509433503e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 6,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.000486042472948478,
+            "mean_absolute": 0.00021150977551068206
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.00043988119163085315,
+            "mean_absolute": 0.00026331611132302153
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 0.0013790568877820718,
+            "mean_absolute": 0.0013216981098700415
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 6,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.000486042472948478,
+            "mean_absolute": 0.00021150977551068206
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.00043988119163085315,
+            "mean_absolute": 0.00026331611132302153
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 0.0013790568877820718,
+            "mean_absolute": 0.0013216981098700415
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 7,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0028335682410116636,
+            "mean_absolute": 0.0013781680268181186
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0018670548943403031,
+            "mean_absolute": 0.0009708650442414395
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 8.537760363250962e-06,
+            "mean_absolute": 8.161881127334092e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 7,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0028335682410116636,
+            "mean_absolute": 0.0013781680268181186
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0018670548943403031,
+            "mean_absolute": 0.0009708650442414395
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 8.537760363250962e-06,
+            "mean_absolute": 8.161881127334092e-06
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 8,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0038632945645511734,
+            "mean_absolute": 0.0017679063331780636
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0008830578330352723,
+            "mean_absolute": 0.0003844326449940978
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 1.104914878511526e-06,
+            "mean_absolute": 7.012700930387333e-07
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 8,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0038632945645511734,
+            "mean_absolute": 0.0017679063331780636
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.0008830578330352723,
+            "mean_absolute": 0.0003844326449940978
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 1.104914878511526e-06,
+            "mean_absolute": 7.012700930387333e-07
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "primary",
+        "query": 9,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0035442112684946903,
+            "mean_absolute": 0.001737021447464418
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.000583310521724726,
+            "mean_absolute": 0.0002331779025093973
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 9.10304192289213e-07,
+            "mean_absolute": 7.2136528084959e-07
+          }
+        }
+      },
+      {
+        "calibration_vs_passive_sim_cv_pose": {
+          "different_elements": 0,
+          "elements": 16,
+          "exact_equal": true,
+          "max_absolute": 0.0,
+          "mean_absolute": 0.0
+        },
+        "camera": "wrist",
+        "query": 9,
+        "raw_robot_state_vs_fresh_observation": {
+          "robot0_eef_pos": {
+            "different_elements": 3,
+            "elements": 3,
+            "exact_equal": false,
+            "max_absolute": 0.0035442112684946903,
+            "mean_absolute": 0.001737021447464418
+          },
+          "robot0_eef_quat": {
+            "different_elements": 4,
+            "elements": 4,
+            "exact_equal": false,
+            "max_absolute": 0.000583310521724726,
+            "mean_absolute": 0.0002331779025093973
+          },
+          "robot0_gripper_qpos": {
+            "different_elements": 2,
+            "elements": 2,
+            "exact_equal": false,
+            "max_absolute": 9.10304192289213e-07,
+            "mean_absolute": 7.2136528084959e-07
+          }
+        }
+      }
+    ],
+    "scope": "Saved0455 private state arrays and current passive sim camera pose only"
+  },
+  "scope": "Unchanged pinned AST functions with fake tagged CPU clock/render/controller",
+  "source_pins": {
+    "base": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/environments/base.py",
+      "sha256": "16a044bf28cd39623c286d72f8be2f3789d53e215d77bef3b88ca33511c87687"
+    },
+    "macros": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/macros.py",
+      "sha256": "cb26e24bbb2caa32ec41bb92ff5651e19c88423f5185fa8fc03ba01214d5a2f9"
+    },
+    "observables": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/observables.py",
+      "sha256": "439a08b80ae70ecf683206167c341d81704b6abf8a41cae5a30137bc2eb4951c"
+    },
+    "renderer": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/binding_utils.py",
+      "sha256": "f282a5a48dd215363ce3f981ce4126d91639c6e00fa530f0615cd5ab598372a8"
+    },
+    "sensors": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/environments/robot_env.py",
+      "sha256": "47bc637ca19b044674075b14c32b3e1cdc827703c74bcec865127e2b51d14972"
+    }
+  }
+}

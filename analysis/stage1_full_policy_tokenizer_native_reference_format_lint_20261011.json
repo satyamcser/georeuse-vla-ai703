@@ -1,0 +1,32 @@
+{
+  "initial_lint": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (107 > 100)\n  --> analysis/stage1_baseline_tokenizer_state_probe.py:69:101\n   |\n67 |     raw_reference = (checkpoint / \"tokenizer.json\").read_text()\n68 |     config = json.loads((checkpoint / \"tokenizer_config.json\").read_text())\n69 |     roundtrip_bytes = (ROOT / \"analysis/stage1_full_policy_tokenizer_roundtrip_20261011.json\").read_bytes()\n   |                                                                                                     ^^^^^^^\n70 |     if hashlib.sha256(roundtrip_bytes).hexdigest() != native_reference_manifest_sha:\n71 |         raise ValueError(\"Independent native reference manifest changed\")\n   |\n\nE501 Line too long (140 > 100)\n   --> analysis/stage1_baseline_tokenizer_state_probe.py:144:101\n    |\n142 | \u2026\n143 | \u2026\n144 | \u2026ections, independently parsed from pinned input; not raw legacy JSON schema equality\",\n    |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n145 | \u2026pin,\n146 | \u2026rue,\n    |\n\nFound 2 errors.\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n  --> analysis/stage1_baseline_tokenizer_state_probe.py:69:24\n   |\n68 |     config = json.loads((checkpoint / \"tokenizer_config.json\").read_text())\n   -     roundtrip_bytes = (ROOT / \"analysis/stage1_full_policy_tokenizer_roundtrip_20261011.json\").read_bytes()\n69 +     roundtrip_bytes = (\n70 +         ROOT / \"analysis/stage1_full_policy_tokenizer_roundtrip_20261011.json\"\n71 +     ).read_bytes()\n72 |     if hashlib.sha256(roundtrip_bytes).hexdigest() != native_reference_manifest_sha:\n   |\n\n1 file would be reformatted, 2 files already formatted\n",
+    "stderr": ""
+  },
+  "import_sort": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format_apply": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 2 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (140 > 100)\n   --> analysis/stage1_baseline_tokenizer_state_probe.py:146:101\n    |\n144 | \u2026\n145 | \u2026\n146 | \u2026ections, independently parsed from pinned input; not raw legacy JSON schema equality\",\n    |                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n147 | \u2026pin,\n148 | \u2026rue,\n    |\n\nFound 1 error.\n",
+    "stderr": ""
+  },
+  "hashes": {
+    "georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "tests/test_baseline_tokenizer_state.py": "d295adbe93090ed2403057eabf29a3165ea966e20d20816cbceab5a3d655c128",
+    "analysis/stage1_baseline_tokenizer_state_probe.py": "cf0567b07c8672585ccb69eab342540e16e23210c88af52ba8ad8701cedcabdf"
+  }
+}

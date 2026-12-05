@@ -1,0 +1,15 @@
+{
+  "declared_at_utc": "2026-10-11T03:49:33.208149+00:00",
+  "inputs": [
+    {
+      "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/ast.py",
+      "sha256": "2bacf018a141dd55b5ab20e4e2cc39ca7390b26f06948f8a8cb6edbedc292829",
+      "bytes": 59900,
+      "archive": "artifacts/remote/baseline_full_policy_generated_sources_20261011/ast.py"
+    }
+  ],
+  "source_pins": 110,
+  "before_candidate_import": true,
+  "source_book_sha256": "be109d7be2c911423d2857c3afbc4079439908acd742e4e5c6ad6e7461a980b2",
+  "full_policy_reference": false
+}

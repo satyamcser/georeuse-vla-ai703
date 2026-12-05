@@ -1,0 +1,37 @@
+schema_version: 1
+repositories:
+  vla_cache:
+    url: https://github.com/siyuhsu/vla-cache.git
+    revision: a4909880573868dee2769343d52e793c0341678b
+    status: candidate_web_observed_verify_with_git
+    note: Candidate main HEAD observed from GitHub commit page on 2026-09-28. Verify with git ls-remote from the GPU server before cloning/installing.
+  openvla_oft:
+    url: https://github.com/moojink/openvla-oft.git
+    revision: e4287e94541f459edc4feabc4e181f537cd569a8
+    status: candidate_web_observed_verify_with_git
+    note: Candidate main HEAD observed from GitHub commit page on 2026-09-28. Verify with git ls-remote from the GPU server before cloning/installing.
+  libero:
+    url: https://github.com/Lifelong-Robot-Learning/LIBERO.git
+    revision: 8f1084e3132a39270c3a13ebe37270a43ece2a01
+    status: pinned_primary_simulator_lane
+  robosuite:
+    url: https://github.com/ARISE-Initiative/robosuite.git
+    revision: fbee5844ff5632f5b5698e204ec5357ca50be0df
+    status: pinned_libero_compatible_dependency
+    note: LIBERO pinned requirements specify robosuite==1.4.0.
+  simpler_env:
+    url: https://github.com/simpler-env/SimplerEnv.git
+    revision: UNPINNED
+    status: planned
+  openpi:
+    url: https://github.com/Physical-Intelligence/openpi.git
+    revision: UNPINNED
+    status: planned
+  gr00t:
+    url: https://github.com/NVIDIA/Isaac-GR00T.git
+    revision: UNPINNED
+    status: planned
+  robotwin:
+    url: https://github.com/RoboTwin-Platform/RoboTwin.git
+    revision: UNPINNED
+    status: planned

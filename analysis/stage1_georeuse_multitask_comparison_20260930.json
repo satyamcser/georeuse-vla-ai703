@@ -1,0 +1,446 @@
+{
+  "geometry": {
+    "georeuse-kv-pruning-layer": {
+      "primary": {
+        "mean_post_attention_candidates": 88.67647058823529,
+        "mean_recompute_count": 3.1470588235294117,
+        "mean_reuse_rate": 0.9648303714394776,
+        "mean_same_token_reuse_count": 85.52941176470588,
+        "mean_transport_count": 0.0,
+        "mean_transport_rate": 0.0,
+        "record_count": 102.0
+      },
+      "wrist": {
+        "mean_post_attention_candidates": 89.91176470588235,
+        "mean_recompute_count": 44.970588235294116,
+        "mean_reuse_rate": 0.4976704022785532,
+        "mean_same_token_reuse_count": 2.1176470588235294,
+        "mean_transport_count": 42.8235294117647,
+        "mean_transport_rate": 0.47672786759466373,
+        "record_count": 102.0
+      }
+    },
+    "georeuse-transport-target": {
+      "primary": {
+        "mean_post_attention_candidates": 89.17142857142858,
+        "mean_recompute_count": 3.0,
+        "mean_reuse_rate": 0.9666413334403182,
+        "mean_same_token_reuse_count": 86.17142857142858,
+        "mean_transport_count": 0.0,
+        "mean_transport_rate": 0.0,
+        "record_count": 105.0
+      },
+      "wrist": {
+        "mean_post_attention_candidates": 90.05714285714286,
+        "mean_recompute_count": 46.05714285714286,
+        "mean_reuse_rate": 0.48564016073289473,
+        "mean_same_token_reuse_count": 2.2285714285714286,
+        "mean_transport_count": 41.77142857142857,
+        "mean_transport_rate": 0.4632656736772933,
+        "record_count": 105.0
+      }
+    }
+  },
+  "kv_transport_trace": {
+    "mean_applied_move_count": 30.823529411764707,
+    "mean_layer_count": 30.0,
+    "mean_requested_move_count": 30.823529411764707,
+    "mean_sequence_length": 602.4705882352941,
+    "mean_start_layer_idx": 2.0,
+    "record_count": 102.0
+  },
+  "method_note": "This is a non-training Stage 1 subset comparison across 3 LIBERO-Spatial tasks and 3 seeds. Official VLA-Cache is uninstrumented; GeoReuse modes include geometry tracing/intervention overhead. Treat timing as subset evidence, not a final speed claim.",
+  "modes": {
+    "georeuse-kv-pruning-layer": {
+      "aggregate": {
+        "episodes": 9,
+        "mean_control_hz": 36.75222222222222,
+        "mean_primary_reuse_pct": 30.616666666666667,
+        "mean_step_ms": 235.77323333333334,
+        "mean_wrist_reuse_pct": 11.736666666666666,
+        "std_step_ms": 67.77573811044448,
+        "success_rate": 1.0,
+        "successes": 9
+      },
+      "episodes": [
+        {
+          "average_step_ms": 342.5579,
+          "control_frequency_hz": 23.35,
+          "reported_primary_reuse_pct": 29.96,
+          "reported_wrist_reuse_pct": 11.21,
+          "seed": 11,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 163.0047,
+          "control_frequency_hz": 49.08,
+          "reported_primary_reuse_pct": 31.72,
+          "reported_wrist_reuse_pct": 13.42,
+          "seed": 11,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 178.9351,
+          "control_frequency_hz": 44.71,
+          "reported_primary_reuse_pct": 30.17,
+          "reported_wrist_reuse_pct": 10.58,
+          "seed": 11,
+          "task_id": 2
+        },
+        {
+          "average_step_ms": 297.0556,
+          "control_frequency_hz": 26.93,
+          "reported_primary_reuse_pct": 29.96,
+          "reported_wrist_reuse_pct": 11.21,
+          "seed": 13,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 160.4897,
+          "control_frequency_hz": 49.85,
+          "reported_primary_reuse_pct": 31.72,
+          "reported_wrist_reuse_pct": 13.42,
+          "seed": 13,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 192.7731,
+          "control_frequency_hz": 41.5,
+          "reported_primary_reuse_pct": 30.17,
+          "reported_wrist_reuse_pct": 10.58,
+          "seed": 13,
+          "task_id": 2
+        },
+        {
+          "average_step_ms": 267.1784,
+          "control_frequency_hz": 29.94,
+          "reported_primary_reuse_pct": 29.96,
+          "reported_wrist_reuse_pct": 11.21,
+          "seed": 7,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 323.1589,
+          "control_frequency_hz": 24.76,
+          "reported_primary_reuse_pct": 31.72,
+          "reported_wrist_reuse_pct": 13.42,
+          "seed": 7,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 196.8057,
+          "control_frequency_hz": 40.65,
+          "reported_primary_reuse_pct": 30.17,
+          "reported_wrist_reuse_pct": 10.58,
+          "seed": 7,
+          "task_id": 2
+        }
+      ],
+      "label": "GeoReuse KV pruning-aware",
+      "runs": [
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/georeuse-kv-pruning-layer/tasks-0+1+2-seed-11-trials-1-20260930",
+          "seed": 11,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/georeuse-kv-pruning-layer/tasks-0+1+2-seed-13-trials-1-20260930",
+          "seed": 13,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/georeuse-kv-pruning-layer/tasks-0+1+2-seed-7-trials-1-20260930",
+          "seed": 7,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "georeuse-transport-target": {
+      "aggregate": {
+        "episodes": 9,
+        "mean_control_hz": 40.01222222222222,
+        "mean_primary_reuse_pct": 30.95,
+        "mean_step_ms": 206.88791111111112,
+        "mean_wrist_reuse_pct": 11.62,
+        "std_step_ms": 38.54568531359017,
+        "success_rate": 1.0,
+        "successes": 9
+      },
+      "episodes": [
+        {
+          "average_step_ms": 265.3472,
+          "control_frequency_hz": 30.15,
+          "reported_primary_reuse_pct": 30.47,
+          "reported_wrist_reuse_pct": 10.65,
+          "seed": 11,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 171.528,
+          "control_frequency_hz": 46.64,
+          "reported_primary_reuse_pct": 32.03,
+          "reported_wrist_reuse_pct": 13.45,
+          "seed": 11,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 164.1649,
+          "control_frequency_hz": 48.73,
+          "reported_primary_reuse_pct": 30.35,
+          "reported_wrist_reuse_pct": 10.76,
+          "seed": 11,
+          "task_id": 2
+        },
+        {
+          "average_step_ms": 256.559,
+          "control_frequency_hz": 31.18,
+          "reported_primary_reuse_pct": 30.47,
+          "reported_wrist_reuse_pct": 10.65,
+          "seed": 13,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 170.0994,
+          "control_frequency_hz": 47.03,
+          "reported_primary_reuse_pct": 32.03,
+          "reported_wrist_reuse_pct": 13.45,
+          "seed": 13,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 166.919,
+          "control_frequency_hz": 47.93,
+          "reported_primary_reuse_pct": 30.35,
+          "reported_wrist_reuse_pct": 10.76,
+          "seed": 13,
+          "task_id": 2
+        },
+        {
+          "average_step_ms": 228.6689,
+          "control_frequency_hz": 34.99,
+          "reported_primary_reuse_pct": 30.47,
+          "reported_wrist_reuse_pct": 10.65,
+          "seed": 7,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 200.9731,
+          "control_frequency_hz": 39.81,
+          "reported_primary_reuse_pct": 32.03,
+          "reported_wrist_reuse_pct": 13.45,
+          "seed": 7,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 237.7317,
+          "control_frequency_hz": 33.65,
+          "reported_primary_reuse_pct": 30.35,
+          "reported_wrist_reuse_pct": 10.76,
+          "seed": 7,
+          "task_id": 2
+        }
+      ],
+      "label": "GeoReuse transport-target mask",
+      "runs": [
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/georeuse-transport-target/tasks-0+1+2-seed-11-trials-1-20260930",
+          "seed": 11,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/georeuse-transport-target/tasks-0+1+2-seed-13-trials-1-20260930",
+          "seed": 13,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/georeuse-transport-target/tasks-0+1+2-seed-7-trials-1-20260930",
+          "seed": 7,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "official-vla-cache": {
+      "aggregate": {
+        "episodes": 9,
+        "mean_control_hz": 39.376666666666665,
+        "mean_primary_reuse_pct": 31.96,
+        "mean_step_ms": 219.06862222222222,
+        "mean_wrist_reuse_pct": 33.473333333333336,
+        "std_step_ms": 66.18521505582778,
+        "success_rate": 1.0,
+        "successes": 9
+      },
+      "episodes": [
+        {
+          "average_step_ms": 345.9054,
+          "control_frequency_hz": 23.13,
+          "reported_primary_reuse_pct": 31.33,
+          "reported_wrist_reuse_pct": 33.2,
+          "seed": 11,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 190.6846,
+          "control_frequency_hz": 41.95,
+          "reported_primary_reuse_pct": 32.34,
+          "reported_wrist_reuse_pct": 33.12,
+          "seed": 11,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 164.4231,
+          "control_frequency_hz": 48.65,
+          "reported_primary_reuse_pct": 32.21,
+          "reported_wrist_reuse_pct": 34.1,
+          "seed": 11,
+          "task_id": 2
+        },
+        {
+          "average_step_ms": 323.6488,
+          "control_frequency_hz": 24.72,
+          "reported_primary_reuse_pct": 31.33,
+          "reported_wrist_reuse_pct": 33.2,
+          "seed": 13,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 157.6939,
+          "control_frequency_hz": 50.73,
+          "reported_primary_reuse_pct": 32.34,
+          "reported_wrist_reuse_pct": 33.12,
+          "seed": 13,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 164.9607,
+          "control_frequency_hz": 48.5,
+          "reported_primary_reuse_pct": 32.21,
+          "reported_wrist_reuse_pct": 34.1,
+          "seed": 13,
+          "task_id": 2
+        },
+        {
+          "average_step_ms": 236.5861,
+          "control_frequency_hz": 33.81,
+          "reported_primary_reuse_pct": 31.33,
+          "reported_wrist_reuse_pct": 33.2,
+          "seed": 7,
+          "task_id": 0
+        },
+        {
+          "average_step_ms": 180.9078,
+          "control_frequency_hz": 44.22,
+          "reported_primary_reuse_pct": 32.34,
+          "reported_wrist_reuse_pct": 33.12,
+          "seed": 7,
+          "task_id": 1
+        },
+        {
+          "average_step_ms": 206.8072,
+          "control_frequency_hz": 38.68,
+          "reported_primary_reuse_pct": 32.21,
+          "reported_wrist_reuse_pct": 34.1,
+          "seed": 7,
+          "task_id": 2
+        }
+      ],
+      "label": "Official VLA-Cache",
+      "runs": [
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/official-vla-cache/tasks-0+1+2-seed-11-trials-1-20260930",
+          "seed": 11,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/official-vla-cache/tasks-0+1+2-seed-13-trials-1-20260930",
+          "seed": 13,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "episodes": 3,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-multitask-comparison/official-vla-cache/tasks-0+1+2-seed-7-trials-1-20260930",
+          "seed": 7,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_ids": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "scope": {
+    "episode_count_per_mode": 9,
+    "gpu_training_launched": false,
+    "seeds": [
+      7,
+      11,
+      13
+    ],
+    "task_ids": [
+      0,
+      1,
+      2
+    ],
+    "task_suite": "libero_spatial",
+    "trials_per_task_seed": 1
+  }
+}

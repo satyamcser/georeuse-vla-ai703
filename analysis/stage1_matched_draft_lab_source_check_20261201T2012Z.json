@@ -1,0 +1,53 @@
+{
+  "future_run_local_paths": [
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2012Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/configuration_prismatic.py",
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2012Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py",
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2012Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py"
+  ],
+  "hash_differences": {
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_baseline_timing.py": {
+      "expected_sha256": "5f11a5b8944f6df981a02aa1f42e307e0ad13b718a01046e60364e214cde9600",
+      "observed_sha256": "50d26b4ded3ec5466d26cbd7a04a4d13cc9829a0dc733207992bdbb55f70ba2b"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_private_baseline.py": {
+      "expected_sha256": "c7d48ce1de7edccc9385cce58efca5f8416824f49e7521f1a8a93a09d1083ed0",
+      "observed_sha256": "c69b427a695b50fa527a8fd64ac1cd7205bdaf85d7539c757709eca15d5896d8"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_subset_eval.py": {
+      "expected_sha256": "d4f8b821e8c1196742a25389648933cdbc55301cd8ada995152cc3adb5780d37",
+      "observed_sha256": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_python_reference.py": {
+      "expected_sha256": "b7ba467971a46cc945fc79fbaf7fc055c57f7b596410875a9f9749c40e8f6e1b",
+      "observed_sha256": "678951a652ae7b8a7a7c8b5539ffe18bf3c9b33d32763ba7fdcea67f8d0e43d9"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_query_timing.py": {
+      "expected_sha256": "86438ae251b16550f8e775b508f2d6eb7564595f7616b638b5619a24025d4ca6",
+      "observed_sha256": "ab2823d3c362917cf0ea254606890b61a9942143e0aedd4fd998abb9f2a665bf"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_manifest.py": {
+      "expected_sha256": "241d0cfd7772e31b996a3c68c049ba92d75ae262a537090a97d387b44da8fae3",
+      "observed_sha256": "bac5624478deae399079daeaecdedb2d416e3c0414d15dc5f453d9818a78336a"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/temporal_frame_protocol.py": {
+      "expected_sha256": "3dc6bd690b88f12c9d7aae9e9e52ac40156971c71de566fbc38341c740933947",
+      "observed_sha256": "e754dc262b0b210fa8e7576a8810956dafedfaedded110712a7a5f90288cd814"
+    }
+  },
+  "matched": 195,
+  "missing": {
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_matched_case_inputs.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_matched_case_observation.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_matched_case_receipt.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_matched_case_worker.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_matched_gpu_supervisor.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_matched_memory.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_matched_timing_report.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/matched_python_ownership.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_matched_connection.py": "missing",
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_matched_policy.py": "missing"
+  },
+  "read_only": true,
+  "reviewed_pins": 212,
+  "total_bytes_read": 19793984
+}

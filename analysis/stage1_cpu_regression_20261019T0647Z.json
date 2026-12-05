@@ -1,0 +1,26 @@
+{
+  "schema": "stage1-cpu-regression-v1",
+  "checked_at_utc": "2026-10-19T06:47:00Z",
+  "scope": "Focused source/class/composition regression checks only; no model initialization, inference, get_action, or GPU launch.",
+  "remote": {
+    "host": "143.248.201.68",
+    "python": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/bin/python",
+    "cuda_visible_devices": "",
+    "tests": [
+      "tests/test_baseline_prismatic_runtime.py",
+      "tests/test_baseline_full_policy.py"
+    ],
+    "passed": 30,
+    "subtests_passed": 45,
+    "exit_code": 0,
+    "temporary_root": "/rhome/satyam/projects/georeuse-vla/tmp/stage1-cpu-regression-20261019T0647Z"
+  },
+  "local": {
+    "tests": ["tests/test_baseline_prismatic_runtime.py"],
+    "passed": 21,
+    "subtests_passed": 32,
+    "exit_code": 0,
+    "full_policy_collection_attempt": "not run locally: local Python environment lacks numpy"
+  },
+  "stage1_certified": false
+}

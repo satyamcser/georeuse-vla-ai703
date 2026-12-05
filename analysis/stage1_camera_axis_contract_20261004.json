@@ -1,0 +1,260 @@
+{
+  "analyzer_sha256": "e96efd24ea253b08ec90dfffc2a790f3c4796f2412ec54095383b016ff365bdd",
+  "calibration_cases": [
+    {
+      "conditional_opengl_row_reflection": [
+        0,
+        23
+      ],
+      "height": 24,
+      "intrinsics": [
+        [
+          28.970562748477143,
+          0.0,
+          16.0
+        ],
+        [
+          0.0,
+          28.970562748477143,
+          12.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "max_pinhole_roundtrip_error_px": 0.0,
+      "optical_axis_correction": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 32
+    },
+    {
+      "conditional_opengl_row_reflection": [
+        0,
+        255
+      ],
+      "height": 256,
+      "intrinsics": [
+        [
+          309.01933598375615,
+          0.0,
+          128.0
+        ],
+        [
+          0.0,
+          309.01933598375615,
+          128.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "max_pinhole_roundtrip_error_px": 0.0,
+      "optical_axis_correction": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "width": 256
+    }
+  ],
+  "conditional_findings": [
+    "Default source config keeps OpenGL-rendered RGB/depth rows unflipped.",
+    "Calibration uses corrected OpenCV optical axes and positive focal lengths.",
+    "If runtime sensor convention is opengl, calibrated pixel rows require a vertical bridge before indexing raw observation arrays; current GeoReuse adapter adds none."
+  ],
+  "convention_mapping": {
+    "opencv": -1,
+    "opengl": 1
+  },
+  "default_source_convention": "opengl",
+  "limitations": [
+    "No simulator renderer, physical landmarks or runtime macro values executed.",
+    "Sensor decorator is identity; render and transform helpers are synthetic stubs.",
+    "Source defaults do not retroactively prove historical or future runtime settings.",
+    "No production calibration, RGB/depth arrays, geometry or policies changed."
+  ],
+  "scope": "Unchanged isolated sensor/calibration AST with synthetic renderer/matrix stubs",
+  "sensor_cases": [
+    {
+      "buffers_unmutated": true,
+      "camera": "agentview",
+      "convention": "opengl",
+      "depth_expected_exact": true,
+      "first_row_original_index": 0,
+      "height": 24,
+      "last_row_original_index": 23,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "agentview_image",
+        "agentview_depth"
+      ],
+      "width": 32
+    },
+    {
+      "buffers_unmutated": true,
+      "camera": "robot0_eye_in_hand",
+      "convention": "opengl",
+      "depth_expected_exact": true,
+      "first_row_original_index": 0,
+      "height": 24,
+      "last_row_original_index": 23,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "robot0_eye_in_hand_image",
+        "robot0_eye_in_hand_depth"
+      ],
+      "width": 32
+    },
+    {
+      "buffers_unmutated": true,
+      "camera": "agentview",
+      "convention": "opencv",
+      "depth_expected_exact": true,
+      "first_row_original_index": 23,
+      "height": 24,
+      "last_row_original_index": 0,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "agentview_image",
+        "agentview_depth"
+      ],
+      "width": 32
+    },
+    {
+      "buffers_unmutated": true,
+      "camera": "robot0_eye_in_hand",
+      "convention": "opencv",
+      "depth_expected_exact": true,
+      "first_row_original_index": 23,
+      "height": 24,
+      "last_row_original_index": 0,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "robot0_eye_in_hand_image",
+        "robot0_eye_in_hand_depth"
+      ],
+      "width": 32
+    },
+    {
+      "buffers_unmutated": true,
+      "camera": "agentview",
+      "convention": "opengl",
+      "depth_expected_exact": true,
+      "first_row_original_index": 0,
+      "height": 256,
+      "last_row_original_index": 255,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "agentview_image",
+        "agentview_depth"
+      ],
+      "width": 256
+    },
+    {
+      "buffers_unmutated": true,
+      "camera": "robot0_eye_in_hand",
+      "convention": "opengl",
+      "depth_expected_exact": true,
+      "first_row_original_index": 0,
+      "height": 256,
+      "last_row_original_index": 255,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "robot0_eye_in_hand_image",
+        "robot0_eye_in_hand_depth"
+      ],
+      "width": 256
+    },
+    {
+      "buffers_unmutated": true,
+      "camera": "agentview",
+      "convention": "opencv",
+      "depth_expected_exact": true,
+      "first_row_original_index": 255,
+      "height": 256,
+      "last_row_original_index": 0,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "agentview_image",
+        "agentview_depth"
+      ],
+      "width": 256
+    },
+    {
+      "buffers_unmutated": true,
+      "camera": "robot0_eye_in_hand",
+      "convention": "opencv",
+      "depth_expected_exact": true,
+      "first_row_original_index": 255,
+      "height": 256,
+      "last_row_original_index": 0,
+      "rgb_expected_exact": true,
+      "sensor_names": [
+        "robot0_eye_in_hand_image",
+        "robot0_eye_in_hand_depth"
+      ],
+      "width": 256
+    }
+  ],
+  "source_paths": {
+    "camera": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py",
+    "conventions": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/mjcf_utils.py",
+    "macros": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/macros.py",
+    "sensor": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/environments/robot_env.py"
+  },
+  "source_sha256": {
+    "camera": "320d1fccc23ea09334d747093c12ec014fdad072b71308026cf1dfe48db98afb",
+    "conventions": "840897a791b53cf9de8d66321e7b2d5c55bea0ffd74bb9ab836f4a8c914774c4",
+    "macros": "cb26e24bbb2caa32ec41bb92ff5651e19c88423f5185fa8fc03ba01214d5a2f9",
+    "sensor": "47bc637ca19b044674075b14c32b3e1cdc827703c74bcec865127e2b51d14972"
+  }
+}

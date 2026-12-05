@@ -1,0 +1,11 @@
+{
+  "scope": "CPU launcher refusal/wiring fixtures only, not live-policy validation",
+  "tests": 9,
+  "returncode": 1,
+  "failures": 1,
+  "errors": 1,
+  "elapsed_seconds": 0.041,
+  "blocker": "Contained-path default captured production ROOT, preventing temporary fixture root override",
+  "gpu_launches": 0,
+  "stage1_exit_certified": false
+}

@@ -1,0 +1,27 @@
+{
+  "initial_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n   --> georeuse/experiments/baseline_python_reference.py:282:43\n    |\n281 |                 or any(mapping[k] is not value for k, value in declared)\n    -                 for mapping, declared in ((self.classes, self._declared_classes),\n    -                                           (self.endpoints, self._declared_endpoints))\n282 +                 for mapping, declared in (\n283 +                     (self.classes, self._declared_classes),\n284 +                     (self.endpoints, self._declared_endpoints),\n285 +                 )\n286 |             ):\n--------------------------------------------------------------------------------\n296 |                 _plain_class(cls)\n    -                 if any(len(actual) != len(expected) or any(a is not b for a, b in\n    -                                                           zip(actual, expected, strict=True))\n    -                        for actual, expected in ((cls.__bases__, bases), (cls.__mro__, mro))):\n297 +                 if any(\n298 +                     len(actual) != len(expected)\n299 +                     or any(a is not b for a, b in zip(actual, expected, strict=True))\n300 +                     for actual, expected in ((cls.__bases__, bases), (cls.__mro__, mro))\n301 +                 ):\n302 |                     raise ValueError(\"Pre-initialize Python class MRO changed\")\n    |\n\n1 file would be reformatted, 4 files already formatted\n",
+    "stderr": ""
+  },
+  "format_applied": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 4 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "final_format": {
+    "returncode": 0,
+    "stdout": "5 files already formatted\n",
+    "stderr": ""
+  }
+}

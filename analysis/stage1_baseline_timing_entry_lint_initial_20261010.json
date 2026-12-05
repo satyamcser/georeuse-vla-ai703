@@ -1,0 +1,10 @@
+{
+  "baselines/vla_cache/run_libero_baseline_timing.py": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "tests/test_baseline_timing_entry.py": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0710Z/openvla-7b-oft-finetuned-libero-spatial/action_head--150000_checkpoint.pt": [
+      1,
+      1
+    ],
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0710Z/openvla-7b-oft-finetuned-libero-spatial/proprio_projector--150000_checkpoint.pt": [
+      1,
+      1
+    ]
+  },
+  "model": {
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0710Z/openvla-7b-oft-finetuned-libero-spatial/model-00001-of-00004.safetensors": [
+      1,
+      1
+    ],
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0710Z/openvla-7b-oft-finetuned-libero-spatial/model-00002-of-00004.safetensors": [
+      1,
+      1
+    ],
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0710Z/openvla-7b-oft-finetuned-libero-spatial/model-00003-of-00004.safetensors": [
+      1,
+      1
+    ],
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0710Z/openvla-7b-oft-finetuned-libero-spatial/model-00004-of-00004.safetensors": [
+      1,
+      1
+    ]
+  }
+}

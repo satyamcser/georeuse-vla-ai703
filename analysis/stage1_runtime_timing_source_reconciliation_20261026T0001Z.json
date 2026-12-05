@@ -1,0 +1,22 @@
+{
+  "added_sources": {
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_timing_report.py": "8fe470a0c47f02024f655bec83a2cf6745021a2a8198fce57b9edd62ee302740"
+  },
+  "base_cpu_reference_sha256": "23a6e913d5857bd440efb4b3b3c556bb49dd2596de91751e5d134956448acf29",
+  "base_gpu_reference_sha256": "b918ef0217442976e0bed8d932fa4d14318d8141532ed7a7e54b12f2a83cb978",
+  "broad_manifest_union_used": false,
+  "candidate_runtime_state_used": false,
+  "consumer_paths": [
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_baseline_timing.py",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_tokenizer_state.py"
+  ],
+  "expected_source_count_after": 54,
+  "expected_source_count_before": 53,
+  "gpu_launch_authorized": false,
+  "output_cpu_reference_sha256": "dbb3b9b53869fbd8df876fd423dca18dc7ff75235d47d9212cf6e850e998e2a6",
+  "output_gpu_reference_sha256": "7dbcf9ec17e709c086b77adbc1066a69bd3646e2f0e22228de793184483ebd7e",
+  "runtime_source_count_unchanged": 41,
+  "schema": "stage1-runtime-timing-source-reconciliation-v1",
+  "stage1_exit_certified": false,
+  "timing_helper_source_sha256": "8fe470a0c47f02024f655bec83a2cf6745021a2a8198fce57b9edd62ee302740"
+}

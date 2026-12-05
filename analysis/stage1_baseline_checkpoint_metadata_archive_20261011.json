@@ -1,0 +1,56 @@
+{
+  "files": {
+    "model-00001-of-00004.safetensors.prefix_header.bin": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00001-of-00004.safetensors",
+      "bytes": 97296,
+      "sha256": "e568df2d76a6d3ed7e8196c9b38fb5f0709a2f5a239a93c38dbcd5afa12a8a91",
+      "prefix_only": true,
+      "archive": "artifacts/remote/baseline_checkpoint_metadata_sources_20261011/model-00001-of-00004.safetensors.prefix_header.bin"
+    },
+    "model-00002-of-00004.safetensors.prefix_header.bin": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00002-of-00004.safetensors",
+      "bytes": 14320,
+      "sha256": "a72401951dcfd9872f1191a12c1b9f0ad2b66d12a4edf226d778ac0ba94addad",
+      "prefix_only": true,
+      "archive": "artifacts/remote/baseline_checkpoint_metadata_sources_20261011/model-00002-of-00004.safetensors.prefix_header.bin"
+    },
+    "model-00003-of-00004.safetensors.prefix_header.bin": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00003-of-00004.safetensors",
+      "bytes": 14704,
+      "sha256": "e3abd63f596bb5235e7383a5167b3d2ac89ecb3b64a1812e585653a008d5ee3e",
+      "prefix_only": true,
+      "archive": "artifacts/remote/baseline_checkpoint_metadata_sources_20261011/model-00003-of-00004.safetensors.prefix_header.bin"
+    },
+    "model-00004-of-00004.safetensors.prefix_header.bin": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00004-of-00004.safetensors",
+      "bytes": 144,
+      "sha256": "00250642f0b15f22d42c576001d61d8e329b62c82e6e042ddfb190b9a84296d8",
+      "prefix_only": true,
+      "archive": "artifacts/remote/baseline_checkpoint_metadata_sources_20261011/model-00004-of-00004.safetensors.prefix_header.bin"
+    },
+    "model.safetensors.index.json": {
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model.safetensors.index.json",
+      "bytes": 94764,
+      "sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659",
+      "prefix_only": false,
+      "archive": "artifacts/remote/baseline_checkpoint_metadata_sources_20261011/model.safetensors.index.json"
+    },
+    "__init__.py": {
+      "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/__init__.py",
+      "bytes": 210,
+      "sha256": "92c988289b8c225a92f25e487ad5d7a1eb7e326eec0fedfc6b75e6f04d85e32f",
+      "prefix_only": false,
+      "archive": "artifacts/remote/baseline_checkpoint_metadata_sources_20261011/__init__.py"
+    },
+    "_safetensors_rust.abi3.so": {
+      "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/_safetensors_rust.abi3.so",
+      "bytes": 1223000,
+      "sha256": "e6f17a9e9846bc2bc4ad94cc5431746b59785de3d2681ef2666e8890ae192dfb",
+      "prefix_only": false,
+      "archive": "artifacts/remote/baseline_checkpoint_metadata_sources_20261011/_safetensors_rust.abi3.so"
+    }
+  },
+  "bytes": 1444438,
+  "count": 7,
+  "tensor_payloads_copied": 0
+}

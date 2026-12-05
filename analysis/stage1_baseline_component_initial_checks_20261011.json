@@ -1,0 +1,16 @@
+{
+  "scope": "First local eight-test component-reference draft",
+  "returncode": 1,
+  "tests": 8,
+  "seconds": 0.013,
+  "failures": 1,
+  "errors": 1,
+  "failed_cases": [
+    "test_actual_small_checkpoint_roundtrip_and_rng: local Torch 2.11 archive member not allowed",
+    "test_postload_checkpoint_mutation_rejects: archive gate blocked before mutation control"
+  ],
+  "error": "Unsupported member/compression; TorchScript dispatch rejected",
+  "disposition": "Excluded draft, retained. Inspect actual new Torch archive format before explicit bounded metadata allowance. Do not weaken TorchScript rejection.",
+  "actual_checkpoint_payload_reads": 0,
+  "gpu_launches": 0
+}

@@ -1,0 +1,207 @@
+{
+  "crop_checks": [
+    {
+      "crop_area": 1.0,
+      "max_coordinate_error_px": 0.0
+    },
+    {
+      "crop_area": 0.9,
+      "max_coordinate_error_px": 1.095749283308578e-05
+    },
+    {
+      "crop_area": 0.5,
+      "max_coordinate_error_px": 3.0116323046058824e-05
+    }
+  ],
+  "crop_max_error_px": 3.0116323046058824e-05,
+  "limitations": [
+    "Float coordinate fields omit JPEG, uint8 rounding and photometric normalization.",
+    "Lanczos-filter patch averages can deviate from nominal ray sample coordinates.",
+    "Raw geometry RGB/depth orientation, optical frames and sensor epochs are unverified.",
+    "This does not execute the loaded image processor or establish feature/action errors.",
+    "Production geometry and policy remain unchanged."
+  ],
+  "pipeline_checks": [
+    {
+      "camera": "primary",
+      "crop_area": 1.0,
+      "max_patch_center_coordinate_error_px": 0.0,
+      "mean_patch_center_l2_error_px": 0.0,
+      "raw_height": 224,
+      "raw_width": 224,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 0.9,
+      "max_patch_center_coordinate_error_px": 9.210479794319326e-05,
+      "mean_patch_center_l2_error_px": 4.441547477515107e-05,
+      "raw_height": 224,
+      "raw_width": 224,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 0.5,
+      "max_patch_center_coordinate_error_px": 0.00037309383523620454,
+      "mean_patch_center_l2_error_px": 0.00015746166464652972,
+      "raw_height": 224,
+      "raw_width": 224,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 1.0,
+      "max_patch_center_coordinate_error_px": 0.0,
+      "mean_patch_center_l2_error_px": 0.0,
+      "raw_height": 224,
+      "raw_width": 224,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 0.9,
+      "max_patch_center_coordinate_error_px": 9.210479794319326e-05,
+      "mean_patch_center_l2_error_px": 4.441547477515107e-05,
+      "raw_height": 224,
+      "raw_width": 224,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 0.5,
+      "max_patch_center_coordinate_error_px": 0.00037309383523620454,
+      "mean_patch_center_l2_error_px": 0.00015746166464652972,
+      "raw_height": 224,
+      "raw_width": 224,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 1.0,
+      "max_patch_center_coordinate_error_px": 0.0014801025390625,
+      "mean_patch_center_l2_error_px": 0.00038140180073432424,
+      "raw_height": 256,
+      "raw_width": 256,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 0.9,
+      "max_patch_center_coordinate_error_px": 0.0007647281165361619,
+      "mean_patch_center_l2_error_px": 0.0005303178489194345,
+      "raw_height": 256,
+      "raw_width": 256,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 0.5,
+      "max_patch_center_coordinate_error_px": 0.002279647185361,
+      "mean_patch_center_l2_error_px": 0.0022234925252374925,
+      "raw_height": 256,
+      "raw_width": 256,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 1.0,
+      "max_patch_center_coordinate_error_px": 0.0014801025390625,
+      "mean_patch_center_l2_error_px": 0.00038140180073432424,
+      "raw_height": 256,
+      "raw_width": 256,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 0.9,
+      "max_patch_center_coordinate_error_px": 0.0007647281165361619,
+      "mean_patch_center_l2_error_px": 0.0005303178489194345,
+      "raw_height": 256,
+      "raw_width": 256,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 0.5,
+      "max_patch_center_coordinate_error_px": 0.002279647185361,
+      "mean_patch_center_l2_error_px": 0.0022234925252374925,
+      "raw_height": 256,
+      "raw_width": 256,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 1.0,
+      "max_patch_center_coordinate_error_px": 0.0013265609741193174,
+      "mean_patch_center_l2_error_px": 0.00027158949144500316,
+      "raw_height": 240,
+      "raw_width": 320,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 0.9,
+      "max_patch_center_coordinate_error_px": 0.0006250188548904134,
+      "mean_patch_center_l2_error_px": 0.0002650892630624993,
+      "raw_height": 240,
+      "raw_width": 320,
+      "rotation_exact": true
+    },
+    {
+      "camera": "primary",
+      "crop_area": 0.5,
+      "max_patch_center_coordinate_error_px": 0.002492897887293566,
+      "mean_patch_center_l2_error_px": 0.0015652335470729096,
+      "raw_height": 240,
+      "raw_width": 320,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 1.0,
+      "max_patch_center_coordinate_error_px": 0.0013265609741193174,
+      "mean_patch_center_l2_error_px": 0.00027158949144500316,
+      "raw_height": 240,
+      "raw_width": 320,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 0.9,
+      "max_patch_center_coordinate_error_px": 0.0006250188548904134,
+      "mean_patch_center_l2_error_px": 0.0002650892630624993,
+      "raw_height": 240,
+      "raw_width": 320,
+      "rotation_exact": true
+    },
+    {
+      "camera": "wrist",
+      "crop_area": 0.5,
+      "max_patch_center_coordinate_error_px": 0.002492897887293566,
+      "mean_patch_center_l2_error_px": 0.0015652335470729096,
+      "raw_height": 240,
+      "raw_width": 320,
+      "rotation_exact": true
+    }
+  ],
+  "pipeline_patch_max_coordinate_error_px": 0.002492897887293566,
+  "scope": "CPU float coordinate reference through pinned camera helpers and TF crop",
+  "source_paths": {
+    "analyzer": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_registration_tensorflow_reference.py",
+    "camera_helpers": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/libero_utils.py",
+    "policy_helpers": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py",
+    "registration": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/model_pixel_registration.py",
+    "tf_crop_implementation": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tensorflow/python/util/traceback_utils.py",
+    "tf_resize_implementation": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tensorflow/python/util/traceback_utils.py"
+  },
+  "source_sha256": {
+    "analyzer": "7fa34d97be86e7085bc39c8b65297bf4041735d4eb297dfadf47d8fb7952a472",
+    "camera_helpers": "4abbdabe8a91758fa89329a7d0301e34954a48b27b0340f4429b6d764f197b39",
+    "policy_helpers": "0ee61ce0eb79f9a661ec4a99454878d8842cc0d6d62fb00c4b2ba5de4573631c",
+    "registration": "b8440992d3e2cb151457e5fa9227afab63145552b0a72a79071c02114981babf",
+    "tf_crop_implementation": "d050ebc3a128dc57762c7a86b9a89be879122c31ce685411aa995d4cac110afe",
+    "tf_resize_implementation": "d050ebc3a128dc57762c7a86b9a89be879122c31ce685411aa995d4cac110afe"
+  },
+  "tensorflow_version": "2.15.0"
+}

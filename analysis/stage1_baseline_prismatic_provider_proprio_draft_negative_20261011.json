@@ -1,0 +1,22 @@
+{
+  "excluded": true,
+  "reason": "Unvalidated draft wrongly used proprio_dim=7; actual pinned LIBERO initialize passes8 and statistics have8 axes. This is a helper/reference correction, not an upstream/policy change.",
+  "files": {
+    "georeuse/experiments/baseline_prismatic_runtime.py": {
+      "archive": "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/georeuse/experiments/baseline_prismatic_runtime.py",
+      "sha256": "e8948386cac60c1bd97794af5b20809a91d9f2ece13a12261f2a5b5f7794612a"
+    },
+    "tests/test_baseline_prismatic_runtime.py": {
+      "archive": "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/tests/test_baseline_prismatic_runtime.py",
+      "sha256": "872602038b1532fea1ceb4fec52739f3c9722b9cc82bc1f2e9077779bb91e490"
+    },
+    "analysis/stage1_baseline_prismatic_contract.py": {
+      "archive": "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/analysis/stage1_baseline_prismatic_contract.py",
+      "sha256": "fe71dfa5f2718dce8cb5ef66bc6b2905d95745c1d84c6c85d9cac54664d9de5f"
+    },
+    "analysis/stage1_baseline_prismatic_provider_contract_20261011.json": {
+      "archive": "artifacts/remote/baseline_prismatic_wrong_proprio_draft_20261011/analysis/stage1_baseline_prismatic_provider_contract_20261011.json",
+      "sha256": "ca1d47ecf61283d33efd6a3009223a22db4df677fdd5081976868e636fb9f4b3"
+    }
+  }
+}

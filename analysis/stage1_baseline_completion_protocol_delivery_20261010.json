@@ -1,0 +1,51 @@
+{
+  "all_passed": true,
+  "hashes": {
+    "analysis/stage1_baseline_completion_protocol.py": {
+      "sha256": "0bd3efb0f9fe5ec9fda0322bcbaadb09f7c4ba9c130d7ed3840aa6d82283c530",
+      "exact": true
+    },
+    "tests/test_baseline_completion_protocol.py": {
+      "sha256": "7be19682d82f77c3157387f4a1115b6c8299f314c48d60a48a12f77e6ed2ce0b",
+      "exact": true
+    },
+    "analysis/stage1_baseline_completion_protocol_20261010.md": {
+      "sha256": "9d993b543247ffdadc2cfdc6273a3fa6e4333c61e13ac6a36e4a3af0f0078689",
+      "exact": true
+    },
+    "analysis/stage1_baseline_completion_protocol_20261010.json": {
+      "sha256": "295999e5757b8cebcad2569aea07a144a8a144822c90cc13c98728733fa2e700",
+      "exact": true
+    },
+    "analysis/stage1_baseline_completion_protocol_checks_20261010.json": {
+      "sha256": "cded1b84e70d881a81c2953c8f44d0b048d4ae40af0269e8de61c24f591300a5",
+      "exact": true
+    },
+    "analysis/stage1_closure_decision_20261010.md": {
+      "sha256": "f6c80cddaa30c5fd10763236b6bedecb847f5c7506c9745486de6c623187a6b1",
+      "exact": true
+    },
+    "context.md": {
+      "sha256": "0861b0f4c9d4303e7aac6ec74ad57fcdfdc5db7466b4a3a41c391c74c730794c",
+      "exact": true
+    },
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "sha256": "cf9359c121e45830a1d1ae6a478535ab4490c67a31bab26d21e17bb7b02a2b19",
+      "exact": true
+    },
+    "analysis/stage1_registration_boundary_five_hour_work_plan_20261004.md": {
+      "sha256": "beb07bc0433c75f5ec037ab9b3830c6a298b4c5c0c0810a622b5ec50e086bf85",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_paired_profile.py": {
+      "sha256": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+      "exact": true
+    },
+    "GeoReuse-VLA_Final_Research_Specification.md": {
+      "sha256": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+      "exact": true
+    }
+  },
+  "gpu_launches": 0,
+  "source_runtime_modified": false
+}

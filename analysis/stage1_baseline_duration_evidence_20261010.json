@@ -1,0 +1,107 @@
+{
+  "scope": "historical progress-display durations; successful index0 pilots only; planning illustration not future wallclock bound",
+  "rows": [
+    {
+      "mode": "without-cache",
+      "seed": 7,
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "initial_state_index": 0,
+      "path": "artifacts/remote/stage0-openvla-vla-cache-paired-subset/without-cache-tasks-0+1+2-trials-1-seed-7-20260929T041352Z/stdout.log",
+      "sha256": "1f20d6e4e33acd47adcc9bb7ed567d52e8973d95821b63fc30974a329ecb08d8",
+      "tqdm_episode_seconds": [
+        9.16,
+        9.36,
+        7.0
+      ],
+      "printed_progress_duplicates_removed": 3,
+      "not_independent_process_wallclock": true
+    },
+    {
+      "mode": "with-cache",
+      "seed": 7,
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "initial_state_index": 0,
+      "path": "artifacts/remote/stage0-openvla-vla-cache-paired-subset/with-cache-tasks-0+1+2-trials-1-seed-7-20260929T041552Z/stdout.log",
+      "sha256": "4b7ae97ddaaf767d8428b9da27fbd640cbb78c51d7dc97f5c0499b040cb8934b",
+      "tqdm_episode_seconds": [
+        9.23,
+        11.43,
+        8.8
+      ],
+      "printed_progress_duplicates_removed": 3,
+      "not_independent_process_wallclock": true
+    },
+    {
+      "mode": "without-cache",
+      "seed": 13,
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "initial_state_index": 0,
+      "path": "artifacts/remote/stage0-openvla-vla-cache-paired-subset/without-cache-tasks-0+1+2-trials-1-seed-13-20260929T041709Z/stdout.log",
+      "sha256": "3c7cacfd1f1094707d62aff50fcb083028b8b2a43a02153d96123a3580ec112a",
+      "tqdm_episode_seconds": [
+        7.72,
+        8.91,
+        7.73
+      ],
+      "printed_progress_duplicates_removed": 3,
+      "not_independent_process_wallclock": true
+    },
+    {
+      "mode": "with-cache",
+      "seed": 13,
+      "tasks": [
+        0,
+        1,
+        2
+      ],
+      "initial_state_index": 0,
+      "path": "artifacts/remote/stage0-openvla-vla-cache-paired-subset/with-cache-tasks-0+1+2-trials-1-seed-13-20260929T041819Z/stdout.log",
+      "sha256": "80cf60489afa7005f25ca4a07b432c8941399e365be7e70435ea91312993258e",
+      "tqdm_episode_seconds": [
+        8.19,
+        8.68,
+        8.51
+      ],
+      "printed_progress_duplicates_removed": 3,
+      "not_independent_process_wallclock": true
+    }
+  ],
+  "episode_records": 12,
+  "distinct_task_state_indices_per_mode": 3,
+  "observed_seconds": {
+    "min": 7.0,
+    "mean": 8.726666666666667,
+    "max": 11.43
+  },
+  "300_episode_linear_illustration_seconds": {
+    "min": 2100.0,
+    "mean": 2618.0,
+    "max": 3429.0
+  },
+  "excluded_from_illustration": [
+    "six model/startup/teardown phases",
+    "seven unobserved Spatial tasks",
+    "indices1-4",
+    "failures and 220-step episodes",
+    "future contention and I/O",
+    "complete synchronized query scope"
+  ],
+  "source_policy_step_ceiling": 220,
+  "configured_eight_action_chunk_nominal_query_count_at_ceiling": 28,
+  "strict_wallclock_upper_bound_seconds": null,
+  "expected_whole_plan_duration_seconds": null,
+  "job_under_one_hour_verified": false,
+  "launch_ready": false
+}

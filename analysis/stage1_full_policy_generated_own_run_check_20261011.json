@@ -1,0 +1,14 @@
+{
+  "host": "user-System-Product-Name-81",
+  "own_runner_pid": 2552777,
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-generated-20261011-host81-cpu-035219",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-generated-parent-20261011-host81-cpu-035219",
+  "started_utc": "2026-10-11T03:52:20.408232+00:00",
+  "gpu_launches": 0,
+  "timeout_seconds": 300,
+  "own_pid_present": true,
+  "own_cmdline": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/bin/python -m analysis.stage1_full_policy_python_connection --execute --book /rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_full_policy_generated_prepared_source_book_20261011.json --book-sha256 b57933a7d48b328b84e392ba5b4fb012fba8a2405d18e5103ae315197c5f8d72 --runroot /rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-generated-20261011-host81-cpu-035219 ",
+  "checked_at_utc": "2026-10-11T03:52:39.303315+00:00",
+  "expected_latest_exit_utc": "2026-10-11T03:57:49.980383+00:00",
+  "scope": "exact recorded owned child only, no other processes inspected or changed"
+}

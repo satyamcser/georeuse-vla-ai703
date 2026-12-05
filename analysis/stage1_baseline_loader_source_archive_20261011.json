@@ -1,0 +1,6 @@
+{
+  "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/modeling_utils.py": "69b79e56cce5493cd8f474c4a0a5c27a7d1b650a554b4abd48a3e5cf72db0b86",
+  "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py": "c017394b364a5750b1c91dd1ce8712f55af89021c2a8cd17053aad8698e781bd",
+  "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/auto/processing_auto.py": "67f728935888241f73f202c92604edbcd574206801a6d6039f1cb7765f8548b2",
+  "artifacts/remote/baseline_loader_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/torch.py": "f3f476d1f8c04fe65fa3797426556a0b7afa43f8c4db9db6b799c7cf84748f3d"
+}

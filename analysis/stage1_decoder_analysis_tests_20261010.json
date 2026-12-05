@@ -1,0 +1,13 @@
+{
+  "returncode": 0,
+  "tests": 19,
+  "source_hashes": {
+    "analysis/stage1_decoder_control_report.py": "d3c89957d7d0c7f318d794cb9eb2d57fb6a88c782723b851ea78211f3ff1465b",
+    "analysis/stage1_decoder_shadow_report.py": "6dc13fbf6bb904d1e52b13c0b4eb063591aecc549884314d39b0a1c8d9cb9dea",
+    "analysis/preserve_decoder_evidence.py": "3264c6d456fd22018d7b26853ad43700f757e7d1c37006ac2cbd0430e69a4421",
+    "tests/test_decoder_control_report.py": "7ddd7535f4c3b439e52fd303da796e76944e1ebd3bacb0c4f867bbe18f0b4500",
+    "tests/test_decoder_shadow_report.py": "b202566e6d8b36fcfd42870b4d2465040615f98a46a63114ab693889525c8534"
+  },
+  "log_sha256": "e37e27db03df135f5c7690beb1c5ebbb8f32f4e65992d9fd268afffe5a808533",
+  "scope": "Local CPU analysis tests; no model replay or GPU"
+}

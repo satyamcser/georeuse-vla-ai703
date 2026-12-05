@@ -1,0 +1,25 @@
+{
+  "host": "user-System-Product-Name-81",
+  "own_runner_pid": 2503024,
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-python-20261011-host81-cpu-031242",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-python-parent-20261011-host81-cpu-031242",
+  "started_utc": "2026-10-11T03:12:42.577502+00:00",
+  "gpu_launches": 0,
+  "timeout_seconds": 300,
+  "returncode": 1,
+  "seconds": 1.7697723619930912,
+  "own_runner_exited": true,
+  "finished_utc": "2026-10-11T03:12:44.346602+00:00",
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/runpy.py\", line 196, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_full_policy_python_connection.py\", line 164, in <module>\n    raise SystemExit(main())\n  File \"/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_full_policy_python_connection.py\", line 152, in main\n    status.update(connection(book, args.runroot))\n  File \"/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_full_policy_python_connection.py\", line 56, in connection\n    upstream = importlib.import_module(book[\"module\"])\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/importlib/__init__.py\", line 126, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n  File \"<frozen importlib._bootstrap>\", line 1050, in _gcd_import\n  File \"<frozen importlib._bootstrap>\", line 1027, in _find_and_load\n  File \"<frozen importlib._bootstrap>\", line 1006, in _find_and_load_unlocked\n  File \"<frozen importlib._bootstrap>\", line 688, in _load_unlocked\n  File \"<frozen importlib._bootstrap_external>\", line 883, in exec_module\n  File \"<frozen importlib._bootstrap>\", line 241, in _call_with_frames_removed\n  File \"/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/run_libero_eval.py\", line 20, in <module>\n    from libero.libero import benchmark\nModuleNotFoundError: No module named 'libero'\n",
+  "class_status": {
+    "scope": "original config-class generated-code negative diagnostic only",
+    "diagnostic_completed": false,
+    "required_python_gate_passed": false,
+    "own_runner_exited": false,
+    "stage1_exit_certified": false,
+    "error_type": "ModuleNotFoundError",
+    "error_message": "No module named 'libero'",
+    "elapsed_seconds": 1.4309899249929003
+  }
+}

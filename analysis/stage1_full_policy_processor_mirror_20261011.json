@@ -1,0 +1,65 @@
+{
+  "mirrored_at_utc": "2026-10-11T02:49:50.482736+00:00",
+  "original_files": 12,
+  "mirror_bytes": 127811,
+  "all_exact_local_remote": true,
+  "own_runner_pid": 2473837,
+  "own_runner_exited": true,
+  "own_pid_absent": true,
+  "gpu_job_launched": false,
+  "torch_cuda_initialized": false,
+  "tensorflow_cuInit_attempt_failed_no_visible_device": true,
+  "selected_Tokenizers_CPU_manifest_not_launch_authority": true,
+  "full_checkpoint_rehash_performed": false,
+  "file_effect_claim": "original checkpoint stat/membership and selected input/source hashes only, not OS sandbox or complete transitive filesystem audit",
+  "hashes": {
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/processor-status.json": {
+      "bytes": 5515,
+      "sha256": "c49e44b0f5c3279ba263f4b8c04c59cf0e31781f626efb75fd5d3639eec35a64"
+    },
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/hf/transformers/version.txt": {
+      "bytes": 1,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/hf/hub/version_diffusers_cache.txt": {
+      "bytes": 1,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/transformers_modules/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/__init__.py": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py": {
+      "bytes": 12718,
+      "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+    },
+    "stage1-full-policy-processor-20261011-host81-cpu-024740/matplotlib/fontlist-v390.json": {
+      "bytes": 105271,
+      "sha256": "8c3f120d7050ef924b2b44c2179e71ce99b763a1631bc3640896d6afc706a79c"
+    },
+    "stage1-full-policy-processor-parent-20261011-host81-cpu-024740/stderr.log": {
+      "bytes": 2569,
+      "sha256": "7b7994a7135464423a5d7d1d88038d1b23932e2cfdffae333ef849489942d2eb"
+    },
+    "stage1-full-policy-processor-parent-20261011-host81-cpu-024740/launch.json": {
+      "bytes": 412,
+      "sha256": "c5c777b7c024ab8ce688ed00789370178b7b870b41853f272a90eb0f6cd2e412"
+    },
+    "stage1-full-policy-processor-parent-20261011-host81-cpu-024740/exit.json": {
+      "bytes": 546,
+      "sha256": "9aabefcf46be49e2bcb5c7cfa0d5e71cb57b764070bf25ad482e527a735afd76"
+    },
+    "stage1-full-policy-processor-parent-20261011-host81-cpu-024740/stdout.log": {
+      "bytes": 778,
+      "sha256": "d79d29c8e4bf3ca174b2d3d4c01c35e2c56cdd79ff0221093e235eb0a2695d12"
+    }
+  }
+}

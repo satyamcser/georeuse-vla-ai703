@@ -1,0 +1,104 @@
+{
+  "schema": "georeuse-stage1-actual-policy-runtime-source-status-v1",
+  "recorded_at_utc": "2026-10-12T11:46:33Z",
+  "required_consumer": {
+    "path": "georeuse/experiments/baseline_prismatic_runtime.py",
+    "class": "PrismaticRuntimeWitness",
+    "comparison": "exact dictionary equality between runtime graph source_pins plus reader callables and independently declared runtime_sources"
+  },
+  "candidate_records": {
+    "static_provider_sources": {
+      "path": "analysis/stage1_baseline_prismatic_provider_sources_20261011.json",
+      "sha256": "0dc6de149686a27b91a94f76e5d6512d5c7b2550e2f54a050432a319ca067dbb",
+      "entries": 14,
+      "scope": "read-only source inspection; no imports/model/native calls",
+      "usable_as_exact_runtime_sources": false,
+      "reason": "Static source-derived inputs are not an observed actual runtime graph."
+    },
+    "tiny_hybrid_observation": {
+      "path": "analysis/stage1_baseline_prismatic_provider_cpu_probe_initial_20261011.json",
+      "sha256": "faff10faae785322f27f70b028c6cdbe1582fe468cbca716ff6f9e38f709c0a6",
+      "entries": 30,
+      "scope": "tiny CPU hybrid with synthetic VLA/processor roots",
+      "usable_as_exact_runtime_sources": false,
+      "reason": "The record explicitly marks discovery_is_independent_live_reference false and actual_vla_provider_validated false."
+    },
+    "generated_diagnostic_sources": {
+      "path": "analysis/stage1_full_policy_generated_source_book_20261011.json#/diagnostic_reference/sources",
+      "sha256": "be109d7be2c911423d2857c3afbc4079439908acd742e4e5c6ad6e7461a980b2",
+      "entries": 86,
+      "scope": "generated config code/default/source-reader connection",
+      "usable_as_exact_runtime_sources": false,
+      "reason": "This is a config/Python diagnostic source closure, not a PrismaticRuntimeWitness runtime graph."
+    },
+    "processor_source_book": {
+      "path": "analysis/stage1_full_policy_processor_source_book_20261011.json#/source_pins",
+      "sha256": "9ac6e32ae0a5458ce20a2148313c615f129b2a8dc7ad736fb50bcea89d16c290",
+      "entries": 100,
+      "scope": "original processor CPU connection only",
+      "usable_as_exact_runtime_sources": false,
+      "reason": "Processor/import pins include unrelated files and omit actual model runtime-graph identity."
+    },
+    "python_reference_source_book": {
+      "path": "analysis/stage1_full_policy_python_source_book_20261011.json",
+      "sha256": "9075860f1f5784149085d162d49ec1c6a0f2a3570c161cfb28256086db01bbce",
+      "connected_result_path": "analysis/stage1_full_policy_python_connected_actual_20261011.json",
+      "connected_result_sha256": "9d2968831120ec3ed9a8ae147ba1c4f2c6538859104ab87e090c939a3c633d9e",
+      "class_entries": 1,
+      "endpoint_entries": 1,
+      "diagnostic_source_entries": 84,
+      "source_pin_entries": 108,
+      "scope": "original config-class generated-code negative diagnostic only",
+      "usable_as_exact_runtime_sources": false,
+      "reason": "The source book independently declares only GenerateConfig and initialize_model. Its connected result explicitly records complete_policy_reference_available=false and required_python_gate_passed=false, with zero config constructions, initialize calls and get_action calls."
+    },
+    "generated_import_closure": {
+      "path": "analysis/stage1_full_policy_generated_source_book_20261011.json#/source_pins",
+      "sha256": "be109d7be2c911423d2857c3afbc4079439908acd742e4e5c6ad6e7461a980b2",
+      "entries": 110,
+      "scope": "broad contained import and generated-diagnostic closure",
+      "usable_as_exact_runtime_sources": false,
+      "reason": "A broad import closure is a strict superset candidate; exact equality rejects extra paths."
+    }
+  },
+  "set_comparisons": {
+    "static_vs_tiny": {
+      "intersection": 5,
+      "static_only": 9,
+      "tiny_only": 25
+    },
+    "static_vs_generated_diagnostic": {
+      "intersection": 14,
+      "static_only": 0,
+      "generated_only": 72
+    },
+    "generated_diagnostic_vs_import_closure": {
+      "intersection": 86,
+      "diagnostic_only": 0,
+      "import_closure_only": 24
+    },
+    "processor_vs_import_closure": {
+      "intersection": 100,
+      "processor_only": 0,
+      "import_closure_only": 10
+    }
+  },
+  "dynamic_source_conflict": {
+    "filename": "processing_prismatic.py",
+    "static_upstream_sha256": "2474a5c3fdd4ff15234924636dc0ead6419c89f49699193be47dbb87510a5425",
+    "actual_dynamic_processor_sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+    "exact_match": false,
+    "note": "The prior processor report found only docstring blank-line differences and executable AST equality; that does not permit byte-hash substitution in an exact source set."
+  },
+  "decision": {
+    "runtime_sources_resolved": false,
+    "expected_sources_resolved": false,
+    "policy_options_complete": false,
+    "staging_admissible": false,
+    "gpu_launch_admissible": false,
+    "actual_policy_initialized": false,
+    "stage1_exit_certified": false,
+    "required_next_evidence": "A source-pinned offline manifest that independently derives the complete concrete registered architecture, MRO method origins, selected globals, wrappers/generated bindings and actual dynamic path hashes before FullPolicyReader construction. See analysis/stage1_actual_policy_runtime_source_derivability_20261012.json.",
+    "derivability_record": "analysis/stage1_actual_policy_runtime_source_derivability_20261012.json"
+  }
+}

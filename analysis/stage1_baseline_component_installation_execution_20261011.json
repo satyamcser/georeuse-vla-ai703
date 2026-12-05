@@ -1,0 +1,38 @@
+{
+  "mem_available_kib": 108340028,
+  "planned_constructor_dimensions": [
+    4096,
+    7,
+    8
+  ],
+  "expected_matched_component_entries": [
+    16,
+    4
+  ],
+  "scope": "distinct small two-component CPU installation control; pinned class AST, no VLA/forward/GPU",
+  "expected_seconds_upper_estimate": 90,
+  "timeout_seconds": 150,
+  "planned_component_count": 2,
+  "planned_checkpoint_file_bytes": 369517930,
+  "full_content_hashes_before_after": true,
+  "prelaunch_pins": {
+    "analysis/stage1_baseline_component_installation.py": "76f24229897c7afc7a6ae887fa2cdbf56b5b6af58dbd96f0407171b263908e51",
+    "analysis/stage1_baseline_component_references.py": "d0e4aea2829ff132a3a48d8146e1af3f486b4dbbf88c8a58774740251d939e5f",
+    "analysis/stage1_baseline_component_actual_20261011.json": "061d9fec302e8b7b11d53c0d66beb42a0a41de39e3d6c1a1964d9c529e1b6f3e",
+    "analysis/stage1_baseline_component_delivery_20261011.json": "04bf5fa57121818e5e7656537d68501f52bdce27a51446735c09f65739d30d2b",
+    "analysis/stage1_baseline_prismatic_provider_cpu_probe_initial_20261011.json": "faff10faae785322f27f70b028c6cdbe1582fe468cbca716ff6f9e38f709c0a6",
+    "analysis/stage1_baseline_prismatic_provider_sources_20261011.json": "0dc6de149686a27b91a94f76e5d6512d5c7b2550e2f54a050432a319ca067dbb",
+    "analysis/stage1_baseline_prismatic_provider_source_corrected_contract_20261011.json": "b24c825ec12cc86e170379cca68e6aa47628a37d63849e3578e4f35a699ff6b9",
+    "analysis/stage1_baseline_prismatic_cpu_probe.py": "f36ae5eb310f1c7635e6572214beefd51312bbc6e86c2b5e5f98d5796219d188",
+    "analysis/stage1_baseline_checkpoint_metadata.py": "a084c47a639b13bf8579eb3ed8fdd03fa8056d62f41945b015f6151ab0724924",
+    "analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec"
+  },
+  "started_utc": "2026-10-10T21:57:51.939492+00:00",
+  "gpu_launches": 0,
+  "returncode": 0,
+  "stdout": "{\"action_head--150000_checkpoint.pt\": 16, \"proprio_projector--150000_checkpoint.pt\": 4}\n",
+  "stderr": "",
+  "seconds": 5.6374998669780325,
+  "finished_utc": "2026-10-10T21:57:57.577232+00:00",
+  "prelaunch_pins_unchanged": true
+}

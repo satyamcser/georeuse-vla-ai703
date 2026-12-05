@@ -1,0 +1,63 @@
+{
+  "scope": "actual original-runtime CLI disabled/required-readiness refusal only",
+  "source_hashes": {
+    "baselines/vla_cache/run_libero_full_policy_baseline.py": "656c90388088f64797fbb2a6aa032fd04a36216525fa267c4b3f06883907540d",
+    "tests/test_baseline_full_policy_launcher.py": "b279d8e7dde7c06cb4635ba9c83553b33eff35d9724c8d48956c4185bb13cce7"
+  },
+  "host": "user-System-Product-Name-81",
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-cli-gates-20261011-host81-cpu-023411",
+  "refusal_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-cli-refusal-20261011-host81-cpu-023411",
+  "gpu_launches": 0,
+  "policy_initializations": 0,
+  "stage1_exit_certified": false,
+  "own_active_jobs": [],
+  "cases": {
+    "disabled": {
+      "pid": 2458587,
+      "returncode": 0,
+      "seconds": 0.12463970499811694,
+      "command": [
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/bin/python",
+        "-c",
+        "import sys,json;from baselines.vla_cache import run_libero_full_policy_baseline as l;r=l.main([]);print(json.dumps({'returncode':r,'heavy_modules_loaded':[n for n in sys.modules if n.split('.')[0] in ('torch','numpy','transformers','tokenizers','libero','robosuite','matplotlib')]}));raise SystemExit(r)"
+      ],
+      "stdout": "{\"returncode\": 0, \"heavy_modules_loaded\": []}\n",
+      "stderr": "",
+      "own_runner_exited": true
+    },
+    "incomplete_readiness": {
+      "pid": 2458588,
+      "returncode": 1,
+      "seconds": 0.10092716701910831,
+      "command": [
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/bin/python",
+        "-m",
+        "baselines.vla_cache.run_libero_full_policy_baseline",
+        "--execute",
+        "--launch-book",
+        "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-cli-gates-20261011-host81-cpu-023411/incomplete-launch-book.json",
+        "--launch-book-sha256",
+        "caee291ddda812c947c2df3a8f699a54f61b349215ffdcedd371ed2b100a4bbb"
+      ],
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/runpy.py\", line 196, in _run_module_as_main\n    return _run_code(code, main_globals, None,\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/runpy.py\", line 86, in _run_code\n    exec(code, run_globals)\n  File \"/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_full_policy_baseline.py\", line 722, in <module>\n    raise SystemExit(main())\n  File \"/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_full_policy_baseline.py\", line 718, in main\n    return execute({\"path\": args.launch_book, \"sha256\": args.launch_book_sha256})\n  File \"/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_full_policy_baseline.py\", line 664, in execute\n    records = validate_readiness(book, time.time())\n  File \"/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_full_policy_baseline.py\", line 131, in validate_readiness\n    require(\n  File \"/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_full_policy_baseline.py\", line 53, in require\n    raise ValueError(message)\nValueError: Evidence-valid engineering readiness required\n",
+      "own_runner_exited": true
+    }
+  },
+  "refusal_status": {
+    "completed": false,
+    "gpu_released": false,
+    "label": "full-inference",
+    "launch_book": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-cli-gates-20261011-host81-cpu-023411/incomplete-launch-book.json",
+      "sha256": "caee291ddda812c947c2df3a8f699a54f61b349215ffdcedd371ed2b100a4bbb"
+    },
+    "own_runner_exited": false,
+    "physical_uuid": null,
+    "pid": 2458588,
+    "raised_type": "ValueError",
+    "stage1_exit_certified": false
+  },
+  "all_scoped_controls_passed": true,
+  "source_hashes_unchanged": true
+}

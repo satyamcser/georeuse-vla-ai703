@@ -1,0 +1,209 @@
+{
+  "generated_pycache_excluded": true,
+  "last_remote_check_utc": "2026-10-12T12:05:43Z",
+  "own_active_jobs": [],
+  "planned_staging_root_absent_at_last_check": true,
+  "prior_entries": 610,
+  "prior_exact_unchanged": 604,
+  "prior_expected_window_changes": [
+    {
+      "bytes": 269760,
+      "current_sha256": "cf2aa7679ec72a582e3cd2d45c784fb54d1a963fcabdaabf79755aa8a864c941",
+      "path": "GeoReuse-VLA_Working_Implementation_Specification.md",
+      "prior_sha256": "064ee7aae3f00f60f740be82cc9ae2a662d55b59c96ed75451346b81188b46f2"
+    },
+    {
+      "bytes": 36749,
+      "current_sha256": "c1308a2e0a331e1f7d15750224d3ce60c3e713ffff94a98b0ab0e88594def357",
+      "path": "baselines/vla_cache/run_libero_full_policy_baseline.py",
+      "prior_sha256": "e89637a7f03964b4c57414a09471abb1dfc4b19ac12e2e63ab48b7e01ee4f7c1"
+    },
+    {
+      "bytes": 23924,
+      "current_sha256": "c69b427a695b50fa527a8fd64ac1cd7205bdaf85d7539c757709eca15d5896d8",
+      "path": "baselines/vla_cache/run_libero_private_baseline.py",
+      "prior_sha256": "67636efe902a8f5c1e17726ec5349b75991af73093f5f6bc3955e7428e968b3e"
+    },
+    {
+      "bytes": 270712,
+      "current_sha256": "e198ee5660d2808b5016a1844053f69d947b0395ba09ff76ed09b63dcc9be7ec",
+      "path": "context.md",
+      "prior_sha256": "f37562e52a538dc995ddad9ba1cfb9068e4012e7bf6b6d39b96072d5d8f389d5"
+    },
+    {
+      "bytes": 27722,
+      "current_sha256": "52271bd58b9ad7c0e30b72211cf264c0ebbf19ca492ec4c47e6307b8eff98ff0",
+      "path": "tests/test_baseline_full_policy_launcher.py",
+      "prior_sha256": "39425f5ac70741a58294559bad909699621174bec58a641faba8438770dc914c"
+    },
+    {
+      "bytes": 29335,
+      "current_sha256": "5b357aaff3bb60b0233712f54c92f006fb123ea92ebfd0e0a187bdb4f7c0da22",
+      "path": "tests/test_baseline_private_entry.py",
+      "prior_sha256": "5ff6d9fa35c6ca9a22f049df1d979a3616af6b96ec225a22ab50b8882db2338b"
+    }
+  ],
+  "prior_ledger": "analysis/stage1_full_policy_five_hour_closeout_delivery_20261011.json",
+  "prior_ledger_sha256": "ffa3dc8de55860b334e56db105802f94297ac11eab35d18a8e49c59fd60e9492",
+  "prior_missing": [],
+  "prior_unexpected_changes": [],
+  "recorded_at_utc": "2026-10-12T12:06:05.594541+00:00",
+  "remote_hash_validation_complete": true,
+  "remote_repo_files_checked": 32,
+  "remote_repo_hash_mismatches": 0,
+  "remote_receipts": {
+    "artifacts/remote/stage1_actual_policy_backend_candidate_20261012/candidate.json": {
+      "remote_path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-backend-candidate-20261012-2042-retry/candidate.json",
+      "sha256": "fca2aaa773590dec24cf963c24a7de7a064e36ba916c4255fef442d4e5c031c4"
+    },
+    "artifacts/remote/stage1_actual_policy_backend_validation_20261012/validated.json": {
+      "remote_path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-backend-validation-20261012-2042/validated.json",
+      "sha256": "0b1b03c8ffd231cdd05fb1b0643d61311a6907f25cf287cdf566db65a0036b3f"
+    }
+  },
+  "remote_receipts_checked": 2,
+  "remote_receipt_hash_mismatches": 0,
+  "remote_verification_negative": "The first batch command passed literal quote characters and all 32 sha256sum operands were refused as nonexistent; the corrected no-space command returned 32/32 exact hashes. No file was changed by either read-only command.",
+  "schema": "georeuse-stage1-actual-policy-precloseout-integrity-v1",
+  "scope": "pre-closeout local integrity snapshot; no experiment rerun and no checkpoint-shard expansion",
+  "stage1_exit_certified": false,
+  "window_file_count_excluding_this_record": 34,
+  "window_files": {
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "bytes": 269760,
+      "sha256": "cf2aa7679ec72a582e3cd2d45c784fb54d1a963fcabdaabf79755aa8a864c941"
+    },
+    "analysis/stage1_actual_policy_backend_reference.py": {
+      "bytes": 6447,
+      "sha256": "a3a0b6fa4b81b25ede2ca64546045bc8ffd9ecea158cb6d7c95753b1f8e5fee3"
+    },
+    "analysis/stage1_actual_policy_backend_reference_20261012.md": {
+      "bytes": 2500,
+      "sha256": "bac694108ad1f1cb15e0f8a1f5d0e19ae3b75a64bb81dd69cba0c1f1773197bf"
+    },
+    "analysis/stage1_actual_policy_backend_reference_intent_20261012.json": {
+      "bytes": 3186,
+      "sha256": "13d7c52eb89365f6d82cda89c0514b130d6f4d14199a430b780e096421fabd4b"
+    },
+    "analysis/stage1_actual_policy_consumption_connection_20261012.md": {
+      "bytes": 3295,
+      "sha256": "0287cc4d36cb6838edbee40e934587ab620bc40c7e665b10f41c1606095aed9b"
+    },
+    "analysis/stage1_actual_policy_consumption_reference_20261012.json": {
+      "bytes": 1521,
+      "sha256": "73b31aa9973b35d04443b5aa1f3190969f793684041f1700ff0f24c26683f282"
+    },
+    "analysis/stage1_actual_policy_five_hour_work_plan_20261012.md": {
+      "bytes": 18236,
+      "sha256": "79f4e2b41b3c563286bb7f4006bd899215f4cafa2a6bfcf9cba3d627920c562a"
+    },
+    "analysis/stage1_actual_policy_gate_status_20261012.md": {
+      "bytes": 3712,
+      "sha256": "f44a084b41f1a79dbbfcfc0a994f2dddc75fa0f86b34185fe47d232533101814"
+    },
+    "analysis/stage1_actual_policy_loader_requirements_20261012.json": {
+      "bytes": 1190,
+      "sha256": "4cafa35d48303cdec268fdbaaeb3c2724926382b8fbdb1094b194384e71cdf88"
+    },
+    "analysis/stage1_actual_policy_preload_option_audit_20261012.md": {
+      "bytes": 1940,
+      "sha256": "4baf8f7521e48ad30be8b6d5fe4757d205a2198a7f8eb6d8b5b854e40c34128a"
+    },
+    "analysis/stage1_actual_policy_preload_option_status_20261012.json": {
+      "bytes": 7733,
+      "sha256": "c298fa0499ce2fe7abccbca5532a6cb57834b3b9d98284965d48cfd0f4ed88fc"
+    },
+    "analysis/stage1_actual_policy_preparation_audit.py": {
+      "bytes": 4216,
+      "sha256": "bb7ae9e274dd3c2fda9cc979adc7ed5812b22cce7f6f1e26bf6e08c38c3e5bb2"
+    },
+    "analysis/stage1_actual_policy_preparation_audit_intent_20261012.json": {
+      "bytes": 688,
+      "sha256": "61d48a152308c7cb9a357381124916bba9fbe6cfb365462f92acba3bce71da33"
+    },
+    "analysis/stage1_actual_policy_preparation_audit_pid_20261012.txt": {
+      "bytes": 8,
+      "sha256": "caf19f24ee9b657c698751b1dc04f94dee05b62e95a02da272e67a16b3aaf837"
+    },
+    "analysis/stage1_actual_policy_preparation_plan_20261012.json": {
+      "bytes": 134781,
+      "sha256": "4cf5050bf4d301b197a4be48d5abefc1f069c6e65fd37bca6bf0048f9c452c06"
+    },
+    "analysis/stage1_actual_policy_preparation_readiness_20261012.json": {
+      "bytes": 781,
+      "sha256": "bc08ec2d240685ce12e15716db1f1d99c28794f629c4ca80c55eeb470bc2280c"
+    },
+    "analysis/stage1_actual_policy_preparation_readiness_20261012.md": {
+      "bytes": 2634,
+      "sha256": "f335944836541784f615a70cf03f9db9949d6aa741308311886a7d5a87686c3a"
+    },
+    "analysis/stage1_actual_policy_reference_package.py": {
+      "bytes": 6202,
+      "sha256": "e9c64b6e48852476d27abdaed3967a274a9a92b3f8c845845e6d328c47c4ca05"
+    },
+    "analysis/stage1_actual_policy_reference_package_20261012.md": {
+      "bytes": 2257,
+      "sha256": "584b3e068a49c3fbd7579372b8bc115a7c3a70407cc5ec25a3be04d689b8f243"
+    },
+    "analysis/stage1_actual_policy_required_status_20261012.json": {
+      "bytes": 4053,
+      "sha256": "5590b2e19467791c4d2acbde8c891bef43ab9e86cc8c951d59ec01055da4bbb4"
+    },
+    "analysis/stage1_actual_policy_runtime_source_audit_20261012.md": {
+      "bytes": 2691,
+      "sha256": "48eb51f7fae8f19c1ef4da3beb8bab3733e784c86f610aa1f1c880a1e0bf93e8"
+    },
+    "analysis/stage1_actual_policy_runtime_source_derivability_20261012.json": {
+      "bytes": 2940,
+      "sha256": "b69b516f8bc173d19672df36727764b6d49b7c957f093e50c18a421e3acde87a"
+    },
+    "analysis/stage1_actual_policy_runtime_source_derivability_20261012.md": {
+      "bytes": 1861,
+      "sha256": "2011bcc69eea8110b3ca45f747e9f09fb9de0f34b738f5d8809b8b840e34ae43"
+    },
+    "analysis/stage1_actual_policy_runtime_source_status_20261012.json": {
+      "bytes": 5485,
+      "sha256": "08a184b909d7b6f3e990415cbed0023116a277e972dadf51df09950dcdb63092"
+    },
+    "analysis/stage1_actual_policy_weight_references_20261012.json": {
+      "bytes": 234850,
+      "sha256": "9a23d33053349037c9f65f86bcd5ee57d97c06ffda74c2af156d9d54520d3b0e"
+    },
+    "artifacts/remote/stage1_actual_policy_backend_candidate_20261012/candidate.json": {
+      "bytes": 13566,
+      "sha256": "fca2aaa773590dec24cf963c24a7de7a064e36ba916c4255fef442d4e5c031c4"
+    },
+    "artifacts/remote/stage1_actual_policy_backend_validation_20261012/validated.json": {
+      "bytes": 25927,
+      "sha256": "0b1b03c8ffd231cdd05fb1b0643d61311a6907f25cf287cdf566db65a0036b3f"
+    },
+    "baselines/vla_cache/run_libero_full_policy_baseline.py": {
+      "bytes": 36749,
+      "sha256": "c1308a2e0a331e1f7d15750224d3ce60c3e713ffff94a98b0ab0e88594def357"
+    },
+    "baselines/vla_cache/run_libero_private_baseline.py": {
+      "bytes": 23924,
+      "sha256": "c69b427a695b50fa527a8fd64ac1cd7205bdaf85d7539c757709eca15d5896d8"
+    },
+    "context.md": {
+      "bytes": 270712,
+      "sha256": "e198ee5660d2808b5016a1844053f69d947b0395ba09ff76ed09b63dcc9be7ec"
+    },
+    "tests/test_baseline_full_policy_launcher.py": {
+      "bytes": 27722,
+      "sha256": "52271bd58b9ad7c0e30b72211cf264c0ebbf19ca492ec4c47e6307b8eff98ff0"
+    },
+    "tests/test_baseline_private_entry.py": {
+      "bytes": 29335,
+      "sha256": "5b357aaff3bb60b0233712f54c92f006fb123ea92ebfd0e0a187bdb4f7c0da22"
+    },
+    "tests/test_stage1_actual_policy_preparation_audit.py": {
+      "bytes": 1463,
+      "sha256": "b2cbad52c98912c24f6f1d11e7f625a4c7852576ccc15449cd6fc8833f5644af"
+    },
+    "tests/test_stage1_actual_policy_reference_package.py": {
+      "bytes": 2112,
+      "sha256": "df12a7cae99dfee6510bba54839ccbfa56c03d3a29d1e5794fdbc0dfd4737f81"
+    }
+  }
+}

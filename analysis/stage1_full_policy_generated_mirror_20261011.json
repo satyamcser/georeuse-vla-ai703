@@ -1,0 +1,62 @@
+{
+  "mirrored_at_utc": "2026-10-11T03:54:18.336245+00:00",
+  "original_files": 10,
+  "mirror_bytes": 113230,
+  "all_exact_local_remote": true,
+  "own_runner_pid": 2552777,
+  "own_runner_exited": true,
+  "own_pid_absent": true,
+  "gpu_job_launched": false,
+  "torch_cuda_initialized": false,
+  "tensorflow_cuInit_attempt_failed_no_visible_device": true,
+  "actual_class_diagnostic_completed": true,
+  "required_python_gate_passed": false,
+  "generated_config_reference_and_source_reader_passed": true,
+  "generated_method_controls_planned": 1,
+  "generated_method_controls_passed": 1,
+  "inference_calls": 0,
+  "full_checkpoint_rehash_performed": false,
+  "file_effect_claim": "original checkpoint stat/membership and selected input/source hashes only, not OS sandbox or complete transitive filesystem audit",
+  "hashes": {
+    "stage1-full-policy-generated-20261011-host81-cpu-035219/actual-class-origins.json": {
+      "bytes": 1101,
+      "sha256": "ef4bb3372fc3227d41574fcaf0b4a627ced991cf7f7f43eaeec717f448280ef8"
+    },
+    "stage1-full-policy-generated-20261011-host81-cpu-035219/python-class-status.json": {
+      "bytes": 1571,
+      "sha256": "943b700412675690c10d58d2c5c352744f25c5509c050f405a89be3ae9b02eb2"
+    },
+    "stage1-full-policy-generated-20261011-host81-cpu-035219/hf/transformers/version.txt": {
+      "bytes": 1,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    "stage1-full-policy-generated-20261011-host81-cpu-035219/hf/hub/version_diffusers_cache.txt": {
+      "bytes": 1,
+      "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    },
+    "stage1-full-policy-generated-20261011-host81-cpu-035219/libero/config.yaml": {
+      "bytes": 617,
+      "sha256": "7b8ce0e9a8a82948ffe6c25685dd3e06e31e21fadf237f78c2e526e87b1716bf"
+    },
+    "stage1-full-policy-generated-20261011-host81-cpu-035219/matplotlib/fontlist-v390.json": {
+      "bytes": 105271,
+      "sha256": "3a1497fec29af19385b7b5a73fc78663b84ad5e78a44c4c3e96fd6b2287b6b52"
+    },
+    "stage1-full-policy-generated-parent-20261011-host81-cpu-035219/stderr.log": {
+      "bytes": 2932,
+      "sha256": "207b2e8a082f7bd7d8f330f9db50e54a4fb703802e4b385c16507c38244651d2"
+    },
+    "stage1-full-policy-generated-parent-20261011-host81-cpu-035219/launch.json": {
+      "bytes": 412,
+      "sha256": "0cc9bba54fb046cebca26ce5f51e1209e221f5e9bd14ac2dee10d4c4992367f3"
+    },
+    "stage1-full-policy-generated-parent-20261011-host81-cpu-035219/exit.json": {
+      "bytes": 546,
+      "sha256": "1a645714998b69bf7d3e62a3d47458fb2a74cb5b4b381bc5b7bd1db35c57895e"
+    },
+    "stage1-full-policy-generated-parent-20261011-host81-cpu-035219/stdout.log": {
+      "bytes": 778,
+      "sha256": "6b9d1c07086e35f3cffc0cce648225779f0bbf7981400696c5ec96d7a1978d3a"
+    }
+  }
+}

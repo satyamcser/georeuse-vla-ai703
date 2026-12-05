@@ -1,0 +1,16 @@
+{
+  "recorded_at_utc": "2026-10-11T02:50:48.116370+00:00",
+  "scope": "pinned source association / docstring-excluded AST audit only, NOT neural or library parity",
+  "checkpoint_dynamic_sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+  "upstream_static_sha256": "2474a5c3fdd4ff15234924636dc0ead6419c89f49699193be47dbb87510a5425",
+  "exact_file_hashes_differ": true,
+  "diff_is_docstring_blank_lines_only": true,
+  "docstrings_excluded_executable_ast_equal": true,
+  "actual_loaded_dynamic_source_matched_BEFORE_declared_checkpoint_hash": true,
+  "do_not_replace_actual_dynamic_source_pin_with_static_upstream_pin": true,
+  "stage1_exit_certified": false,
+  "source_archive_hashes": {
+    "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/processing_prismatic.py": "2474a5c3fdd4ff15234924636dc0ead6419c89f49699193be47dbb87510a5425",
+    "artifacts/remote/processor_registration_sources_20261003/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "stage1-runtime-source-delta-v1",
+  "scope": "exact live callable-source delta from the 20261019T0652Z rejected witness",
+  "base_runtime_source_count": 37,
+  "observed_runtime_source_count": 41,
+  "broad_manifest_union_used": false,
+  "candidate_runtime_state_used": false,
+  "diagnostic_sha256": "2693e0821bda29d4e111d891ed7ab5bb5192898b913ae5ef08d864aa564b696b",
+  "runtime_manifest_sha256": "d2bed6a4ea5a7062dd3b7b3b36969623883aa99a4f6fb1674e5a8841bec66512",
+  "added_sources": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/contextlib.py": "2e17d45cf3da698c9752c58a668c8a03d0ce2280fdffd6e352794a38a94d9f07",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/autograd/grad_mode.py": "53c3c7ec7ecd3434c13cc96a5aa008346f29c19fcbe9f98eec569ba3b728c52f",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/utils/_contextlib.py": "7e96d18a2ba0cff0edfb440ef90699358cb0633cf58f06013a7be3cf0087539e",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/deprecation.py": "d571c42c4134b2a424ac1fc586d05cc008c793911370b542b0479a9196bc25dc"
+  },
+  "generated_model_authority": {
+    "factory_path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/auto/auto_factory.py",
+    "factory_sha256": "c017394b364a5750b1c91dd1ce8712f55af89021c2a8cd17053aad8698e781bd",
+    "factory_callable": "add_generation_mixin_to_remote_model",
+    "construction": "type(model_class.__name__, (model_class, GenerationMixin), {**model_class.__dict__})",
+    "required_direct_bases": [
+      "transformers_modules.openvla-7b-oft-finetuned-libero-spatial.modeling_prismatic.OpenVLAForActionPrediction",
+      "transformers.generation.utils.GenerationMixin"
+    ],
+    "exported_identity_must_match_generated_base_namespace": true,
+    "class_diagnostic_sha256": "ee286059f2709c2f2d98496b5e040d986496f99a96db7cc6daddb552385ac36a"
+  },
+  "source_reference_policy": {
+    "runtime_sources_after": 41,
+    "expected_sources_after": 53,
+    "only_exact_observed_delta_added": true,
+    "fail_closed_on_any_other_delta": true,
+    "gpu_launch_authorized": false,
+    "stage1_exit_certified": false
+  }
+}

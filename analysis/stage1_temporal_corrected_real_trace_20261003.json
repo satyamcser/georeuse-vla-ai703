@@ -1,0 +1,114 @@
+{
+  "root": "artifacts/remote/stage1-temporal-corrected-diagnostic-20261003-host81-gpu1-1644",
+  "protocol": "cache-epoch",
+  "cases": [
+    {
+      "label": "official",
+      "case": "case-00-official-seed-7",
+      "counts": {
+        "queries": 51,
+        "cached_queries": 47,
+        "cached_camera_samples": 94,
+        "current_as_previous_samples": 0,
+        "previous_differs_from_cache_epoch_samples": 0,
+        "static_same_image_samples": 0,
+        "model_tensor_changed_from_previous_query": 47
+      },
+      "episodes": [
+        {
+          "seed": 7,
+          "task_id": 0,
+          "success": true,
+          "average_step_ms": 220.2207,
+          "control_frequency_hz": 36.33,
+          "reported_primary_reuse_pct": 39.34,
+          "reported_wrist_reuse_pct": 38.16
+        },
+        {
+          "seed": 7,
+          "task_id": 1,
+          "success": true,
+          "average_step_ms": 182.4062,
+          "control_frequency_hz": 43.86,
+          "reported_primary_reuse_pct": 40.9,
+          "reported_wrist_reuse_pct": 43.36
+        },
+        {
+          "seed": 7,
+          "task_id": 2,
+          "success": true,
+          "average_step_ms": 179.0328,
+          "control_frequency_hz": 44.68,
+          "reported_primary_reuse_pct": 39.88,
+          "reported_wrist_reuse_pct": 40.33
+        },
+        {
+          "seed": 7,
+          "task_id": 9,
+          "success": true,
+          "average_step_ms": 182.1056,
+          "control_frequency_hz": 43.93,
+          "reported_primary_reuse_pct": 39.87,
+          "reported_wrist_reuse_pct": 41.28
+        }
+      ],
+      "successes": 4
+    },
+    {
+      "label": "georeuse",
+      "case": "case-01-georeuse-seed-7",
+      "counts": {
+        "queries": 52,
+        "cached_queries": 48,
+        "cached_camera_samples": 96,
+        "current_as_previous_samples": 0,
+        "previous_differs_from_cache_epoch_samples": 0,
+        "static_same_image_samples": 0,
+        "model_tensor_changed_from_previous_query": 48
+      },
+      "episodes": [
+        {
+          "seed": 7,
+          "task_id": 0,
+          "success": true,
+          "average_step_ms": 224.0549,
+          "control_frequency_hz": 35.71,
+          "reported_primary_reuse_pct": 39.41,
+          "reported_wrist_reuse_pct": 35.9
+        },
+        {
+          "seed": 7,
+          "task_id": 1,
+          "success": true,
+          "average_step_ms": 184.3257,
+          "control_frequency_hz": 43.4,
+          "reported_primary_reuse_pct": 41.07,
+          "reported_wrist_reuse_pct": 36.1
+        },
+        {
+          "seed": 7,
+          "task_id": 2,
+          "success": true,
+          "average_step_ms": 178.9728,
+          "control_frequency_hz": 44.7,
+          "reported_primary_reuse_pct": 40.69,
+          "reported_wrist_reuse_pct": 35.31
+        },
+        {
+          "seed": 7,
+          "task_id": 9,
+          "success": true,
+          "average_step_ms": 180.1978,
+          "control_frequency_hz": 44.4,
+          "reported_primary_reuse_pct": 39.71,
+          "reported_wrist_reuse_pct": 40.0
+        }
+      ],
+      "successes": 4
+    }
+  ],
+  "exit_code": 0,
+  "complete": true,
+  "deferred_cases": [],
+  "limitation": "Instrumented single-seed diagnostic, not production latency or independent quality evidence. Cache epoch means the prior query producing returned cache, not an assertion that every reused KV slot was freshly computed then."
+}

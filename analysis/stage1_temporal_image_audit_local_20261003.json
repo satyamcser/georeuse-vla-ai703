@@ -1,0 +1,37 @@
+{
+  "queries": [
+    {
+      "query_index": 0,
+      "current_primary": 0,
+      "previous_primary": 0,
+      "current_wrist": 100,
+      "previous_wrist": 100,
+      "cached_primary": null,
+      "cached_wrist": null
+    },
+    {
+      "query_index": 1,
+      "current_primary": 8,
+      "previous_primary": 8,
+      "current_wrist": 108,
+      "previous_wrist": 108,
+      "cached_primary": 0,
+      "cached_wrist": 100
+    },
+    {
+      "query_index": 2,
+      "current_primary": 16,
+      "previous_primary": 16,
+      "current_wrist": 116,
+      "previous_wrist": 116,
+      "cached_primary": 8,
+      "cached_wrist": 108
+    }
+  ],
+  "current_as_previous_stream_samples": 6,
+  "cache_epoch_mismatch_stream_samples": 4,
+  "cached_stream_samples": 4,
+  "source_sha256": "b265b241a608138ce09a4426312fe6eb32a6327af2c1b45377677c6723ec1cf8",
+  "limitation": "Executes only unmodified pinned run_episode AST with fake environment, prepare_observation and model. Confirms argument bookkeeping, not actual simulator pixels, model quality, static-detector behavior or timing. First query legitimately has no cache epoch; mismatch counts exclude it.",
+  "source": "artifacts/remote/pinned_run_libero_eval_temporal_audit_20261003.py"
+}

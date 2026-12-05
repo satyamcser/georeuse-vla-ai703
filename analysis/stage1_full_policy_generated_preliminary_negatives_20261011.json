@@ -1,0 +1,30 @@
+{
+  "recorded_at_utc": "2026-10-11T03:58:34.308622+00:00",
+  "scope": "observed local preliminary negatives summarized from tool outputs; not verbatim raw log archives",
+  "local_preliminary_controls": [
+    {
+      "selected": 32,
+      "errors": 3,
+      "cause": "AST stdlib source absent from explicit fixture declaration; fixed fixture reference"
+    },
+    {
+      "selected": 98,
+      "errors": 1,
+      "cause": "fake Python witness lacked new generated_bindings field; fixture corrected"
+    }
+  ],
+  "remote_negative_receipts": [
+    "analysis/stage1_full_policy_generated_validated_checks_20261011.json",
+    "analysis/stage1_full_policy_generated_prepared_validated_checks_20261011.json"
+  ],
+  "remote_error_counts": [
+    14,
+    14
+  ],
+  "causes": [
+    "fake WiringRuntime did not accept new keyword on empty default path; original constructor call restored",
+    "owned type check accidentally inserted in _observer_functions loop; moved to constructor before actual validation"
+  ],
+  "no_policy_or_GPU_through_failed_revision": true,
+  "negatives_not_inference_samples": true
+}

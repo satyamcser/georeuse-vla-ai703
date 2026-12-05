@@ -1,0 +1,52 @@
+{
+  "schema": "georeuse-stage1-actual-policy-backend-reference-intent-v1",
+  "declared_at_utc": "2026-10-12T11:40:00Z",
+  "scope": "two-process contained CPU capture then validation of all FullPolicyReader backend exports and flags",
+  "backend_getters": [
+    "_get_cudnn_enabled",
+    "_get_cudnn_benchmark",
+    "_get_cudnn_deterministic",
+    "_get_cudnn_allow_tf32",
+    "_get_cublas_allow_tf32",
+    "_get_deterministic_algorithms",
+    "_get_flash_sdp_enabled",
+    "_get_mem_efficient_sdp_enabled",
+    "_get_math_sdp_enabled"
+  ],
+  "backend_roles": [
+    "_get_cudnn_enabled",
+    "_get_cudnn_benchmark",
+    "_get_cudnn_deterministic",
+    "_get_cudnn_allow_tf32",
+    "_get_cublas_allow_tf32",
+    "_get_deterministic_algorithms",
+    "_get_flash_sdp_enabled",
+    "_get_mem_efficient_sdp_enabled",
+    "_get_math_sdp_enabled",
+    "linear",
+    "sdpa"
+  ],
+  "source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_actual_policy_backend_reference.py": "a3a0b6fa4b81b25ede2ca64546045bc8ffd9ecea158cb6d7c95753b1f8e5fee3",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_full_policy.py": "b9f3cca22736b3ea1156c7cb698c7013677b0c403bf73bdf0ad6a2d2e0cd475f",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_installed_weights.py": "7eb6ee371b8c339c39812cefb8fb9c9148fb08a1d45e1686f4e78a9acbc50630",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_prismatic_runtime.py": "add74e300ce856b09f448a11c3083def9063b0cd0bd9571868c693a614d1726a",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_capture.py": "aab8f0da2950bbed7aebb0ab292406974d4817f750ab360105f72d942c9a5d44",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_graph.py": "ee5fd67aaa361033c1adea37476d4a99998bda30814e0b2ec2f5143a0e8d83d0",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/__init__.py": "684e686bef4e6b503bbb90afd86b16ec443489603584a5d8a9e2b36968143a8c",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472"
+  },
+  "planned_processes": [
+    "candidate discovery",
+    "fresh-process validation against candidate digest"
+  ],
+  "planned_gpu_launches": 0,
+  "planned_model_initializations": 0,
+  "planned_model_inference_calls": 0,
+  "actual_policy_association_claimed": false,
+  "checkpoint_consumption_claimed": false,
+  "stage1_exit_certified": false
+}

@@ -1,0 +1,37 @@
+{
+  "files": {
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_native_bindings.py": {
+      "archive": "artifacts/remote/baseline_native_loaded_sources_20261011/repo/georeuse/experiments/baseline_native_bindings.py",
+      "bytes": 7579,
+      "sha256": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": {
+      "archive": "artifacts/remote/baseline_native_loaded_sources_20261011/repo/analysis/stage1_baseline_input_audit.py",
+      "bytes": 9843,
+      "sha256": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so": {
+      "archive": "artifacts/remote/baseline_native_loaded_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/lib-dynload/math.cpython-310-x86_64-linux-gnu.so",
+      "bytes": 246432,
+      "sha256": "f172f17084303ba558b384151e64edfd75b0ac98e4392e21f5c5455f410ff246"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so": {
+      "archive": "artifacts/remote/baseline_native_loaded_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so",
+      "bytes": 37857,
+      "sha256": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py": {
+      "archive": "artifacts/remote/baseline_native_loaded_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py",
+      "bytes": 225620,
+      "sha256": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_native_cpu_probe.py": {
+      "archive": "artifacts/remote/baseline_native_loaded_sources_20261011/repo/analysis/stage1_baseline_native_cpu_probe.py",
+      "bytes": 3136,
+      "sha256": "3a727073c4d29fe6aa0129e572768ba8683280332d6be45e38ada71581a7b596"
+    }
+  },
+  "bytes": 530467,
+  "all_exact": true,
+  "scope": "CPU source/export image snapshots only, not mapped memory/transitive backend"
+}

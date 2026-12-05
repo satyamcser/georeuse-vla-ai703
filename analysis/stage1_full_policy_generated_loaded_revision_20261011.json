@@ -1,0 +1,58 @@
+{
+  "recorded_at_utc": "2026-10-11T03:56:00.872714+00:00",
+  "source_book_sha256": "b57933a7d48b328b84e392ba5b4fb012fba8a2405d18e5103ae315197c5f8d72",
+  "all_exact_loaded_owned_sources_preserved": true,
+  "source_guard_final_changes_CPU_test_only_not_live_rerun": true,
+  "diagnostic_child_legacy_scope_label_negative_preserved": true,
+  "scope": "selected original config/generator/source reader only, not actual policy initialization/backend",
+  "sources": {
+    "georeuse/experiments/baseline_generated_config.py": {
+      "loaded_sha256": "2e49d1d5a3d4d333c663ffea6c72bd35d3d3ec084339a7162f11e6db8695bc9e",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/georeuse/experiments/baseline_generated_config.py",
+      "current_sha256": "66c5e8030d5aaa936e6741a577d7b20b9279cdf94216d17ef561b84dcc24b152",
+      "exact_loaded_revision_preserved": true
+    },
+    "georeuse/experiments/baseline_python_reference.py": {
+      "loaded_sha256": "625881cc21d88f97369248d211649a5b017680df5abe57a66f4d625073140609",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/georeuse/experiments/baseline_python_reference.py",
+      "current_sha256": "678951a652ae7b8a7a7c8b5539ffe18bf3c9b33d32763ba7fdcea67f8d0e43d9",
+      "exact_loaded_revision_preserved": true
+    },
+    "georeuse/experiments/baseline_runtime_capture.py": {
+      "loaded_sha256": "aab8f0da2950bbed7aebb0ab292406974d4817f750ab360105f72d942c9a5d44",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/georeuse/experiments/baseline_runtime_capture.py",
+      "current_sha256": "aab8f0da2950bbed7aebb0ab292406974d4817f750ab360105f72d942c9a5d44",
+      "exact_loaded_revision_preserved": true
+    },
+    "georeuse/experiments/baseline_runtime_graph.py": {
+      "loaded_sha256": "ee5fd67aaa361033c1adea37476d4a99998bda30814e0b2ec2f5143a0e8d83d0",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/georeuse/experiments/baseline_runtime_graph.py",
+      "current_sha256": "ee5fd67aaa361033c1adea37476d4a99998bda30814e0b2ec2f5143a0e8d83d0",
+      "exact_loaded_revision_preserved": true
+    },
+    "georeuse/experiments/baseline_prismatic_runtime.py": {
+      "loaded_sha256": "add74e300ce856b09f448a11c3083def9063b0cd0bd9571868c693a614d1726a",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/georeuse/experiments/baseline_prismatic_runtime.py",
+      "current_sha256": "add74e300ce856b09f448a11c3083def9063b0cd0bd9571868c693a614d1726a",
+      "exact_loaded_revision_preserved": true
+    },
+    "georeuse/experiments/baseline_full_policy.py": {
+      "loaded_sha256": "b9f3cca22736b3ea1156c7cb698c7013677b0c403bf73bdf0ad6a2d2e0cd475f",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/georeuse/experiments/baseline_full_policy.py",
+      "current_sha256": "b9f3cca22736b3ea1156c7cb698c7013677b0c403bf73bdf0ad6a2d2e0cd475f",
+      "exact_loaded_revision_preserved": true
+    },
+    "baselines/vla_cache/run_libero_full_policy_baseline.py": {
+      "loaded_sha256": "e89637a7f03964b4c57414a09471abb1dfc4b19ac12e2e63ab48b7e01ee4f7c1",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/baselines/vla_cache/run_libero_full_policy_baseline.py",
+      "current_sha256": "e89637a7f03964b4c57414a09471abb1dfc4b19ac12e2e63ab48b7e01ee4f7c1",
+      "exact_loaded_revision_preserved": true
+    },
+    "analysis/stage1_full_policy_python_connection.py": {
+      "loaded_sha256": "e03c1342bf0440e4c0f9d8e33358863c82ee325f103f0d32dd6e1b17c18f70e6",
+      "archive": "artifacts/remote/baseline_full_policy_generated_final_preformat_20261011/analysis/stage1_full_policy_python_connection.py",
+      "current_sha256": "f53d52a69113e586c1042710531594313c26474633277429cbab257dd15b928c",
+      "exact_loaded_revision_preserved": true
+    }
+  }
+}

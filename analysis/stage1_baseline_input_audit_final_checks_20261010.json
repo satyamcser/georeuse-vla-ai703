@@ -1,0 +1,23 @@
+{
+  "remote_tests": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "======================================================================\nERROR: test_pinned_loader_identical_source_no_write (test_baseline_input_audit.InputAuditTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_input_audit.py\", line 95, in test_pinned_loader_identical_source_no_write\n    sync = self.loader_function(\n  File \"/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_input_audit.py\", line 50, in loader_function\n    raw = source.read_bytes()\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/pathlib.py\", line 1126, in read_bytes\n    with self.open(mode='rb') as f:\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/pathlib.py\", line 1119, in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nFileNotFoundError: [Errno 2] No such file or directory: '/rhome/satyam/projects/georeuse-vla/repo/artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py'\n\n======================================================================\nERROR: test_pinned_loader_mismatch_copies_and_preserves_backup (test_baseline_input_audit.InputAuditTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_input_audit.py\", line 110, in test_pinned_loader_mismatch_copies_and_preserves_backup\n    sync = self.loader_function(\n  File \"/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_input_audit.py\", line 50, in loader_function\n    raw = source.read_bytes()\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/pathlib.py\", line 1126, in read_bytes\n    with self.open(mode='rb') as f:\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/pathlib.py\", line 1119, in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nFileNotFoundError: [Errno 2] No such file or directory: '/rhome/satyam/projects/georeuse-vla/repo/artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py'\n\n======================================================================\nERROR: test_pinned_loader_rewrites_fake_config_and_adds_backup (test_baseline_input_audit.InputAuditTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_input_audit.py\", line 73, in test_pinned_loader_rewrites_fake_config_and_adds_backup\n    update = self.loader_function(\"update_auto_map\")\n  File \"/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_input_audit.py\", line 50, in loader_function\n    raw = source.read_bytes()\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/pathlib.py\", line 1126, in read_bytes\n    with self.open(mode='rb') as f:\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/pathlib.py\", line 1119, in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nFileNotFoundError: [Errno 2] No such file or directory: '/rhome/satyam/projects/georeuse-vla/repo/artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py'\n\n----------------------------------------------------------------------\nRan 82 tests in 1.225s\n\nFAILED (errors=3)\n"
+  },
+  "ruff": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format": {
+    "returncode": 0,
+    "stdout": "2 files already formatted\n",
+    "stderr": ""
+  },
+  "local_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 82 tests in 0.244s\n\nOK\n"
+  },
+  "all_passed": false
+}

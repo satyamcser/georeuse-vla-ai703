@@ -1,0 +1,108 @@
+{
+  "checked_at_utc": "2026-10-12T11:54:31Z",
+  "evidence_valid": true,
+  "formal_stage1_acceptance": "unknown",
+  "gpu_launch_admissible": false,
+  "gates": {
+    "1_actual_python_source_config": {
+      "status": "unknown",
+      "verified": [
+        "source-declared CPU connections and guarded pre-initialize bindings",
+        "exact-set audit rejected all six incomplete or scope-incompatible saved runtime-source candidates"
+      ],
+      "unknown": [
+        "independently declared exact resolved policy-role runtime source graph",
+        "combined actual initialized policy/class/global/config association"
+      ]
+    },
+    "2_private_bytes_installed_consumption": {
+      "status": "unknown",
+      "verified": [
+        "independent model/head/proprio references and exact loader-path/count declarations"
+      ],
+      "unknown": [
+        "actual private loader calls and installed model/head/proprio state match"
+      ]
+    },
+    "3_processor_tokenizer_native_backend": {
+      "status": "unknown",
+      "verified": [
+        "scoped original-runtime CPU processor/tokenizer/native declarations",
+        "standalone two-process CPU validation of all 11 backend roles and all 9 backend flags"
+      ],
+      "unknown": [
+        "one combined actual initialized backend association"
+      ]
+    },
+    "4_noninterference_ownership": {
+      "status": "unknown",
+      "verified": [
+        "CPU default-off, return/error identity, rollback and cleanup controls"
+      ],
+      "unknown": [
+        "actual setup/query tensor, cache, action, config, RNG and counter observation"
+      ]
+    },
+    "5_real_cli_file_effects": {
+      "status": "unknown",
+      "verified": [
+        "guarded fail-closed CLI and contained CPU refusal controls"
+      ],
+      "unknown": [
+        "positive required readiness, actual original setup and complete private/source file effects"
+      ]
+    },
+    "6_staging_capacity_duration": {
+      "status": "unknown",
+      "verified": [
+        "268/268 source files full-hash valid",
+        "1980302884864 available bytes >= 31878318798 required reserve",
+        "331668569 available inodes >= 125 required reserve",
+        "pin_checks measured at 77.36614670898416 seconds"
+      ],
+      "unknown": [
+        "preparation",
+        "setup",
+        "observation",
+        "workload",
+        "cleanup",
+        "mirror",
+        "private-copy hashes/link-count/distinct-inode proof"
+      ]
+    },
+    "7_gpu_exit_mirror": {
+      "status": "unknown",
+      "verified": [],
+      "unknown": [
+        "fresh seven-host inventory",
+        "same physical GPU guards",
+        "owned GPU exit/release",
+        "condition evidence mirror"
+      ]
+    },
+    "8_predeclared_matched_protocol": {
+      "status": "unknown",
+      "verified": [],
+      "unknown": [
+        "distinct current cells and denominators",
+        "authoritative tolerance/statistical acceptance contract"
+      ]
+    }
+  },
+  "inputs": {
+    "consumption_reference_sha256": "73b31aa9973b35d04443b5aa1f3190969f793684041f1700ff0f24c26683f282",
+    "launcher_sha256": "c1308a2e0a331e1f7d15750224d3ce60c3e713ffff94a98b0ab0e88594def357",
+    "preparation_readiness_sha256": "bc08ec2d240685ce12e15716db1f1d99c28794f629c4ca80c55eeb470bc2280c",
+    "runtime_source_derivability_sha256": "b69b516f8bc173d19672df36727764b6d49b7c957f093e50c18a421e3acde87a",
+    "runtime_source_status_sha256": "08a184b909d7b6f3e990415cbed0023116a277e972dadf51df09950dcdb63092",
+    "standalone_backend_validation_sha256": "0b1b03c8ffd231cdd05fb1b0643d61311a6907f25cf287cdf566db65a0036b3f",
+    "weight_references_sha256": "9a23d33053349037c9f65f86bcd5ee57d97c06ffda74c2af156d9d54520d3b0e"
+  },
+  "no_active_own_job_observed": true,
+  "planned_staging_root_absent": true,
+  "positive_required_status": false,
+  "private_copy_materialized": false,
+  "scope": "required-gate status and launch refusal with standalone backend/source audits; no actual initialized-policy validation",
+  "stage1_exit_certified": false,
+  "staging_admissible": false
+}

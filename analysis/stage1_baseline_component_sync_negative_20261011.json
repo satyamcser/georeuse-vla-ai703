@@ -1,0 +1,10 @@
+{
+  "scope": "Draft formatter/mirror orchestration, excluded from validation evidence",
+  "rsync_returncode": 23,
+  "error": "Missing separator produced repoanalysis/repotests source paths; formatted files remained only on remote",
+  "subsequent_checks": "Remote precheck source hashes rejected before tests, not a backend/test result",
+  "resolution": "Correct /repo/./ paths used to retrieve both formatted files and negative lint record. Explicit zip strict=True added locally before fresh synchronization.",
+  "actual_checkpoint_payload_reads": 0,
+  "gpu_launches": 0,
+  "files_deleted": 0
+}

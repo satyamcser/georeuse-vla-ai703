@@ -1,0 +1,32 @@
+{
+  "initial_lint": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (103 > 100)\n   --> tests/test_baseline_tokenizer_state.py:99:101\n    |\n 98 |     def test_probe_rejects_changed_manifest_before_imports(self):\n 99 |         with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parents[1] / \"artifacts\") as tmp:\n    |                                                                                                     ^^^\n100 |             remote = Path(tmp)\n101 |             root = remote / \"repo\"\n    |\n\nFound 1 error.\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n   --> tests/test_baseline_tokenizer_state.py:99:42\n    |\n98  |     def test_probe_rejects_changed_manifest_before_imports(self):\n    -         with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parents[1] / \"artifacts\") as tmp:\n99  +         with tempfile.TemporaryDirectory(\n100 +             dir=Path(__file__).resolve().parents[1] / \"artifacts\"\n101 +         ) as tmp:\n102 |             remote = Path(tmp)\n    |\n\n1 file would be reformatted, 2 files already formatted\n",
+    "stderr": ""
+  },
+  "import_sort": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format_apply": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 2 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "hashes": {
+    "georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "tests/test_baseline_tokenizer_state.py": "d295adbe93090ed2403057eabf29a3165ea966e20d20816cbceab5a3d655c128",
+    "analysis/stage1_baseline_tokenizer_state_probe.py": "510783e556e6f89954a351bb349846bda1a5945898ece8325d95f87c834a50c0"
+  }
+}

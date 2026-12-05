@@ -1,0 +1,64 @@
+{
+  "schema": "georeuse-stage1-gate-ledger-v1",
+  "scope": "initialization-only witness and readiness for a distinct matched engineering validation",
+  "date_utc": "2026-12-01",
+  "prior_ledger": "analysis/stage1_gate_ledger_20261019T0640Z.json",
+  "stage1_exit_certified": false,
+  "matched_inference_ready": false,
+  "formal_acceptance_contract": "absent: authoritative checkpoint, coverage, quality/timing aggregation, tolerance and statistical criteria",
+  "gates": {
+    "1_actual_python_source_config": "PASS",
+    "2_private_bytes_installed_consumption": "PASS",
+    "3_processor_tokenizer_native_backend": "PASS",
+    "4_noninterference_ownership": "UNKNOWN",
+    "5_real_cli_file_effects": "PASS",
+    "6_staging_capacity_duration": "UNKNOWN",
+    "7_gpu_exit_mirror": "PASS",
+    "8_predeclared_matched_protocol": "UNKNOWN"
+  },
+  "gate_evidence": {
+    "1": "Live 41-source runtime and 54-source full policy, bound initialized roles and config, one original initializer return.",
+    "2": "Fresh 268-source/25-private-file integrity audit, six loader calls and exact installed main model, head and proprio bytes, with live consumption association.",
+    "3": "Live processor/image and tokenizer state, selected native roles and declared backend flags verified. Transitive native dependencies and backend inference execution remain outside the witness scope.",
+    "4": "Observer integrity and cleanup passed during the one initializer. Query-level action, cache and counter noninterference still needs a joint comparison path and its controls.",
+    "5": "Run-local caches and config, source pins unchanged, one exact independently expected upstream config backup preserved. This private copy is spent.",
+    "6": "15,939,159,399-byte fresh staging and bounded live initialization demonstrated on .80. Combined preparation, setup, worst-case trials, evidence verification and release duration has not been validated for a matched workload.",
+    "7": "Fresh seven-host inventory attempt, selected UUID rechecked before launch, owned launcher and witness exited, GPU returned to 24,121 MiB free with zero compute occupants, exact evidence mirrored. Future conditions require new resource checks.",
+    "8": "The existing guarded entry covers full inference and cache. The existing paired profiler covers official cache and GeoReuse. A single verified predeclared three-condition path for the optimized variant, matched states, identical timing boundary and adverse outcome accounting is still open."
+  },
+  "private_preparation": {
+    "host": "143.248.201.80",
+    "pid": 1767590,
+    "runner_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-private-preparation-20261201T1212Z",
+    "checkpoint_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261201T1212Z/openvla-7b-oft-finetuned-libero-spatial",
+    "exit_status": 0,
+    "exited": true,
+    "integrity_sha256": "cea3772ea640d88773410832b81581aa00aab9e34f3104907b8e94837f1eb775",
+    "reusable_after_witness": false,
+    "backup": "config.json.back.20261201_212331",
+    "backup_sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+  },
+  "initialization_witness": {
+    "host": "143.248.201.80",
+    "physical_gpu": 0,
+    "gpu_uuid": "GPU-e6d42277-b579-2ba5-ee45-43276e96c73e",
+    "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-policy-gpu-init-20261201T1220Z",
+    "launcher_pid": 1770788,
+    "runner_pid": 1770800,
+    "exit_status": 0,
+    "exited": true,
+    "gpu_released": true,
+    "elapsed_seconds": 277.651571525028,
+    "reference_sha256": "812fc5c92b825cfdd76b0558b50a26f4a7f6ea1ffc6f10676fef12d543c077d7",
+    "witness_sha256": "718ee21e0fbbf99a704747f2c9b76f57db5552f6deab0a59cb1e0305baf09182",
+    "local_mirror": "artifacts/remote/stage1-policy-gpu-init-20261201T1220Z"
+  },
+  "denominators": {
+    "fresh_private_preparations": {"planned": 1, "attempted": 1, "completed": 1},
+    "initialization_only_witnesses": {"planned": 1, "attempted": 1, "completed": 1},
+    "loader_calls": {"expected": 6, "observed": 6},
+    "inference_calls": 0,
+    "get_action_calls": 0,
+    "matched_experiments_launched": 0
+  }
+}

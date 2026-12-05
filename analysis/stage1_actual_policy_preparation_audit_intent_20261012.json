@@ -1,0 +1,14 @@
+{
+  "actual_policy_initialized": false,
+  "created_utc": "2026-10-12T08:26:46Z",
+  "expected_exit_code": 0,
+  "expected_max_elapsed_seconds": 600,
+  "gpu_used": false,
+  "host": "143.248.201.81",
+  "mode": "read-only contained CPU full-source-pin audit",
+  "output": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_actual_policy_preparation_readiness_20261012.json",
+  "pid_record": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_actual_policy_preparation_audit_pid_20261012.txt",
+  "planned_staging_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261012-1718",
+  "private_copy_materialized": false,
+  "stage1_exit_certified": false
+}

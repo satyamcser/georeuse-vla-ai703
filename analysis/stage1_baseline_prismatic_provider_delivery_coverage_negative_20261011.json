@@ -1,0 +1,16 @@
+{
+  "partial_ledger": "analysis/stage1_baseline_prismatic_provider_delivery_20261011.json",
+  "missing_explicit_entries": [
+    "georeuse/experiments/baseline_prismatic_runtime.py",
+    "tests/test_baseline_prismatic_runtime.py",
+    "tests/test_baseline_prismatic_entry.py",
+    "analysis/stage1_baseline_prismatic_contract.py",
+    "analysis/stage1_baseline_prismatic_cpu_probe.py",
+    "analysis/stage1_baseline_prismatic_provider_cpu_20261011.md"
+  ],
+  "partial_ledger_hashes_valid": true,
+  "complete_delivery_manifest": false,
+  "exclude_as_complete_delivery": true,
+  "replacement": "analysis/stage1_baseline_prismatic_provider_complete_delivery_20261011.json",
+  "gpu_launches": 0
+}

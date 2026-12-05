@@ -1,0 +1,32 @@
+{
+  "initial_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 0,
+    "stdout": "3 files already formatted\n",
+    "stderr": ""
+  },
+  "import_sort": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format_apply": {
+    "returncode": 0,
+    "stdout": "3 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "hashes": {
+    "georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "tests/test_baseline_tokenizer_state.py": "d295adbe93090ed2403057eabf29a3165ea966e20d20816cbceab5a3d655c128",
+    "analysis/stage1_baseline_tokenizer_state_probe.py": "213cbd506db3caa4c22241c25f217aeedc4a4b307153da2730ceac6d46c1f2ca"
+  }
+}

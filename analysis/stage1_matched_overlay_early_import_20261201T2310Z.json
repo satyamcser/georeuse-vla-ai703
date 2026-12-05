@@ -1,0 +1,63 @@
+{
+  "cuda_visible_devices": "",
+  "entrypoints": [
+    "analysis.stage1_matched_gpu_supervisor",
+    "analysis.stage1_matched_case_worker"
+  ],
+  "future_full_inference_paths": [
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/configuration_prismatic.py",
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py",
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py"
+  ],
+  "ledger_sha256": "490643458e54ac6f4f82bed8a0cb7ae9ff947386f8699ca88dd577208ff9fb02",
+  "matched_pins": 213,
+  "overlay_pins": 17,
+  "project_modules": {
+    "analysis.stage1_actual_policy_gpu_initialization_launch": {
+      "path": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_actual_policy_gpu_initialization_launch.py",
+      "sha256": "a99ff791e1bfb3dd3b1fcb2df474946dd85e73cadbc630f6607d9bf9e987891d"
+    },
+    "analysis.stage1_baseline_input_audit": {
+      "path": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py",
+      "sha256": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec"
+    },
+    "analysis.stage1_baseline_timing_report": {
+      "path": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_timing_report.py",
+      "sha256": "8fe470a0c47f02024f655bec83a2cf6745021a2a8198fce57b9edd62ee302740"
+    },
+    "analysis.stage1_matched_case_handoff": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-packet/overlay/analysis/stage1_matched_case_handoff.py",
+      "sha256": "9b187d3e72110d4e8ea4fba335cbd20388e78188006c76df0b5b3f2a0066b23f"
+    },
+    "analysis.stage1_matched_case_inputs": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-packet/overlay/analysis/stage1_matched_case_inputs.py",
+      "sha256": "eb02d6e7d30f3142b7686e4e457c4700cc8e214bab65feb843569608b0770f46"
+    },
+    "analysis.stage1_matched_case_observation": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-packet/overlay/analysis/stage1_matched_case_observation.py",
+      "sha256": "07c7d0b73ba669934839f2406bcbaca2a3718cb52255b755f6bf0198182ca85a"
+    },
+    "analysis.stage1_matched_case_receipt": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-packet/overlay/analysis/stage1_matched_case_receipt.py",
+      "sha256": "1d47927aac3da964db900adc7df29e03f94258cb7f3d187446e7d7ff2afceda8"
+    },
+    "analysis.stage1_matched_case_worker": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-packet/overlay/analysis/stage1_matched_case_worker.py",
+      "sha256": "5f8ec027412335c7b342b704dcade9509fb252fcda8493e56713487fdb9e5fb0"
+    },
+    "analysis.stage1_matched_gpu_supervisor": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-packet/overlay/analysis/stage1_matched_gpu_supervisor.py",
+      "sha256": "821e43009a386ee2eb4b49b737558e959df49da610577a5dcc63aa4682f52b44"
+    },
+    "analysis.stage1_matched_memory": {
+      "path": "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2310Z-packet/overlay/analysis/stage1_matched_memory.py",
+      "sha256": "764e0f25d6554c340b021ce19f5422e2e0720748a616cb853b8e302e20e783f4"
+    },
+    "baselines.vla_cache.run_libero_full_policy_baseline": {
+      "path": "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_full_policy_baseline.py",
+      "sha256": "c1308a2e0a331e1f7d15750224d3ce60c3e713ffff94a98b0ab0e88594def357"
+    }
+  },
+  "refusal": "Matched inference readiness is open: 4_noninterference_ownership, 6_staging_capacity_duration, 8_predeclared_matched_protocol",
+  "runtime_modules_imported": false
+}

@@ -1,0 +1,154 @@
+===143.248.201.81===
+user-System-Product-Name-81
+2026-10-14T11:56:29+00:00
+36
+9.19 9.88 11.66 8/1676 1916332
+PROJECT_WRITABLE=yes
+OMP_UNSET=yes
+0, GPU-0e46d149-8a00-bc4c-26a6-2a0dae28eb68, NVIDIA GeForce RTX 3090, 24576, 8980, 100
+1, GPU-6d4b2ffe-0f79-57aa-7fc8-c8b0de03ff5c, NVIDIA GeForce RTX 3090, 24576, 11297, 100
+2, GPU-4f5631f9-ab4a-060a-b582-85a337bb1199, NVIDIA GeForce RTX 3090, 24576, 6394, 74
+3, GPU-f78c88f4-dabf-372b-7b5b-c1adf44e973a, NVIDIA GeForce RTX 3090, 24576, 6405, 87
+COMPUTE_APPS
+GPU-0e46d149-8a00-bc4c-26a6-2a0dae28eb68, 1731379, /mnt/nfs/data/processed_dataset/moogeun/recon_feas_1013/env/bin/python, 7394
+GPU-0e46d149-8a00-bc4c-26a6-2a0dae28eb68, 1764625, /rhome/moogeun/wm_zoo/envs/orbis2v/bin/python, 7704
+GPU-6d4b2ffe-0f79-57aa-7fc8-c8b0de03ff5c, 1270561, /mnt/nfs/data/processed_dataset/moogeun/bigmodel_prep_1013/venv_gem/bin/python, 4584
+GPU-6d4b2ffe-0f79-57aa-7fc8-c8b0de03ff5c, 1876555, /rhome/dogun/m1/models_max_1013/horizondrive/venv/bin/python, 8218
+GPU-4f5631f9-ab4a-060a-b582-85a337bb1199, 558430, python, 17708
+GPU-f78c88f4-dabf-372b-7b5b-c1adf44e973a, 558429, python, 17708
+===143.248.201.79===
+user-System-Product-Name
+2026-10-14T11:56:30+00:00
+36
+13.94 14.82 14.76 17/2573 1035537
+PROJECT_WRITABLE=yes
+OMP_UNSET=yes
+0, GPU-ca3860ed-7a33-490b-a167-f0874335b440, NVIDIA GeForce RTX 3090, 24576, 10772, 100
+1, GPU-deeec37c-8494-7b4c-9262-8583507ecf89, NVIDIA GeForce RTX 3090, 24576, 16025, 100
+2, GPU-5648ed00-6087-8cd3-a7bb-76c589bfd134, NVIDIA GeForce RTX 3090, 24576, 15856, 42
+3, GPU-d6528223-4ce1-ed01-867c-0b4dbec66d3a, NVIDIA GeForce RTX 3090, 24576, 24230, 0
+COMPUTE_APPS
+GPU-ca3860ed-7a33-490b-a167-f0874335b440, 846616, python, 4730
+GPU-ca3860ed-7a33-490b-a167-f0874335b440, 1002080, /rhome/dogun/m1/models_max_1013/horizondrive/venv/bin/python, 8738
+GPU-deeec37c-8494-7b4c-9262-8583507ecf89, 1018198, /rhome/dogun/m1/models_max_1013/horizondrive/venv/bin/python, 8218
+GPU-5648ed00-6087-8cd3-a7bb-76c589bfd134, 847110, /rhome/yongjae/carla/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping, 1231
+GPU-5648ed00-6087-8cd3-a7bb-76c589bfd134, 847084, /rhome/yongjae/carla/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping, 1584
+GPU-5648ed00-6087-8cd3-a7bb-76c589bfd134, 847093, /rhome/yongjae/carla/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping, 1319
+GPU-5648ed00-6087-8cd3-a7bb-76c589bfd134, 847075, /rhome/yongjae/carla/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping, 1434
+GPU-5648ed00-6087-8cd3-a7bb-76c589bfd134, 847067, /rhome/yongjae/carla/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping, 1592
+GPU-5648ed00-6087-8cd3-a7bb-76c589bfd134, 847107, /rhome/yongjae/carla/CarlaUE4/Binaries/Linux/CarlaUE4-Linux-Shipping, 1189
+===143.248.201.68===
+user-desktop
+2026-10-14T11:56:30+00:00
+64
+49.54 46.82 46.45 58/3113 2898202
+PROJECT_WRITABLE=yes
+OMP_UNSET=yes
+0, GPU-248ba6e0-7e5a-413b-d9a8-48ab3f5d3554, NVIDIA GeForce RTX 3090, 24576, 18202, 0
+1, GPU-208159b9-58a3-5d72-add8-4bcc58014813, NVIDIA GeForce RTX 3090, 24576, 18230, 0
+2, GPU-b556283c-ec94-dd24-f987-0b047c6b0e4c, NVIDIA GeForce RTX 3090, 24576, 18235, 0
+3, GPU-f82f0695-de51-2d2d-c02c-93552310249b, NVIDIA GeForce RTX 3090, 24576, 18237, 0
+COMPUTE_APPS
+GPU-248ba6e0-7e5a-413b-d9a8-48ab3f5d3554, 2581614, /rhome/yongjae/miniconda3/envs/lyj_navsim/bin/python, 5872
+GPU-208159b9-58a3-5d72-add8-4bcc58014813, 2586238, /rhome/yongjae/miniconda3/envs/lyj_navsim/bin/python, 5870
+GPU-b556283c-ec94-dd24-f987-0b047c6b0e4c, 2586239, /rhome/yongjae/miniconda3/envs/lyj_navsim/bin/python, 5874
+GPU-f82f0695-de51-2d2d-c02c-93552310249b, 2586240, /rhome/yongjae/miniconda3/envs/lyj_navsim/bin/python, 5872
+===143.248.201.80===
+user-System-Product-Name
+2026-10-14T11:56:30+00:00
+36
+12.22 11.93 11.79 11/1325 200630
+PROJECT_WRITABLE=yes
+OMP_UNSET=yes
+0, GPU-e6d42277-b579-2ba5-ee45-43276e96c73e, NVIDIA GeForce RTX 3090, 24576, 6667, 100
+1, GPU-be9f82da-f82d-8fa4-64c3-ea247ec923b8, NVIDIA GeForce RTX 3090, 24576, 6671, 100
+2, GPU-acb2104f-7529-a283-56ca-3029963ae9ef, NVIDIA GeForce RTX 3090, 24576, 6671, 100
+3, GPU-a4cafa1d-c6ce-69be-5d4f-4e364912def6, NVIDIA GeForce RTX 3090, 24576, 6638, 100
+COMPUTE_APPS
+GPU-e6d42277-b579-2ba5-ee45-43276e96c73e, 3185243, /rhome/sihwan/miniconda3/envs/shh-spd-2/bin/python3, 17446
+GPU-be9f82da-f82d-8fa4-64c3-ea247ec923b8, 3185245, /rhome/sihwan/miniconda3/envs/shh-spd-2/bin/python3, 17442
+GPU-acb2104f-7529-a283-56ca-3029963ae9ef, 3185246, /rhome/sihwan/miniconda3/envs/shh-spd-2/bin/python3, 17442
+GPU-a4cafa1d-c6ce-69be-5d4f-4e364912def6, 3185247, /rhome/sihwan/miniconda3/envs/shh-spd-2/bin/python3, 17452
+===143.248.201.82===
+user-ESC4000A-E11
+2026-10-14T11:56:31+00:00
+32
+11.10 10.04 8.90 9/1930 2339975
+PROJECT_WRITABLE=yes
+OMP_UNSET=yes
+0, GPU-35f43b5f-f45a-46ec-c67e-0c271f709280, NVIDIA RTX A5000, 24564, 21186, 38
+1, GPU-f0dca886-cf18-5ae8-af40-28dcae831f82, NVIDIA RTX A5000, 24564, 21178, 57
+2, GPU-930feec6-4a64-7236-f725-09783a3ecce0, NVIDIA RTX A5000, 24564, 21178, 43
+3, GPU-12a87a34-ef2e-7484-1741-e783a904574b, NVIDIA RTX A5000, 24564, 21219, 62
+COMPUTE_APPS
+GPU-35f43b5f-f45a-46ec-c67e-0c271f709280, 2264883, /rhome/sihwan/miniconda3/envs/shh-spd/bin/python3, 2906
+GPU-f0dca886-cf18-5ae8-af40-28dcae831f82, 2264884, /rhome/sihwan/miniconda3/envs/shh-spd/bin/python3, 2914
+GPU-930feec6-4a64-7236-f725-09783a3ecce0, 2264885, /rhome/sihwan/miniconda3/envs/shh-spd/bin/python3, 2914
+GPU-12a87a34-ef2e-7484-1741-e783a904574b, 2264886, /rhome/sihwan/miniconda3/envs/shh-spd/bin/python3, 2874
+===143.248.201.28===
+user-ESC8000A-E11
+2026-10-14T11:56:31+00:00
+64
+61.47 62.05 63.62 50/11002 1011933
+PROJECT_WRITABLE=yes
+OMP_UNSET=yes
+0, GPU-95f20c84-b58c-104f-de61-2cd8d43f1ff5, NVIDIA RTX A6000, 49140, 6568, 100
+1, GPU-a987cdb2-c031-bedd-f0de-6e140472be25, NVIDIA RTX A6000, 49140, 6568, 100
+2, GPU-6f2ddbed-1207-5a12-bff9-34d98dd329e7, NVIDIA RTX A6000, 49140, 9473, 26
+3, GPU-48397565-1819-6f8e-3508-df48502d6b7d, NVIDIA RTX A6000, 49140, 9473, 83
+4, GPU-42269956-9b98-2ff0-be6b-873623f61fe3, NVIDIA RTX A6000, 49140, 11594, 0
+5, GPU-d6840a29-82cd-55a9-44c2-1bf63861001e, NVIDIA RTX A6000, 49140, 11586, 0
+6, GPU-9aa268b6-b211-e9d3-d0ae-b941a346ffd6, NVIDIA RTX A6000, 49140, 11586, 0
+7, GPU-f62af58c-781a-da70-b1aa-bdadf140e3b7, NVIDIA RTX A6000, 49140, 11626, 0
+COMPUTE_APPS
+GPU-95f20c84-b58c-104f-de61-2cd8d43f1ff5, 1172951, /rhome/mingyu/miniconda3/envs/mingyu_drivor_nav2/bin/python, 6486
+GPU-95f20c84-b58c-104f-de61-2cd8d43f1ff5, 664986, /rhome/mingyu/miniconda3/envs/mingyu_drivor_nav2/bin/python, 900
+GPU-95f20c84-b58c-104f-de61-2cd8d43f1ff5, 715781, /rhome/mingyu/miniconda3/envs/mingyu_drivor_nav2/bin/python, 34564
+GPU-a987cdb2-c031-bedd-f0de-6e140472be25, 1172952, /rhome/mingyu/miniconda3/envs/mingyu_drivor_nav2/bin/python, 6486
+GPU-a987cdb2-c031-bedd-f0de-6e140472be25, 664991, /rhome/mingyu/miniconda3/envs/mingyu_drivor_nav2/bin/python, 900
+GPU-a987cdb2-c031-bedd-f0de-6e140472be25, 715782, /rhome/mingyu/miniconda3/envs/mingyu_drivor_nav2/bin/python, 34564
+GPU-6f2ddbed-1207-5a12-bff9-34d98dd329e7, 426748, /rhome/junhyeok/miniconda3/envs/pjh-wamvla-v2/bin/python, 38288
+GPU-6f2ddbed-1207-5a12-bff9-34d98dd329e7, 859976, /rhome/junhyeok/miniconda3/envs/pjh-laser/bin/python, 762
+GPU-48397565-1819-6f8e-3508-df48502d6b7d, 426749, /rhome/junhyeok/miniconda3/envs/pjh-wamvla-v2/bin/python, 38288
+GPU-48397565-1819-6f8e-3508-df48502d6b7d, 859977, /rhome/junhyeok/miniconda3/envs/pjh-laser/bin/python, 762
+GPU-42269956-9b98-2ff0-be6b-873623f61fe3, 1598763, python, 36924
+GPU-d6840a29-82cd-55a9-44c2-1bf63861001e, 1615412, /rhome/seonmyeong/miniconda3/envs/lsm-drivor/bin/python, 36932
+GPU-9aa268b6-b211-e9d3-d0ae-b941a346ffd6, 1615414, /rhome/seonmyeong/miniconda3/envs/lsm-drivor/bin/python, 36932
+GPU-f62af58c-781a-da70-b1aa-bdadf140e3b7, 1615416, /rhome/seonmyeong/miniconda3/envs/lsm-drivor/bin/python, 36892
+===143.248.201.62===
+user-ESC8000A-E11
+2026-10-14T11:56:37+00:00
+64
+109.30 68.69 55.91 42/5944 1434492
+PROJECT_WRITABLE=yes
+OMP_UNSET=yes
+0, GPU-ea9acb49-23bd-5ca3-6238-0f9689d85363, NVIDIA RTX A6000, 49140, 33641, 0
+1, GPU-bee1ed3f-bd03-c2e0-ab8a-0962e66c062b, NVIDIA RTX A6000, 49140, 33704, 0
+2, GPU-546ea0ab-b497-ee27-3f4c-6795450a589f, NVIDIA RTX A6000, 49140, 33704, 0
+3, GPU-bf5debe6-9e28-eaf2-0596-76d25be56397, NVIDIA RTX A6000, 49140, 33706, 0
+4, GPU-e0b24069-382d-81ab-97fb-34f25ed3e77d, NVIDIA RTX A6000, 49140, 7304, 27
+5, GPU-28c690c1-aefe-a606-fca3-12db44584340, NVIDIA RTX A6000, 49140, 11560, 30
+6, GPU-ffc4812f-1a67-5e45-df93-2f2ee1bbd212, NVIDIA RTX A6000, 49140, 9818, 69
+7, GPU-7fac5eff-4b6c-c028-baef-3f961174a564, NVIDIA RTX A6000, 49140, 16158, 89
+COMPUTE_APPS
+GPU-ea9acb49-23bd-5ca3-6238-0f9689d85363, 446849, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6990
+GPU-ea9acb49-23bd-5ca3-6238-0f9689d85363, 457176, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7882
+GPU-bee1ed3f-bd03-c2e0-ab8a-0962e66c062b, 446850, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6926
+GPU-bee1ed3f-bd03-c2e0-ab8a-0962e66c062b, 457588, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7882
+GPU-546ea0ab-b497-ee27-3f4c-6795450a589f, 446851, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6926
+GPU-546ea0ab-b497-ee27-3f4c-6795450a589f, 457990, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7882
+GPU-bf5debe6-9e28-eaf2-0596-76d25be56397, 446852, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6926
+GPU-bf5debe6-9e28-eaf2-0596-76d25be56397, 458822, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7882
+GPU-e0b24069-382d-81ab-97fb-34f25ed3e77d, 446853, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6994
+GPU-e0b24069-382d-81ab-97fb-34f25ed3e77d, 459322, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7882
+GPU-e0b24069-382d-81ab-97fb-34f25ed3e77d, 573152, python, 26326
+GPU-28c690c1-aefe-a606-fca3-12db44584340, 446855, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6994
+GPU-28c690c1-aefe-a606-fca3-12db44584340, 459757, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7882
+GPU-28c690c1-aefe-a606-fca3-12db44584340, 574778, /rhome/abi/miniconda3/envs/abi-catk/bin/python, 17974
+GPU-28c690c1-aefe-a606-fca3-12db44584340, 1427086, python, 4102
+GPU-ffc4812f-1a67-5e45-df93-2f2ee1bbd212, 446856, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6926
+GPU-ffc4812f-1a67-5e45-df93-2f2ee1bbd212, 460578, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7884
+GPU-ffc4812f-1a67-5e45-df93-2f2ee1bbd212, 574792, /rhome/abi/miniconda3/envs/abi-catk/bin/python, 23888
+GPU-7fac5eff-4b6c-c028-baef-3f961174a564, 446859, /rhome/michael/miniconda3/envs/michael-vadv2/bin/python, 6910
+GPU-7fac5eff-4b6c-c028-baef-3f961174a564, 461237, /rhome/michael/miniconda3/envs/michael-recondreamer/bin/python, 7882
+GPU-7fac5eff-4b6c-c028-baef-3f961174a564, 574794, /rhome/abi/miniconda3/envs/abi-catk/bin/python, 17568

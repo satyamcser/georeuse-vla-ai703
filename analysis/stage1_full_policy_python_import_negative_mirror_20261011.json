@@ -1,0 +1,43 @@
+{
+  "mirrored_at_utc": "2026-10-11T03:13:31.209352+00:00",
+  "original_files": 6,
+  "mirror_bytes": 3721,
+  "all_exact_local_remote": true,
+  "own_runner_pid": 2503024,
+  "own_runner_exited": true,
+  "own_pid_absent": true,
+  "gpu_job_launched": false,
+  "torch_cuda_initialized": false,
+  "tensorflow_cuInit_attempt_failed_no_visible_device": false,
+  "actual_class_diagnostic_completed": false,
+  "negative_import_failure_before_class_read": true,
+  "inference_calls": 0,
+  "full_checkpoint_rehash_performed": false,
+  "file_effect_claim": "early import refusal; no complete checkpoint post-check or filesystem audit claimed",
+  "hashes": {
+    "stage1-full-policy-python-20261011-host81-cpu-031242/python-class-status.json": {
+      "bytes": 342,
+      "sha256": "70ebfad487162111168769ce70156ba6b1d490f98c0ab261e40fde62a04fd361"
+    },
+    "stage1-full-policy-python-20261011-host81-cpu-031242/libero/config.yaml": {
+      "bytes": 617,
+      "sha256": "7b8ce0e9a8a82948ffe6c25685dd3e06e31e21fadf237f78c2e526e87b1716bf"
+    },
+    "stage1-full-policy-python-parent-20261011-host81-cpu-031242/stderr.log": {
+      "bytes": 1815,
+      "sha256": "862798d6fdf05117245a30b498f1abe0607fa092c10748993555e619951d919a"
+    },
+    "stage1-full-policy-python-parent-20261011-host81-cpu-031242/launch.json": {
+      "bytes": 406,
+      "sha256": "2424c1f51f5a3b36112ddcd8354ac4203c901233499d7a9e26c877e8a1809ab9"
+    },
+    "stage1-full-policy-python-parent-20261011-host81-cpu-031242/exit.json": {
+      "bytes": 541,
+      "sha256": "e78617c2decc29a508c97dff9fd2117bee562dd4864893804c8d6b8bfffbb09e"
+    },
+    "stage1-full-policy-python-parent-20261011-host81-cpu-031242/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

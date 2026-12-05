@@ -1,0 +1,17 @@
+{
+  "scope": "one DISTINCT original config-class source-derived generated-code CPU validation, no constructors/policy/GPU",
+  "declared_at_utc": "2026-10-11T03:52:19.980338+00:00",
+  "host": "143.248.201.81",
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-generated-20261011-host81-cpu-035219",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-generated-parent-20261011-host81-cpu-035219",
+  "planned_config_constructions": 0,
+  "planned_negative_controls": 0,
+  "planned_generated_controls": 1,
+  "planned_encoding_forward_calls": 0,
+  "source_book_sha256": "b57933a7d48b328b84e392ba5b4fb012fba8a2405d18e5103ae315197c5f8d72",
+  "planning_estimate_seconds": 120,
+  "timeout_seconds": 300,
+  "gpu_launches": 0,
+  "private_weight_staging": false,
+  "expected_latest_exit_utc": "2026-10-11T03:57:49.980383+00:00"
+}

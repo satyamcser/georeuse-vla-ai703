@@ -1,0 +1,79 @@
+{
+  "schema": "stage1-actual-policy-gpu-init-reconciliation-v1",
+  "checked_at_utc": "2026-10-19T06:40:00Z",
+  "scope": "Preserved negative evidence from the single corrected initialization-only witness; no second GPU witness was run.",
+  "reference": {
+    "path": "analysis/stage1_actual_policy_gpu_initialization_reference_20261019T0635Z.json",
+    "sha256": "cb0874c61bf61c0c157ca465edbd7b0af6cd7899aa762002316886a31e978516",
+    "runtime_source_count": 41,
+    "expected_composition_source_count": 53,
+    "runtime_source_delta_sha256": "bd5fa80fc57f5e9223c2e649dfcc9ba703be25170f1cb8fe7b9a011a5caa26b2",
+    "manifest_sha256": "d2bed6a4ea5a7062dd3b7b3b36969623883aa99a4f6fb1674e5a8841bec66512"
+  },
+  "witness": {
+    "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-gpu-init-20261019T0640Z",
+    "host": "143.248.201.68",
+    "hostname": "user-desktop",
+    "physical_gpu": 0,
+    "gpu_uuid": "GPU-248ba6e0-7e5a-413b-d9a8-48ab3f5d3554",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "runner_pid": 2922864,
+    "runner_returncode": 1,
+    "runner_exit_verified": true,
+    "gpu_release_verified": true,
+    "prelaunch_free_mib": 24086,
+    "post_exit_free_mib": 24086,
+    "post_exit_compute_pids": [],
+    "witness_sha256": "0df702ba78c11cb98f30243e3cad7dbb97cd11e5c016115d9d2b1323a9b1fb3e",
+    "launch_status_sha256": "180e17feef59311050c87f4b8768937bb4367544d75406fd0f0f72eb92b8a89f",
+    "class_export_diagnostic_sha256": "6d59426cd426fd3350f197dbb1a77f4d9d7df7b49916fab90a04c13b413cb284",
+    "runner_stderr_sha256": "b2d8f46d8d16682a9c9d65a77377d2df0d8c0cb88cf2f7827a9d8ae45c6d9320",
+    "runner_stdout_sha256": "86146731e2abd30250b97db08a4fdbbdcb8bab7cfd1330b3a663e3eaf184c703",
+    "initialize_calls": 1,
+    "inference_calls": 0,
+    "get_action_calls": 0,
+    "loader_calls_observed": 6,
+    "loader_calls_errors": 0,
+    "raised_type": "ValueError",
+    "raised_message": "Actual full-policy composition source set differs"
+  },
+  "runtime_source_reconciliation": {
+    "actual_runtime_source_count": 41,
+    "declared_runtime_source_count": 41,
+    "runtime_source_keys_match": true,
+    "runtime_source_values_match": true,
+    "unexpected_runtime_delta": [],
+    "observed_full_composition_extra": {
+      "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_timing_report.py": "8fe470a0c47f02024f655bec83a2cf6745021a2a8198fce57b9edd62ee302740"
+    },
+    "extra_source_is_in_declared_composition": false,
+    "interpretation": "The four previously observed runtime sources are correctly pinned. The live full composition still contains one independently observed callable source omitted from the 53-source declaration, so the source gate remains fail-closed."
+  },
+  "generated_model": {
+    "factory": "transformers.models.auto.auto_factory.add_generation_mixin_to_remote_model",
+    "factory_sha256": "c017394b364a5750b1c91dd1ce8712f55af89021c2a8cd17053aad8698e781bd",
+    "actual_class_name": "OpenVLAForActionPrediction",
+    "actual_qualname": "OpenVLAForActionPrediction",
+    "actual_module": "transformers_modules.openvla-7b-oft-finetuned-libero-spatial.modeling_prismatic",
+    "direct_bases": [
+      "transformers_modules.openvla-7b-oft-finetuned-libero-spatial.modeling_prismatic.OpenVLAForActionPrediction",
+      "transformers.generation.utils.GenerationMixin"
+    ],
+    "loader_returned_class_identity_matches_exported": false,
+    "meaning": "The post-loader generated subclass is real and has the pinned two-base shape, but its identity is distinct from the dynamic loader return. This remains a required narrow fail-closed binding, not an acceptance condition."
+  },
+  "private_copy_effect": {
+    "root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261019T0631Z",
+    "integrity_sha256": "2ad7b919b5a7bc9963f6ac8ef6fdf96f7f739d2edc0a87640d9ca2b3c63332b9",
+    "upstream_added_file": "openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261019_153741",
+    "upstream_added_file_sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6",
+    "reusable": false,
+    "preserved": true
+  },
+  "certification": {
+    "stage1_certified": false,
+    "formal_acceptance_contract": "absent",
+    "matched_full_inference_admissible": false,
+    "training_or_eval_tuning_performed": false
+  }
+}

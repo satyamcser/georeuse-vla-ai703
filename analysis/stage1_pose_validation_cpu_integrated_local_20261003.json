@@ -1,0 +1,60 @@
+{
+  "equivalence_configurations": 472,
+  "accepted": 232,
+  "numpy": "2.3.5",
+  "samples_us": {
+    "numpy_reference": [
+      18.118209999999998,
+      18.48968,
+      17.84129,
+      17.91083,
+      17.75018,
+      17.88589,
+      18.22664,
+      18.35764,
+      17.75513,
+      18.364459999999998,
+      17.93186,
+      17.87764,
+      17.8203,
+      17.877209999999998,
+      18.13661,
+      18.14632,
+      17.896259999999998,
+      17.87525,
+      17.75023,
+      17.80863,
+      17.849330000000002
+    ],
+    "finite_reference": [
+      6.29397,
+      6.236140000000001,
+      6.217020000000001,
+      6.13243,
+      6.18106,
+      6.219600000000001,
+      6.368189999999999,
+      6.21931,
+      6.331600000000001,
+      6.48044,
+      6.30414,
+      6.297680000000001,
+      6.3081700000000005,
+      6.25488,
+      6.297479999999999,
+      6.69692,
+      6.27029,
+      6.2031,
+      6.24017,
+      6.19892,
+      6.26061
+    ]
+  },
+  "median_us": {
+    "numpy_reference": 17.88589,
+    "finite_reference": 6.26061
+  },
+  "runtime_sha256": "36856ba176549ae3ab8caab641bf5948a1dc63d928b5be8fdf0799c8093e1f31",
+  "benchmark_sha256": "724267b92d9a9d6afa92f26811dffccd85c3a3ba686b55cb7eec1a99d7062b30",
+  "limitation": "Synthetic CPU constructor and optional capture; rendering/refresh excluded, no full-query benefit claimed. Tolerances match NumPy1.26.4 finite-reference comparison with atol=rtol=1e-5."
+}

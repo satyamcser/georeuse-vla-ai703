@@ -1,0 +1,12 @@
+{
+  "returncode": 0,
+  "stdout": "{\"tensor_count\": 982, \"shards\": 4}\n",
+  "stderr": "",
+  "seconds": 0.413244326991844,
+  "source_pins": {
+    "analysis/stage1_baseline_checkpoint_metadata.py": "a084c47a639b13bf8579eb3ed8fdd03fa8056d62f41945b015f6151ab0724924",
+    "analysis/stage1_baseline_checkpoint_copy_plan_20261010.json": "e3944001e6169c7634736266d841877e1cb0272d65de50ef90af95204d1b6ae3"
+  },
+  "gpu_launches": 0,
+  "own_child_exited": true
+}

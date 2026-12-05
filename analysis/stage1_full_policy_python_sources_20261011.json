@@ -1,0 +1,38 @@
+{
+  "declared_before_class_import": true,
+  "scope": "selected actual stdlib generator/source and contained existing LIBERO config pins only",
+  "files": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/inspect.py": {
+      "sha256": "98cc184ae793fa1c45de2f28de2539f6d63bf7bec8338df580549f8263baa905",
+      "bytes": 124378,
+      "snapshot": "artifacts/remote/baseline_full_policy_python_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/inspect.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/functools.py": {
+      "sha256": "1604a69d2d60921502b375a8af0d662702abe625987b773637a34c09c76a8a25",
+      "bytes": 38076,
+      "snapshot": "artifacts/remote/baseline_full_policy_python_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/functools.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/enum.py": {
+      "sha256": "59a62af0e129ae688f5549d6a273c51c5db80b534521f98dae2e4ceb485d9f75",
+      "bytes": 39831,
+      "snapshot": "artifacts/remote/baseline_full_policy_python_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/enum.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/dataclasses.py": {
+      "sha256": "fa2e3728d8184954479c6fcd17015a5e0c176850f18f119f5c548fca49019441",
+      "bytes": 56390,
+      "snapshot": "artifacts/remote/baseline_full_policy_python_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/dataclasses.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/.libero/config.yaml": {
+      "sha256": "7b8ce0e9a8a82948ffe6c25685dd3e06e31e21fadf237f78c2e526e87b1716bf",
+      "bytes": 617
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/LIBERO_archive_8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero/__init__.py": {
+      "sha256": "0f3263e04e58acef0a2184a8b73639292fe9ded83e87ff5d786606ca75bcfb94",
+      "bytes": 3717,
+      "snapshot": "artifacts/remote/baseline_full_policy_python_sources_20261011/third_party/LIBERO_archive_8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero/__init__.py"
+    }
+  },
+  "libero_config": "/rhome/satyam/projects/georeuse-vla/.libero/config.yaml",
+  "gpu_launch_authorized": false,
+  "initial_wrong_cache_config_path_refusal_preserved": true
+}

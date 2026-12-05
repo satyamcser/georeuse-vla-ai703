@@ -1,0 +1,72 @@
+{
+  "method_note": "OpenVLA-OFT's patched Llama uses pruning_loc [2, 6, 9, 11]. Layers before the first pruning layer recompute visual tokens, so GeoReuse KV transport can skip layers 0 and 1 and begin at layer 2.",
+  "optimization": {
+    "absolute_step_ms_reduction_vs_start0": 39.57750000000004,
+    "layers_skipped": 2,
+    "relative_step_time_reduction_vs_start0": 0.09829204914118178,
+    "speedup_factor_vs_start0": 1.1090065237281816
+  },
+  "runs": {
+    "kv_inline_start0": {
+      "kv_transport_trace": {
+        "layer_count": 32.0,
+        "mean_applied_move_count": 29.666666666666668,
+        "mean_requested_move_count": 29.666666666666668,
+        "record_count": 9.0,
+        "sequence_length": 605.0,
+        "start_layer_idx": 0.0
+      },
+      "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-kv-transport-inline-filter/with-georeuse-kv-transport-inline-filter-tasks-0-trials-1-seed-7-20260930",
+      "stdout_metrics": {
+        "average_step_ms": 402.6521,
+        "control_frequency_hz": 19.87,
+        "reported_primary_reuse_pct": 29.96,
+        "reported_wrist_reuse_pct": 11.21
+      },
+      "summary": {
+        "georeuse_cache_mode": "kv-transport-inline-filter",
+        "success_rate": 1.0,
+        "total_episodes": 1,
+        "total_successes": 1
+      }
+    },
+    "kv_inline_start2": {
+      "kv_transport_trace": {
+        "layer_count": 30.0,
+        "mean_applied_move_count": 29.666666666666668,
+        "mean_requested_move_count": 29.666666666666668,
+        "record_count": 9.0,
+        "sequence_length": 605.0,
+        "start_layer_idx": 2.0
+      },
+      "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-kv-transport-pruning-layer/with-georeuse-kv-transport-pruning-layer-tasks-0-trials-1-seed-7-20260930",
+      "stdout_metrics": {
+        "average_step_ms": 363.0746,
+        "control_frequency_hz": 22.03,
+        "reported_primary_reuse_pct": 29.96,
+        "reported_wrist_reuse_pct": 11.21
+      },
+      "summary": {
+        "georeuse_cache_mode": "kv-transport-inline-filter",
+        "success_rate": 1.0,
+        "total_episodes": 1,
+        "total_successes": 1
+      }
+    },
+    "transport_target_filter": {
+      "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-transport-target-filter/with-georeuse-transport-target-filter-tasks-0-trials-1-seed-7-20260930",
+      "stdout_metrics": {
+        "average_step_ms": 264.3307,
+        "control_frequency_hz": 30.27,
+        "reported_primary_reuse_pct": 30.47,
+        "reported_wrist_reuse_pct": 10.65
+      },
+      "summary": {
+        "georeuse_cache_mode": "transport-target-filter",
+        "success_rate": 1.0,
+        "total_episodes": 1,
+        "total_successes": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "transformers/cache_utils.py": {
+    "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/cache_utils.py",
+    "sha256": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+    "historical_sha256": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+    "historical_exact": true
+  },
+  "transformers/models/llama/modeling_llama.py": {
+    "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py",
+    "sha256": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+    "historical_sha256": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+    "historical_exact": true
+  },
+  "transformers/__init__.py": {
+    "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/__init__.py",
+    "sha256": "051b35857ad13737cc16ac874f0f8e05e5cc05abcd052c1c3f87925d29013681",
+    "versions": [
+      "__version__ = \"4.47.0\""
+    ]
+  },
+  "safetensors/__init__.py": {
+    "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/__init__.py",
+    "sha256": "92c988289b8c225a92f25e487ad5d7a1eb7e326eec0fedfc6b75e6f04d85e32f",
+    "versions": []
+  }
+}

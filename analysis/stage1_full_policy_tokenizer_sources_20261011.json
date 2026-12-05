@@ -1,0 +1,40 @@
+{
+  "checked_utc": "2026-10-11T00:10:08.051229+00:00",
+  "scope": "required tokenizer native image/API/input pin inspection BEFORE imports/hooks; no model/native call",
+  "prior_delivery_files_exact": 266,
+  "files": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so": {
+      "sha256": "900d9f22a3606b6c47a090215dfc2ab096508569d6362a47a22d24670b79c8ff",
+      "bytes": 9086856,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi": {
+      "sha256": "8f0df85995da62ef0d041276fdcca97cea8963123b09728fce5bde8ac5f0e174",
+      "bytes": 40182,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json": {
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+      "bytes": 1842976,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer_config.json": {
+      "sha256": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea",
+      "bytes": 1192,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer_config.json"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/added_tokens.json": {
+      "sha256": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1",
+      "bytes": 21,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/added_tokens.json"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/special_tokens_map.json": {
+      "sha256": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61",
+      "bytes": 552,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/special_tokens_map.json"
+    }
+  },
+  "gpu_launches": 0,
+  "native_calls": 0,
+  "model_initialized": false
+}

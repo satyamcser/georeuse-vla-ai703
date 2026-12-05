@@ -1,0 +1,14 @@
+{
+  "local": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 79 tests in 0.240s\n\nOK\n"
+  },
+  "remote": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 79 tests in 1.312s\n\nOK\n"
+  },
+  "gpu_visible": false,
+  "model_loaded": false
+}

@@ -1,0 +1,27 @@
+{
+  "initial_lint": {
+    "returncode": 1,
+    "stdout": "F821 Undefined name `generated_bindings`\n  --> georeuse/experiments/baseline_full_policy.py:97:17\n   |\n95 |         tokenizer.TokenizerStateWitness,\n96 |     ):\n97 |         if type(generated_bindings) is not tuple:\n   |                 ^^^^^^^^^^^^^^^^^^\n98 |             raise ValueError(\"Explicit immutable generated config bindings required\")\n99 |         functions.extend(v for v in vars(cls).values() if type(v) is FunctionType)\n   |\n\nE501 Line too long (102 > 100)\n   --> georeuse/experiments/baseline_full_policy.py:165:101\n    |\n163 |                 if file_pin(path, Path(path).parent)[\"sha256\"] != digest:\n164 |                     raise ValueError(\"Composition source changed before witness installation\")\n165 |             runtime_options = {\"generated_bindings\": generated_bindings} if generated_bindings else {}\n    |                                                                                                     ^^\n166 |             self._runtime = runtime.PrismaticRuntimeWitness(\n167 |                 contract, runtime_sources, **runtime_options\n    |\n\nFound 2 errors.\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n   --> georeuse/experiments/baseline_full_policy.py:165:31\n    |\n164 |                     raise ValueError(\"Composition source changed before witness installation\")\n    -             runtime_options = {\"generated_bindings\": generated_bindings} if generated_bindings else {}\n165 +             runtime_options = (\n166 +                 {\"generated_bindings\": generated_bindings} if generated_bindings else {}\n167 +             )\n168 |             self._runtime = runtime.PrismaticRuntimeWitness(\n    |\n\n1 file would be reformatted, 9 files already formatted\n",
+    "stderr": ""
+  },
+  "format_applied": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 9 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 1,
+    "stdout": "F821 Undefined name `generated_bindings`\n  --> georeuse/experiments/baseline_full_policy.py:97:17\n   |\n95 |         tokenizer.TokenizerStateWitness,\n96 |     ):\n97 |         if type(generated_bindings) is not tuple:\n   |                 ^^^^^^^^^^^^^^^^^^\n98 |             raise ValueError(\"Explicit immutable generated config bindings required\")\n99 |         functions.extend(v for v in vars(cls).values() if type(v) is FunctionType)\n   |\n\nFound 1 error.\n",
+    "stderr": ""
+  },
+  "final_format": {
+    "returncode": 0,
+    "stdout": "10 files already formatted\n",
+    "stderr": ""
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "local_tests": {
+    "returncode": 1,
+    "tests": 19,
+    "seconds": 0.024,
+    "errors": ["Active-close fixture captured callable unittest.TestCase instance; unsupported callable provenance rejected before installation"],
+    "resolution": "Remove the callable TestCase instance from that initializer closure; retain fail-closed unsupported-callable behavior."
+  },
+  "all_passed": false,
+  "gpu_launches": 0
+}

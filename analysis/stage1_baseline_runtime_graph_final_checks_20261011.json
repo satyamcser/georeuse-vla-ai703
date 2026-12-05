@@ -1,0 +1,36 @@
+{
+  "precheck_source_hashes": {
+    "georeuse/experiments/baseline_runtime_capture.py": "65d7d9d37d209367f0ea777c10f8382d242b13118b0642bc63c5e13016e9e104",
+    "tests/test_baseline_runtime_capture.py": "2e935f1fb80fbe827d985e7bdc304269f2ea7177e3c9bf540df8ba761f9ac3d0",
+    "georeuse/experiments/baseline_runtime_graph.py": "32f49500e6f9c97393fd6416ac1a3a3c0bbed7e14cfaa508571401a0ed3ea1f4",
+    "tests/test_baseline_runtime_graph.py": "dce7aede7d0b90caf8c06b0d82d3aeaa20050156790c80de999867ff55a38b59",
+    "analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+    "GeoReuse-VLA_Final_Research_Specification.md": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+    "baselines/vla_cache/run_libero_subset_eval.py": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+    "baselines/vla_cache/run_libero_paired_profile.py": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+    "pyproject.toml": "889c938fc1b582d2c0c1dceec2524ac4e1c0988d0f85ffd033d5febd73bc1ae7"
+  },
+  "remote_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 164 tests in 4.567s\n\nOK\n"
+  },
+  "ruff": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format": {
+    "returncode": 0,
+    "stdout": "2 files already formatted\n",
+    "stderr": ""
+  },
+  "source_hashes_unchanged": true,
+  "all_passed": true,
+  "gpu_launches": 0,
+  "local_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 164 tests in 1.179s\n\nOK\n"
+  }
+}

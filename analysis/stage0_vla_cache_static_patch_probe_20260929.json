@@ -1,0 +1,62 @@
+{
+  "method_note": "Direct probe of official VLA-Cache find_static_patches on the same LIBERO camera-shifted frame pairs used for geometry correspondence. This covers the visual static-patch stage, before attention filtering.",
+  "rows": [
+    {
+      "camera_shift_x_m": 0.0,
+      "geometry_valid_rate": 1.0,
+      "mean_pixel_displacement_px": 5.41667725957031e-05,
+      "moved_token_valid_count": 0,
+      "official_static_patch_count": 150,
+      "official_static_patch_rate": 0.5859375,
+      "same_token_recall": 0.5859375,
+      "same_token_valid_rate": 1.0,
+      "selected_invalid_count": 0,
+      "selected_moved_or_invalid_rate": 0.0,
+      "selected_moved_token_count": 0,
+      "selected_same_token_precision": 1.0
+    },
+    {
+      "camera_shift_x_m": 0.01,
+      "geometry_valid_rate": 0.921875,
+      "mean_pixel_displacement_px": 0.8296572676821242,
+      "moved_token_valid_count": 0,
+      "official_static_patch_count": 150,
+      "official_static_patch_rate": 0.5859375,
+      "same_token_recall": 0.635593220338983,
+      "same_token_valid_rate": 0.921875,
+      "selected_invalid_count": 0,
+      "selected_moved_or_invalid_rate": 0.0,
+      "selected_moved_token_count": 0,
+      "selected_same_token_precision": 1.0
+    },
+    {
+      "camera_shift_x_m": 0.03,
+      "geometry_valid_rate": 0.3984375,
+      "mean_pixel_displacement_px": 2.3097336894010323,
+      "moved_token_valid_count": 10,
+      "official_static_patch_count": 148,
+      "official_static_patch_rate": 0.578125,
+      "same_token_recall": 0.6304347826086957,
+      "same_token_valid_rate": 0.359375,
+      "selected_invalid_count": 90,
+      "selected_moved_or_invalid_rate": 0.6081081081081081,
+      "selected_moved_token_count": 0,
+      "selected_same_token_precision": 0.3918918918918919
+    },
+    {
+      "camera_shift_x_m": 0.05,
+      "geometry_valid_rate": 0.38671875,
+      "mean_pixel_displacement_px": 3.794897458706605,
+      "moved_token_valid_count": 37,
+      "official_static_patch_count": 136,
+      "official_static_patch_rate": 0.53125,
+      "same_token_recall": 0.8548387096774194,
+      "same_token_valid_rate": 0.2421875,
+      "selected_invalid_count": 82,
+      "selected_moved_or_invalid_rate": 0.6102941176470589,
+      "selected_moved_token_count": 1,
+      "selected_same_token_precision": 0.3897058823529412
+    }
+  ],
+  "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/libero-vla-cache-static-patch-probe/libero-spatial-task0-agentview-vla-cache-static-probe-20260929"
+}

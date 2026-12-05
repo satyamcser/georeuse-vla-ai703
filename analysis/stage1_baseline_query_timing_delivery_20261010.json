@@ -1,0 +1,53 @@
+{
+  "all_passed": true,
+  "hashes": {
+    "georeuse/experiments/baseline_query_timing.py": {
+      "sha256": "ab2823d3c362917cf0ea254606890b61a9942143e0aedd4fd998abb9f2a665bf",
+      "exact": true
+    },
+    "tests/test_baseline_query_timing.py": {
+      "sha256": "646e9ffa70ee12e5c40fc4d002dde6fb3b951033796ec862f47892f0d97563ac",
+      "exact": true
+    },
+    "analysis/stage1_baseline_query_timing_cpu_20261010.md": {
+      "sha256": "4fd7da66d7f614e2fe90eea3a2869fe91680c1f87de39212a085fb37232c1c2c",
+      "exact": true
+    },
+    "analysis/stage1_baseline_query_timing_checks_20261010.json": {
+      "sha256": "d4d9138047890ae348ae4897be3649b0bd5daa6971c0298633e58885c141dd26",
+      "exact": true
+    },
+    "analysis/stage1_baseline_query_timing_checks_final_20261010.json": {
+      "sha256": "b2c8453944741a3c20c7be38a3057000977c9fc671b7240161e7c66e122ff97e",
+      "exact": true
+    },
+    "context.md": {
+      "sha256": "c463aef7aebe2919f4b38271a37683407d248b8789bb2018d43486e29180b100",
+      "exact": true
+    },
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "sha256": "0492b2c7cbbe51666b2c8bf27ff07ae9ef286bc226962df52261fcb96536a80e",
+      "exact": true
+    },
+    "analysis/stage1_registration_boundary_five_hour_work_plan_20261004.md": {
+      "sha256": "052def373ff51b87f8527c1ffced7dfa023eb246e4daa763d62d4d64ce21a904",
+      "exact": true
+    },
+    "analysis/stage1_closure_decision_20261010.md": {
+      "sha256": "d82ab7b6a0dfbc680f79a09f2ac7762779a28ca5be30e33202f48886a6a0e2be",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_paired_profile.py": {
+      "sha256": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+      "exact": true
+    },
+    "GeoReuse-VLA_Final_Research_Specification.md": {
+      "sha256": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+      "exact": true
+    }
+  },
+  "protected_files_unchanged": true,
+  "gpu_launches": 0,
+  "own_active_jobs": [],
+  "baseline_executable_connected": false
+}

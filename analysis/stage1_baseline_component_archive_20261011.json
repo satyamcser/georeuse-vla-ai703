@@ -1,0 +1,27 @@
+{
+  "files": {
+    "artifacts/remote/baseline_component_runtime_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/__init__.py": {
+      "bytes": 78293,
+      "sha256": "684e686bef4e6b503bbb90afd86b16ec443489603584a5d8a9e2b36968143a8c",
+      "actual_loaded_path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/__init__.py"
+    },
+    "artifacts/remote/baseline_component_runtime_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/serialization.py": {
+      "bytes": 61994,
+      "sha256": "03a94fb97170a594d7b2090784c5a805ab2761e5f15fca81a7bfcc70fe4d0b47",
+      "actual_loaded_path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/serialization.py"
+    },
+    "artifacts/remote/baseline_component_runtime_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_weights_only_unpickler.py": {
+      "bytes": 11140,
+      "sha256": "f3f273c0fc6394ae3aadbe2512e691ae3f0261202d1da30f09f4909725f30c1b",
+      "actual_loaded_path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_weights_only_unpickler.py"
+    },
+    "artifacts/remote/baseline_component_runtime_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so": {
+      "bytes": 37857,
+      "sha256": "1c5e0d6a312a59dc2c8587eac79ffa3eedcc416e79d1b688cbaf2fff02278472",
+      "actual_loaded_path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/_C.cpython-310-x86_64-linux-gnu.so"
+    }
+  },
+  "total_bytes": 189284,
+  "all_snapshot_hashes_match_actual_loaded_pins": true,
+  "checkpoint_payloads_copied": false
+}

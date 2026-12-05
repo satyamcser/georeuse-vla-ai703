@@ -1,0 +1,1724 @@
+{
+  "active_files": {
+    ".gitattributes": {
+      "bytes": 674,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.gitattributes",
+      "sha256": "ffca0b8062961a6ae23f502dee2658499b9282524def8ed314b7cf9c0a525175"
+    },
+    "README.md": {
+      "bytes": 2909,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/README.md",
+      "sha256": "ae0865fc0b8b3f615ff266a679f36f78f6a84141884a33271d3091ff8d7f1d15"
+    },
+    "action_head--150000_checkpoint.pt": {
+      "bytes": 302242674,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/action_head--150000_checkpoint.pt",
+      "sha256": "809858636cf0a65009dd567d2f4e116249442790f02b8fe31f24500ea6118908"
+    },
+    "added_tokens.json": {
+      "bytes": 21,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/added_tokens.json",
+      "sha256": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1"
+    },
+    "config.json": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "configuration_prismatic.py": {
+      "bytes": 5865,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/configuration_prismatic.py",
+      "sha256": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68"
+    },
+    "dataset_statistics.json": {
+      "bytes": 2957,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/dataset_statistics.json",
+      "sha256": "3f8b7854c8634ea6ccfd6ef6b8f983e3b30b067c2cdaf690b152c0899d5d9282"
+    },
+    "generation_config.json": {
+      "bytes": 136,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/generation_config.json",
+      "sha256": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1"
+    },
+    "lora_adapter/README.md": {
+      "bytes": 5034,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/lora_adapter/README.md",
+      "sha256": "1acb533904cd9931276014499b51c98c0fc8e3eab8962de7b971547116068383"
+    },
+    "lora_adapter/adapter_config.json": {
+      "bytes": 813,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/lora_adapter/adapter_config.json",
+      "sha256": "30462bf8022279e5c8fe8c58db30d4c9c919b0a43feb0a99b5ca8f8b54c286df"
+    },
+    "lora_adapter/adapter_model.safetensors": {
+      "bytes": 484458600,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/lora_adapter/adapter_model.safetensors",
+      "sha256": "4bd2e808805f9b67af090c37e70f239b3b4da7a6473ec621ead6702b16a302ec"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4925122448,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00001-of-00004.safetensors",
+      "sha256": "2809bd7be9422315c5ecbe91eea612f5b02925f37e0051728ad45bc993c79251"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4947392496,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00002-of-00004.safetensors",
+      "sha256": "a00a7c5f2b6586ccfc89c693a9c36f3552ff455ff2b1bfea3e92642e4cd2b6d3"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4947417456,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00003-of-00004.safetensors",
+      "sha256": "a894b7230a08b471af55c57dd7385fd3b51fae2c4d9307a36a8017ef57abf22a"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 262668432,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00004-of-00004.safetensors",
+      "sha256": "a877e3fece1feafb80f59f91585ce04379ee39e2bf9a25cb7b4acf237e896e60"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 94764,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model.safetensors.index.json",
+      "sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659"
+    },
+    "modeling_prismatic.py": {
+      "bytes": 49212,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py",
+      "sha256": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a"
+    },
+    "preprocessor_config.json": {
+      "bytes": 1650,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/preprocessor_config.json",
+      "sha256": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da"
+    },
+    "processing_prismatic.py": {
+      "bytes": 12718,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py",
+      "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+    },
+    "processor_config.json": {
+      "bytes": 130,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/processor_config.json",
+      "sha256": "167e026d8121f6cb0bf5c18310b97ba8139152f970822bb3824213bd37dc7a76"
+    },
+    "proprio_projector--150000_checkpoint.pt": {
+      "bytes": 67275256,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/proprio_projector--150000_checkpoint.pt",
+      "sha256": "438d28e81e125166d0771762424aaf017de3a8daaebde06a5cb71157e62b3bf3"
+    },
+    "special_tokens_map.json": {
+      "bytes": 552,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/special_tokens_map.json",
+      "sha256": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61"
+    },
+    "tokenizer.json": {
+      "bytes": 1842976,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json",
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527"
+    },
+    "tokenizer.model": {
+      "bytes": 499723,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.model",
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1192,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer_config.json",
+      "sha256": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea"
+    }
+  },
+  "actual_model_loader_validated": false,
+  "checkpoint": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0635Z/openvla-7b-oft-finetuned-libero-spatial",
+  "copy_bytes": 15939159399,
+  "launch_ready": false,
+  "omitted_files": {
+    ".cache/huggingface/.gitignore": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/.gitattributes.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/.gitattributes.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/README.md.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/README.md.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/action_head--150000_checkpoint.pt.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/action_head--150000_checkpoint.pt.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/added_tokens.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/added_tokens.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/config.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/config.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/configuration_prismatic.py.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/configuration_prismatic.py.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/dataset_statistics.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/dataset_statistics.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/generation_config.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/generation_config.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/lora_adapter/README.md.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/lora_adapter/README.md.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/lora_adapter/adapter_config.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/lora_adapter/adapter_config.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/lora_adapter/adapter_model.safetensors.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/lora_adapter/adapter_model.safetensors.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00001-of-00004.safetensors.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00001-of-00004.safetensors.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00002-of-00004.safetensors.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00002-of-00004.safetensors.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00003-of-00004.safetensors.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00003-of-00004.safetensors.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00004-of-00004.safetensors.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model-00004-of-00004.safetensors.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model.safetensors.index.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/model.safetensors.index.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/modeling_prismatic.py.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/modeling_prismatic.py.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/preprocessor_config.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/preprocessor_config.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/processing_prismatic.py.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/processing_prismatic.py.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/processor_config.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/processor_config.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/proprio_projector--150000_checkpoint.pt.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/proprio_projector--150000_checkpoint.pt.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/special_tokens_map.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/special_tokens_map.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/tokenizer.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/tokenizer.json.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/tokenizer.model.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/tokenizer.model.metadata": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/tokenizer_config.json.lock": "historical download cache; not copied or deleted",
+    ".cache/huggingface/download/tokenizer_config.json.metadata": "historical download cache; not copied or deleted",
+    "config.json.back.20260928_190948": "historical loader backup; not copied or deleted",
+    "config.json.back.20260928_191215": "historical loader backup; not copied or deleted",
+    "config.json.back.20260928_191426": "historical loader backup; not copied or deleted",
+    "config.json.back.20260928_191608": "historical loader backup; not copied or deleted",
+    "config.json.back.20260928_191713": "historical loader backup; not copied or deleted",
+    "config.json.back.20260928_191926": "historical loader backup; not copied or deleted",
+    "config.json.back.20260928_192033": "historical loader backup; not copied or deleted",
+    "config.json.back.20260929_131427": "historical loader backup; not copied or deleted",
+    "config.json.back.20260929_131617": "historical loader backup; not copied or deleted",
+    "config.json.back.20260929_131737": "historical loader backup; not copied or deleted",
+    "config.json.back.20260929_131843": "historical loader backup; not copied or deleted",
+    "config.json.back.20260929_161831": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_200916": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_201721": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_203112": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_211342": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_212744": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_220021": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_220907": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_224650": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_224758": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_224903": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_225010": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_225122": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_225233": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_225345": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_225451": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_225602": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_230140": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_230626": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_231135": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_231442": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_231851": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_232151": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_232805": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_233321": "historical loader backup; not copied or deleted",
+    "config.json.back.20260930_233730": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_004204": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_004448": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_004712": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_005153": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_005309": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_005424": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_005626": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_010026": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_010429": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_122157": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_122423": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_122632": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_123011": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_123124": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_123237": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_123440": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_123754": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_124358": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_130429": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_130620": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_130725": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_130856": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_131157": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_131621": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_134109": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_134237": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_134339": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_203700": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_203957": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_204300": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_205914": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_210150": "historical loader backup; not copied or deleted",
+    "config.json.back.20261001_210336": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_165609": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_165923": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_170140": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_171139": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_171433": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_171649": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_180927": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_181217": "historical loader backup; not copied or deleted",
+    "config.json.back.20261002_181443": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_005322": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_005606": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_010125": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_012624": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_012810": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_012952": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_080528": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_080739": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_080900": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081021": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081139": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081300": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081420": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081542": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081703": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081824": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_081945": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_082105": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_083303": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_083422": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_083544": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_083706": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_083827": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_083948": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_084106": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_084227": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_084348": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_084508": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_084628": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_084749": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_085921": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090041": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090201": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090319": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090435": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090551": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090706": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090822": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_090940": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_091055": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_091210": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_091325": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_132343": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_132505": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_132625": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_132748": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_132907": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_133028": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_133149": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_133306": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_133425": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_133544": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_133658": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_133810": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_134908": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135022": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135135": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135250": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135403": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135517": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135631": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135743": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_135858": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_140010": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_140126": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_140242": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_142146": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_142310": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_142422": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_142535": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_142647": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_142800": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_142912": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_143025": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_143137": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_143251": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_143404": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_143518": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_144201": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_144314": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_144428": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_144541": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_144655": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_144811": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_144924": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_145038": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_145154": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_145310": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_145424": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_145537": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_163528": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_164537": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_164653": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_165246": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_165405": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_165523": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_165637": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_165752": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_165903": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_170015": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_170130": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_170245": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_170355": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_170507": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_170618": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_182804": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_203656": "historical loader backup; not copied or deleted",
+    "config.json.back.20261003_211034": "historical loader backup; not copied or deleted",
+    "config.json.back.20261004_045538": "historical loader backup; not copied or deleted",
+    "config.json.back.20261004_055421": "historical loader backup; not copied or deleted",
+    "config.json.back.20261004_152818": "historical loader backup; not copied or deleted",
+    "config.json.back.20261004_170749": "historical loader backup; not copied or deleted",
+    "modeling_prismatic.py.back.20260928_190948": "historical loader backup; not copied or deleted"
+  },
+  "root": "/rhome/satyam/projects/georeuse-vla",
+  "source": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial",
+  "source_files": {
+    ".cache/huggingface/.gitignore": {
+      "bytes": 1,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/.gitignore",
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    },
+    ".cache/huggingface/download/.gitattributes.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/.gitattributes.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/.gitattributes.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/.gitattributes.metadata",
+      "sha256": "90deb7d2cb0cc30ea4aaf46a70bd952116489f01f6b0fbda1bdc54f04979c779"
+    },
+    ".cache/huggingface/download/README.md.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/README.md.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/README.md.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/README.md.metadata",
+      "sha256": "62d7561f3873afa05acaf3d494cb1ebcc2485b7a31b3702e2a8b999eea21be94"
+    },
+    ".cache/huggingface/download/action_head--150000_checkpoint.pt.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/action_head--150000_checkpoint.pt.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/action_head--150000_checkpoint.pt.metadata": {
+      "bytes": 124,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/action_head--150000_checkpoint.pt.metadata",
+      "sha256": "1f32ab3e54b939b2b6c0b6e25a6a9395a0ab2324a1052948228ff61e28f94701"
+    },
+    ".cache/huggingface/download/added_tokens.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/added_tokens.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/added_tokens.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/added_tokens.json.metadata",
+      "sha256": "76c16ddfc6dd8429a712514d5199c67a9fce795e85a99d2503e6e02c9cc23d4e"
+    },
+    ".cache/huggingface/download/config.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/config.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/config.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/config.json.metadata",
+      "sha256": "ad1e964fe2b4da334272b7f0896f39279b667d55b73618480d2ea87114aa9b51"
+    },
+    ".cache/huggingface/download/configuration_prismatic.py.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/configuration_prismatic.py.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/configuration_prismatic.py.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/configuration_prismatic.py.metadata",
+      "sha256": "33dafe75d02f4a9cba4cae5a88168d1e4c9cae847478515f317603ef2e0e0f40"
+    },
+    ".cache/huggingface/download/dataset_statistics.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/dataset_statistics.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/dataset_statistics.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/dataset_statistics.json.metadata",
+      "sha256": "d25ee5b2944c0eae3a44e7bf390c652160209b4bde1d8c80b6aa1003c6b4d33e"
+    },
+    ".cache/huggingface/download/generation_config.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/generation_config.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/generation_config.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/generation_config.json.metadata",
+      "sha256": "42e42e106364e32c71951a016b8d129a3d0496045045eb71ec3eefe9c1097b7d"
+    },
+    ".cache/huggingface/download/lora_adapter/README.md.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/lora_adapter/README.md.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/lora_adapter/README.md.metadata": {
+      "bytes": 125,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/lora_adapter/README.md.metadata",
+      "sha256": "f3701c4b9faaea4b98244f8cb223a7fe019b1e57fc03ec2b90e8ac1ef3c50d00"
+    },
+    ".cache/huggingface/download/lora_adapter/adapter_config.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/lora_adapter/adapter_config.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/lora_adapter/adapter_config.json.metadata": {
+      "bytes": 125,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/lora_adapter/adapter_config.json.metadata",
+      "sha256": "1e96afe45734626c8439ed347799d1f2c20493cfefa86635fb4f7d44b4b1fb43"
+    },
+    ".cache/huggingface/download/lora_adapter/adapter_model.safetensors.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/lora_adapter/adapter_model.safetensors.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/lora_adapter/adapter_model.safetensors.metadata": {
+      "bytes": 124,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/lora_adapter/adapter_model.safetensors.metadata",
+      "sha256": "8a520e7c27b5638e4f506172ee4c2ef0f1642fd22c3a6caf147305646ba2131e"
+    },
+    ".cache/huggingface/download/model-00001-of-00004.safetensors.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00001-of-00004.safetensors.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/model-00001-of-00004.safetensors.metadata": {
+      "bytes": 125,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00001-of-00004.safetensors.metadata",
+      "sha256": "edaa6afcdfc6873dc477d4715016e3869e6d0cf1079b93228949db754a87bb59"
+    },
+    ".cache/huggingface/download/model-00002-of-00004.safetensors.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00002-of-00004.safetensors.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/model-00002-of-00004.safetensors.metadata": {
+      "bytes": 125,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00002-of-00004.safetensors.metadata",
+      "sha256": "757c05ab9a654aa476b3eb343249e1faa376d1b4d6af4d4dc568b992fe5469c2"
+    },
+    ".cache/huggingface/download/model-00003-of-00004.safetensors.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00003-of-00004.safetensors.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/model-00003-of-00004.safetensors.metadata": {
+      "bytes": 125,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00003-of-00004.safetensors.metadata",
+      "sha256": "cc0373227e90403ce4205aafa8001935d7b493d268323511e3320f6bb9807e55"
+    },
+    ".cache/huggingface/download/model-00004-of-00004.safetensors.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00004-of-00004.safetensors.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/model-00004-of-00004.safetensors.metadata": {
+      "bytes": 125,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model-00004-of-00004.safetensors.metadata",
+      "sha256": "85b263e2325b52f342fdc192bd4d9d02b7206df0408ec16e8c769a80f5297755"
+    },
+    ".cache/huggingface/download/model.safetensors.index.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model.safetensors.index.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/model.safetensors.index.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/model.safetensors.index.json.metadata",
+      "sha256": "c6eaf15937d99db7e2875aec4d0a1e3a5a8d33adde0ecd352902d45aa2e1a6a4"
+    },
+    ".cache/huggingface/download/modeling_prismatic.py.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/modeling_prismatic.py.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/modeling_prismatic.py.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/modeling_prismatic.py.metadata",
+      "sha256": "7af8d7a8e99273e29d8bbcde363928011e4d7e11cf79d7282bd17b8b41ad5994"
+    },
+    ".cache/huggingface/download/preprocessor_config.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/preprocessor_config.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/preprocessor_config.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/preprocessor_config.json.metadata",
+      "sha256": "2140aa4382a112bd7fa6a50ab94c4acf974ad499e24eec404550cffe54567fe3"
+    },
+    ".cache/huggingface/download/processing_prismatic.py.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/processing_prismatic.py.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/processing_prismatic.py.metadata": {
+      "bytes": 100,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/processing_prismatic.py.metadata",
+      "sha256": "55884018b8dbf5caa95f7dd47bb591d8efbbaf96a9d491a48108a4a9b0e93a32"
+    },
+    ".cache/huggingface/download/processor_config.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/processor_config.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/processor_config.json.metadata": {
+      "bytes": 100,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/processor_config.json.metadata",
+      "sha256": "3a807f3b5f344e627cb6ee411457e7b791a79ef712df3a94a492af575e19f71b"
+    },
+    ".cache/huggingface/download/proprio_projector--150000_checkpoint.pt.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/proprio_projector--150000_checkpoint.pt.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/proprio_projector--150000_checkpoint.pt.metadata": {
+      "bytes": 125,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/proprio_projector--150000_checkpoint.pt.metadata",
+      "sha256": "4af92e509ba43ce13bfa7418f87c4e8218036ddd4fb5fdd11f45a645d33e1fe1"
+    },
+    ".cache/huggingface/download/special_tokens_map.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/special_tokens_map.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/special_tokens_map.json.metadata": {
+      "bytes": 100,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/special_tokens_map.json.metadata",
+      "sha256": "a7ad42aea1dc0f5d7749e632dbf05b21d549b0b94e51c58327aa00ca051997ae"
+    },
+    ".cache/huggingface/download/tokenizer.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/tokenizer.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/tokenizer.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/tokenizer.json.metadata",
+      "sha256": "20515e485cb323fba309a1e19a48420131b5c4526dda8e30e11fd59d58f80477"
+    },
+    ".cache/huggingface/download/tokenizer.model.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/tokenizer.model.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/tokenizer.model.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/tokenizer.model.metadata",
+      "sha256": "afed5fe6322c9b547efb1e0f2dfd26a31217cdc2673c0e5f7150ca5ccebb637c"
+    },
+    ".cache/huggingface/download/tokenizer_config.json.lock": {
+      "bytes": 0,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/tokenizer_config.json.lock",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    ".cache/huggingface/download/tokenizer_config.json.metadata": {
+      "bytes": 101,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.cache/huggingface/download/tokenizer_config.json.metadata",
+      "sha256": "dc2f5cd62b3612de91e4f52408d1c03158f4724c878ac63b31eadf82649c1a56"
+    },
+    ".gitattributes": {
+      "bytes": 674,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/.gitattributes",
+      "sha256": "ffca0b8062961a6ae23f502dee2658499b9282524def8ed314b7cf9c0a525175"
+    },
+    "README.md": {
+      "bytes": 2909,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/README.md",
+      "sha256": "ae0865fc0b8b3f615ff266a679f36f78f6a84141884a33271d3091ff8d7f1d15"
+    },
+    "action_head--150000_checkpoint.pt": {
+      "bytes": 302242674,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/action_head--150000_checkpoint.pt",
+      "sha256": "809858636cf0a65009dd567d2f4e116249442790f02b8fe31f24500ea6118908"
+    },
+    "added_tokens.json": {
+      "bytes": 21,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/added_tokens.json",
+      "sha256": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1"
+    },
+    "config.json": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260928_190948": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260928_190948",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260928_191215": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260928_191215",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260928_191426": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260928_191426",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260928_191608": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260928_191608",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260928_191713": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260928_191713",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260928_191926": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260928_191926",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260928_192033": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260928_192033",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260929_131427": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260929_131427",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260929_131617": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260929_131617",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260929_131737": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260929_131737",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260929_131843": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260929_131843",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260929_161831": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260929_161831",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_200916": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_200916",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_201721": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_201721",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_203112": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_203112",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_211342": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_211342",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_212744": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_212744",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_220021": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_220021",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_220907": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_220907",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_224650": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_224650",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_224758": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_224758",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_224903": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_224903",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_225010": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_225010",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_225122": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_225122",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_225233": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_225233",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_225345": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_225345",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_225451": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_225451",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_225602": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_225602",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_230140": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_230140",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_230626": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_230626",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_231135": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_231135",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_231442": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_231442",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_231851": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_231851",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_232151": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_232151",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_232805": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_232805",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_233321": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_233321",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20260930_233730": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20260930_233730",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_004204": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_004204",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_004448": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_004448",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_004712": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_004712",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_005153": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_005153",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_005309": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_005309",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_005424": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_005424",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_005626": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_005626",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_010026": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_010026",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_010429": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_010429",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_122157": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_122157",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_122423": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_122423",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_122632": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_122632",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_123011": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_123011",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_123124": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_123124",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_123237": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_123237",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_123440": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_123440",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_123754": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_123754",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_124358": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_124358",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_130429": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_130429",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_130620": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_130620",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_130725": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_130725",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_130856": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_130856",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_131157": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_131157",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_131621": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_131621",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_134109": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_134109",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_134237": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_134237",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_134339": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_134339",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_203700": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_203700",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_203957": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_203957",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_204300": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_204300",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_205914": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_205914",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_210150": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_210150",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261001_210336": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261001_210336",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_165609": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_165609",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_165923": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_165923",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_170140": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_170140",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_171139": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_171139",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_171433": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_171433",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_171649": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_171649",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_180927": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_180927",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_181217": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_181217",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261002_181443": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261002_181443",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_005322": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_005322",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_005606": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_005606",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_010125": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_010125",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_012624": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_012624",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_012810": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_012810",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_012952": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_012952",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_080528": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_080528",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_080739": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_080739",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_080900": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_080900",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081021": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081021",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081139": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081139",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081300": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081300",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081420": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081420",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081542": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081542",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081703": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081703",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081824": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081824",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_081945": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_081945",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_082105": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_082105",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_083303": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_083303",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_083422": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_083422",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_083544": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_083544",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_083706": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_083706",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_083827": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_083827",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_083948": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_083948",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_084106": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_084106",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_084227": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_084227",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_084348": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_084348",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_084508": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_084508",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_084628": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_084628",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_084749": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_084749",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_085921": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_085921",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090041": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090041",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090201": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090201",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090319": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090319",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090435": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090435",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090551": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090551",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090706": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090706",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090822": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090822",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_090940": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_090940",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_091055": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_091055",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_091210": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_091210",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_091325": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_091325",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_132343": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_132343",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_132505": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_132505",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_132625": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_132625",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_132748": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_132748",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_132907": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_132907",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_133028": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_133028",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_133149": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_133149",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_133306": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_133306",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_133425": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_133425",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_133544": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_133544",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_133658": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_133658",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_133810": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_133810",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_134908": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_134908",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135022": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135022",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135135": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135135",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135250": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135250",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135403": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135403",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135517": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135517",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135631": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135631",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135743": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135743",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_135858": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_135858",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_140010": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_140010",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_140126": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_140126",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_140242": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_140242",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_142146": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_142146",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_142310": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_142310",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_142422": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_142422",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_142535": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_142535",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_142647": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_142647",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_142800": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_142800",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_142912": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_142912",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_143025": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_143025",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_143137": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_143137",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_143251": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_143251",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_143404": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_143404",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_143518": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_143518",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_144201": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_144201",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_144314": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_144314",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_144428": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_144428",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_144541": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_144541",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_144655": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_144655",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_144811": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_144811",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_144924": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_144924",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_145038": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_145038",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_145154": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_145154",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_145310": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_145310",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_145424": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_145424",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_145537": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_145537",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_163528": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_163528",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_164537": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_164537",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_164653": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_164653",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_165246": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_165246",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_165405": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_165405",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_165523": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_165523",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_165637": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_165637",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_165752": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_165752",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_165903": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_165903",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_170015": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_170015",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_170130": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_170130",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_170245": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_170245",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_170355": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_170355",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_170507": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_170507",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_170618": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_170618",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_182804": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_182804",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_203656": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_203656",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261003_211034": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261003_211034",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261004_045538": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261004_045538",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261004_055421": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261004_055421",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261004_152818": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261004_152818",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "config.json.back.20261004_170749": {
+      "bytes": 60711,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json.back.20261004_170749",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6"
+    },
+    "configuration_prismatic.py": {
+      "bytes": 5865,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/configuration_prismatic.py",
+      "sha256": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68"
+    },
+    "dataset_statistics.json": {
+      "bytes": 2957,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/dataset_statistics.json",
+      "sha256": "3f8b7854c8634ea6ccfd6ef6b8f983e3b30b067c2cdaf690b152c0899d5d9282"
+    },
+    "generation_config.json": {
+      "bytes": 136,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/generation_config.json",
+      "sha256": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1"
+    },
+    "lora_adapter/README.md": {
+      "bytes": 5034,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/lora_adapter/README.md",
+      "sha256": "1acb533904cd9931276014499b51c98c0fc8e3eab8962de7b971547116068383"
+    },
+    "lora_adapter/adapter_config.json": {
+      "bytes": 813,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/lora_adapter/adapter_config.json",
+      "sha256": "30462bf8022279e5c8fe8c58db30d4c9c919b0a43feb0a99b5ca8f8b54c286df"
+    },
+    "lora_adapter/adapter_model.safetensors": {
+      "bytes": 484458600,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/lora_adapter/adapter_model.safetensors",
+      "sha256": "4bd2e808805f9b67af090c37e70f239b3b4da7a6473ec621ead6702b16a302ec"
+    },
+    "model-00001-of-00004.safetensors": {
+      "bytes": 4925122448,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00001-of-00004.safetensors",
+      "sha256": "2809bd7be9422315c5ecbe91eea612f5b02925f37e0051728ad45bc993c79251"
+    },
+    "model-00002-of-00004.safetensors": {
+      "bytes": 4947392496,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00002-of-00004.safetensors",
+      "sha256": "a00a7c5f2b6586ccfc89c693a9c36f3552ff455ff2b1bfea3e92642e4cd2b6d3"
+    },
+    "model-00003-of-00004.safetensors": {
+      "bytes": 4947417456,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00003-of-00004.safetensors",
+      "sha256": "a894b7230a08b471af55c57dd7385fd3b51fae2c4d9307a36a8017ef57abf22a"
+    },
+    "model-00004-of-00004.safetensors": {
+      "bytes": 262668432,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model-00004-of-00004.safetensors",
+      "sha256": "a877e3fece1feafb80f59f91585ce04379ee39e2bf9a25cb7b4acf237e896e60"
+    },
+    "model.safetensors.index.json": {
+      "bytes": 94764,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/model.safetensors.index.json",
+      "sha256": "ca8b53fed8133ee2afcd2fc483de8febf7f5bb0f6bcb09f91189772e59e8f659"
+    },
+    "modeling_prismatic.py": {
+      "bytes": 49212,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py",
+      "sha256": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a"
+    },
+    "modeling_prismatic.py.back.20260928_190948": {
+      "bytes": 49029,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py.back.20260928_190948",
+      "sha256": "f40ee7883e16aab1a2d89b6e8f31cc81f6b8055120b1fefe169e05c7031098fa"
+    },
+    "preprocessor_config.json": {
+      "bytes": 1650,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/preprocessor_config.json",
+      "sha256": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da"
+    },
+    "processing_prismatic.py": {
+      "bytes": 12718,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py",
+      "sha256": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+    },
+    "processor_config.json": {
+      "bytes": 130,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/processor_config.json",
+      "sha256": "167e026d8121f6cb0bf5c18310b97ba8139152f970822bb3824213bd37dc7a76"
+    },
+    "proprio_projector--150000_checkpoint.pt": {
+      "bytes": 67275256,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/proprio_projector--150000_checkpoint.pt",
+      "sha256": "438d28e81e125166d0771762424aaf017de3a8daaebde06a5cb71157e62b3bf3"
+    },
+    "special_tokens_map.json": {
+      "bytes": 552,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/special_tokens_map.json",
+      "sha256": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61"
+    },
+    "tokenizer.json": {
+      "bytes": 1842976,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json",
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527"
+    },
+    "tokenizer.model": {
+      "bytes": 499723,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.model",
+      "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1192,
+      "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer_config.json",
+      "sha256": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea"
+    }
+  },
+  "staging_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-private-20261014T0635Z",
+  "strategy": "independent byte copies only; no symlinks/hardlinks/reflinks"
+}

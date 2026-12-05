@@ -1,0 +1,70 @@
+{
+  "local_tests": {
+    "exit_code": 0,
+    "output": "test_authorized_path_mapping (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_authorized_path_mapping) ... ok\ntest_config_mismatch (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_config_mismatch) ... ok\ntest_duplicate_or_missing_raw_outcome (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_duplicate_or_missing_raw_outcome) ... ok\ntest_duplicate_tasks_or_zero_trials (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_duplicate_tasks_or_zero_trials) ... ok\ntest_input_not_modified (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_input_not_modified) ... ok\ntest_mismatch_fail_closed (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_mismatch_fail_closed) ... ok\ntest_paths_outside_project_rejected (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_paths_outside_project_rejected) ... ok\ntest_raw_failure_preserved_and_protocol_unknown (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_raw_failure_preserved_and_protocol_unknown) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK\n"
+  },
+  "remote_tests": {
+    "exit_code": 0,
+    "output": "test_authorized_path_mapping (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_config_mismatch (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_duplicate_or_missing_raw_outcome (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_duplicate_tasks_or_zero_trials (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_input_not_modified (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_mismatch_fail_closed (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_paths_outside_project_rejected (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_raw_failure_preserved_and_protocol_unknown (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.003s\n\nOK\n"
+  },
+  "analysis/stage1_baseline_acceptance_audit.py check": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "analysis/stage1_baseline_acceptance_audit.py format --check": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "tests/test_baseline_acceptance_audit.py check": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "tests/test_baseline_acceptance_audit.py format --check": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "delivery_hashes": {
+    "analysis/stage1_baseline_acceptance_audit.py": {
+      "sha256": "673a13b02a2e908fa5f05f2b2404edace9a74663fabbac239b7177f6805ef29f",
+      "exact": true
+    },
+    "tests/test_baseline_acceptance_audit.py": {
+      "sha256": "0aa49a7bd25c27c1d8b0506e0b71a9a157bb2bafe5c74b7939eeb3ba094f8b3e",
+      "exact": true
+    },
+    "analysis/stage1_baseline_acceptance_audit_20261010.json": {
+      "sha256": "99c7af56aa539587153ade98a81c999b56822ea0fddb764bcd65d89fb6e45bcb",
+      "exact": true
+    },
+    "analysis/stage1_baseline_acceptance_audit_validated_20261010.json": {
+      "sha256": "c05a7ba74667ff9d8b522c1e6bb7165215bd64ba506e48bd4302fc4fe114844b",
+      "exact": true
+    },
+    "analysis/stage1_baseline_acceptance_decision_20261010.md": {
+      "sha256": "e0289c9c3987a30f633100beedac1758750e9ae76995cf328cbe7453d85aa7ac",
+      "exact": true
+    },
+    "analysis/stage1_baseline_acceptance_remote_tests_20261010.txt": {
+      "sha256": "f2d9fa3b2803a7c635296bca5006af76bbb6c4039f575699f8ca5f0698e6e4b3",
+      "exact": true
+    },
+    "analysis/stage1_baseline_acceptance_remote_checks_20261010.json": {
+      "sha256": "abf396bc3cd96e6e36f4646ea3658bd245a89c3ede2ae33b8d68051da9ccb83b",
+      "exact": true
+    },
+    "context.md": {
+      "sha256": "4b92f949a6fe343b4e7fe19b2ec4ed2373872211213d7d46ed8213bd2af9f891",
+      "exact": true
+    },
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "sha256": "8107405f377cad8db63729f80f6a27b9380eb58bfee1158f3fdcfdc703ae2109",
+      "exact": true
+    },
+    "analysis/stage1_registration_boundary_five_hour_work_plan_20261004.md": {
+      "sha256": "b40f4791ea0a7cd0d2cdf75bd6e1156b30e90e2ba6ff846f47982585acfcea6c",
+      "exact": true
+    }
+  },
+  "original_spec_sha256": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+  "all_passed": true
+}

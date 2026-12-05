@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#1f2937"/>
+    </marker>
+    <style>
+      .title{font-family:Arial,sans-serif;font-size:24px;font-weight:700;fill:#000}
+      .lane{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#000}
+      .head{font-family:Arial,sans-serif;font-size:18px;font-weight:700;fill:#000}
+      .body{font-family:Arial,sans-serif;font-size:15px;fill:#000}
+      .small{font-family:Arial,sans-serif;font-size:14px;fill:#000}
+      .box{stroke:#1f2937;stroke-width:2.5}
+      .arrow{stroke:#1f2937;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="560" fill="#ffffff"/>
+  <text x="700" y="38" text-anchor="middle" class="title">GPU execution and optimization view</text>
+
+  <rect x="38" y="75" width="1324" height="165" rx="22" fill="#f3f6fa" class="box"/>
+  <text x="72" y="112" class="lane">CPU preparation</text>
+  <rect x="72" y="135" width="270" height="75" rx="14" fill="#ffffff" class="box"/>
+  <text x="207" y="164" text-anchor="middle" class="head">Pin and isolate</text>
+  <text x="207" y="190" text-anchor="middle" class="body">sources, roots, caches</text>
+  <path d="M342 172 L395 172" class="arrow"/>
+  <rect x="395" y="135" width="280" height="75" rx="14" fill="#ffffff" class="box"/>
+  <text x="535" y="164" text-anchor="middle" class="head">Select clean node</text>
+  <text x="535" y="190" text-anchor="middle" class="body">memory, util, CPU, PIDs</text>
+  <path d="M675 172 L728 172" class="arrow"/>
+  <rect x="728" y="135" width="280" height="75" rx="14" fill="#ffffff" class="box"/>
+  <text x="868" y="164" text-anchor="middle" class="head">Prepare witness</text>
+  <text x="868" y="190" text-anchor="middle" class="body">unique run + zero inference setup</text>
+  <path d="M1008 172 L1061 172" class="arrow"/>
+  <rect x="1061" y="135" width="245" height="75" rx="14" fill="#fff2cc" class="box"/>
+  <text x="1183" y="164" text-anchor="middle" class="head">Transfer to GPU</text>
+  <text x="1183" y="190" text-anchor="middle" class="body">load policy + components</text>
+
+  <rect x="38" y="265" width="1324" height="165" rx="22" fill="#eef6ef" class="box"/>
+  <text x="72" y="302" class="lane">GPU execution</text>
+  <rect x="72" y="325" width="250" height="75" rx="14" fill="#ffffff" class="box"/>
+  <text x="197" y="354" text-anchor="middle" class="head">Run geometry gate</text>
+  <text x="197" y="380" text-anchor="middle" class="body">correspondence + risk</text>
+  <path d="M322 362 L375 362" class="arrow"/>
+  <polygon points="450,315 520,362 450,409 380,362" fill="#fff2cc" class="box"/>
+  <text x="450" y="357" text-anchor="middle" class="head">Reuse?</text>
+  <text x="450" y="379" text-anchor="middle" class="small">yes / no</text>
+  <path d="M520 362 L580 362" class="arrow"/>
+  <rect x="580" y="325" width="250" height="75" rx="14" fill="#e6f4ea" class="box"/>
+  <text x="705" y="354" text-anchor="middle" class="head">Reuse or recompute</text>
+  <text x="705" y="380" text-anchor="middle" class="body">continue at cache boundary</text>
+  <path d="M830 362 L883 362" class="arrow"/>
+  <rect x="883" y="325" width="220" height="75" rx="14" fill="#ffffff" class="box"/>
+  <text x="993" y="354" text-anchor="middle" class="head">Synchronize</text>
+  <text x="993" y="380" text-anchor="middle" class="body">time end-to-end path</text>
+  <path d="M1103 362 L1156 362" class="arrow"/>
+  <rect x="1156" y="325" width="150" height="75" rx="14" fill="#e8eef7" class="box"/>
+  <text x="1231" y="354" text-anchor="middle" class="head">Measure</text>
+  <text x="1231" y="380" text-anchor="middle" class="body">+ release</text>
+
+  <rect x="160" y="465" width="1080" height="58" rx="14" fill="#f7f7f7" class="box"/>
+  <text x="700" y="490" text-anchor="middle" class="head">End-to-end target: saved attention work must exceed geometry + validation + transport + synchronization overhead</text>
+  <text x="700" y="513" text-anchor="middle" class="small">T_reuse = T_gate + T_cache + T_decode + T_sync; compare against full inference on the same physical GPU.</text>
+</svg>

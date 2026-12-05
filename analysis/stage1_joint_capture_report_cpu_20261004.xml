@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="13" time="4.233" timestamp="2026-10-04T15:34:45.321857+09:00" hostname="user-System-Product-Name-81"><testcase classname="tests.test_joint_capture_report" name="test_joint_reference_binding_verifies_both_cameras_and_conversion" time="0.043" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[identity]" time="0.010" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[count]" time="0.011" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[failed]" time="0.011" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[association]" time="0.011" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[image]" time="0.013" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[camera]" time="0.014" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[unknown_depth]" time="0.017" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[conversion]" time="0.017" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[tensor]" time="0.014" /><testcase classname="tests.test_joint_capture_report" name="test_joint_binding_rejects_unproven_or_changed_evidence[duplicate]" time="0.019" /><testcase classname="tests.test_joint_capture_report" name="test_tensor_loader_rejects_external_or_nonfinite_state" time="0.018" /><testcase classname="tests.test_joint_capture_report" name="test_actual_joint_capture_report_if_available" time="1.815"><failure message="KeyError: 'geometry_primary_metric_depth'">def test_actual_joint_capture_report_if_available():
+        project = Path("/rhome/satyam/projects/georeuse-vla")
+        root = project / "runs/stage1-joint-frame-feature-20261004-host81-gpu1-1528"
+        if not root.exists():
+            pytest.skip("actual capture unavailable on local host")
+&gt;       result = report.analyze(
+            root,
+            project / "runs/stage1-renderer-ray-20261004-host81-gpu1-1453",
+            project / "runs/stage1-vision-projector-shadow-20261003-host81-gpu1-2111",
+        )
+
+tests/test_joint_capture_report.py:174: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+analysis/stage1_joint_capture_report.py:172: in analyze
+    joint = verify_join(root, frames, slots, boundaries)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+root = PosixPath('/rhome/satyam/projects/georeuse-vla/runs/stage1-joint-frame-feature-20261004-host81-gpu1-1528')
+frames = [{'actions': {'dtype': 'float64', 'sha256': 'af160c58f5fafab69070b4c54a8f3437664bf7fa413bb906dd76a8cb46cca333', 'shape...7', 'shape': [3]}, ...}, 'array_sha256': 'c88ff01dc9e084a1572c030f89cbc60dc48a24d5ea2373bdc0c1a35939112c9a', ...}, ...]
+slots = [{'actions': {'dtype': 'float64', 'sha256': 'af160c58f5fafab69070b4c54a8f3437664bf7fa413bb906dd76a8cb46cca333', 'shape...77851d1c93ef0b8cb6b0689fe44fce', 'shape': [224, 224, 3]}], 'envelope_association_known': True, 'episode': 0, ...}, ...]
+boundaries = [{'episode': 0, 'evidence': {'current_images': [{'dtype': 'uint8', 'sha256': '4c2183d66d17204db2f85a70a28d0a7e663671a7...'query': 5, 'reference': 'cache_slots.jsonl#episode=0&amp;query=5&amp;camera=wrist'}]}, 'kind': 'query', 'query': 5, ...}, ...]
+patches = 256
+
+    def verify_join(root, frames, slots, boundaries, *, patches=256):
+        if not frames or len(frames) != len(slots) or len(frames) != len(boundaries):
+            raise ValueError("Joint trace query counts differ")
+        seen, samples, tensor_files = set(), [], []
+        for frame, slot, boundary in zip(frames, slots, boundaries, strict=True):
+            keys = [(row["episode"], row["query"]) for row in (frame, slot, boundary)]
+            key = keys[0]
+            if len(set(keys)) != 1 or key in seen:
+                raise ValueError("Joint query identities differ or repeat")
+            seen.add(key)
+            if not all(row["succeeded"] for row in (frame, slot, boundary)):
+                raise ValueError("Failed query is not a feature reference")
+            if not all(
+                frame[name]
+                for name in (
+                    "source_association_known",
+                    "input_images_unchanged",
+                    "geometry_complete",
+                )
+            ) or not all(
+                slot[name]
+                for name in (
+                    "envelope_association_known",
+                    "input_images_unchanged",
+                    "returned_cache",
+                )
+            ):
+                raise ValueError("Unverified frame/cache association")
+            if frame["actions"] != slot["actions"]:
+                raise ValueError("Frame/cache action fingerprints differ")
+            arrays = verified_arrays(root, frame)
+            images = [image_fingerprint(arrays[f"query_{stream}_rgb"]) for stream in CAMERAS]
+            if images != slot["current_images"] or images != boundary["evidence"]["current_images"]:
+                raise ValueError("Frame images differ from actual feature query")
+            references = slot["frame_references"]
+            if references != boundary["evidence"]["frame_references"]:
+                raise ValueError("Feature frame references differ")
+            if len(references) != 2 or any(
+                (ref["episode"], ref["query"], ref["camera"]) != (*key, stream)
+                for ref, stream in zip(references, CAMERAS, strict=True)
+            ):
+                raise ValueError("Camera/query reference order differs")
+            tensors = load_tensors(root, boundary)
+            if tensors["pixel_values"].ndim != 4 or tensors["pixel_values"].shape[:2] != (1, 12):
+                raise ValueError("Unsupported fused pixel input layout")
+            for name in ("vision", "projected"):
+                if tensors[name].ndim != 3 or tensors[name].shape[:2] != (1, 2 * patches):
+                    raise ValueError("Unsupported camera/patch feature layout")
+            for stream, camera in CAMERAS.items():
+                model = frame["model_sensor_origins"]["streams"][stream]
+                fresh = frame["geometry_sensor_origins"][stream]["origins"]
+                if not all(origin["known"] for origin in (*model.values(), *fresh.values())):
+                    raise ValueError("Unknown same-query sensor or metric lineage")
+                witness = fresh["depth"]["conversion_lineage"]
+                if witness["camera"] != camera or witness["kind"] != "normalized_to_metric_depth":
+                    raise ValueError("Unsupported metric conversion witness")
+                if witness["output_fingerprint"] != json.loads(
+&gt;                   json.dumps(fingerprint(arrays[f"geometry_{stream}_metric_depth"]))
+                ):
+E               KeyError: 'geometry_primary_metric_depth'
+
+analysis/stage1_joint_capture_report.py:106: KeyError</failure></testcase></testsuite></testsuites>

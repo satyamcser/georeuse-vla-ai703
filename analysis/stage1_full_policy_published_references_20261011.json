@@ -1,0 +1,33 @@
+{
+  "retrieved_utc": "2026-10-11T00:10:23.338196+00:00",
+  "scope": "independent published reference preservation before new inference outcomes, not acceptance authority",
+  "openvla_oft_git_commit": "e4287e94541f459edc4feabc4e181f537cd569a8",
+  "files": {
+    "vla_cache_v2.html": {
+      "url": "https://arxiv.org/html/2502.02175v2",
+      "final_url": "https://arxiv.org/html/2502.02175v2",
+      "bytes": 295100,
+      "sha256": "0d4bf48f43c09a781a7a676ccec5611de2416b0d65df6bd209f28abefd2dbc5c",
+      "content_type": "text/html; charset=utf-8",
+      "archive": "artifacts/reference/stage1_published_baselines_20261011/vla_cache_v2.html"
+    },
+    "openvla_oft_v2.html": {
+      "url": "https://arxiv.org/html/2502.19645v2",
+      "final_url": "https://arxiv.org/html/2502.19645v2",
+      "bytes": 326799,
+      "sha256": "cfe53480bce5fdab640f64c7e3bcd030af99ed8b04c0261ca2600b872c9a7444",
+      "content_type": "text/html; charset=utf-8",
+      "archive": "artifacts/reference/stage1_published_baselines_20261011/openvla_oft_v2.html"
+    },
+    "openvla_oft_LIBERO.md": {
+      "url": "https://raw.githubusercontent.com/moojink/openvla-oft/e4287e94541f459edc4feabc4e181f537cd569a8/LIBERO.md",
+      "final_url": "https://raw.githubusercontent.com/moojink/openvla-oft/e4287e94541f459edc4feabc4e181f537cd569a8/LIBERO.md",
+      "bytes": 8962,
+      "sha256": "7c2b73570497ff100604172f24934764a39e3c0007a2a0166ad4d09cacd08917",
+      "content_type": "text/plain; charset=utf-8",
+      "archive": "artifacts/reference/stage1_published_baselines_20261011/openvla_oft_LIBERO.md"
+    }
+  },
+  "acceptance_tolerance_fixed": false,
+  "stage1_certified": false
+}

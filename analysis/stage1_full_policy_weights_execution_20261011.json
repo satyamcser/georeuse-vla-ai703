@@ -1,0 +1,36 @@
+{
+  "scope": "independent four-shard main-policy CPU byte references; no model initialization/GPU",
+  "expected_seconds_upper_estimate": 450,
+  "estimate_basis": "historical15.95GBstream78.84s, two full hashes plus tensor digests; conservative CPU planning estimate, not a proved workload bound",
+  "timeout_seconds": 900,
+  "planned_tensor_entries": 982,
+  "planned_shards": 4,
+  "planned_shard_file_bytes": 15082600832,
+  "planned_model_tensor_bytes": 15082474368,
+  "full_content_hashes_before_after": true,
+  "memory_preflight_kib": {
+    "MemTotal": 131579100,
+    "MemAvailable": 108307460
+  },
+  "prelaunch_pins": {
+    "analysis/stage1_baseline_model_references.py": "6149401f9a3458e0a6c3a77ba5a90d086ff1616c42c8b2bc9c29660bc81b7fb2",
+    "georeuse/experiments/baseline_installed_weights.py": "7eb6ee371b8c339c39812cefb8fb9c9148fb08a1d45e1686f4e78a9acbc50630",
+    "analysis/stage1_baseline_checkpoint_metadata.py": "a084c47a639b13bf8579eb3ed8fdd03fa8056d62f41945b015f6151ab0724924",
+    "analysis/stage1_baseline_component_references.py": "d0e4aea2829ff132a3a48d8146e1af3f486b4dbbf88c8a58774740251d939e5f",
+    "analysis/stage1_baseline_checkpoint_copy_plan_20261010.json": "e3944001e6169c7634736266d841877e1cb0272d65de50ef90af95204d1b6ae3",
+    "analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+    "analysis/stage1_baseline_checkpoint_metadata_actual_20261011.json": "abd0d4722d5a6424e1c65c1073fe734b12786416d279bd22d3d89504c7e2414a",
+    "analysis/stage1_baseline_component_actual_20261011.json": "061d9fec302e8b7b11d53c0d66beb42a0a41de39e3d6c1a1964d9c529e1b6f3e",
+    "analysis/stage1_full_policy_five_hour_plan_delivery_20261011.json": "d80a79be1b813e668fe2cc5e794af43a185601c34c6b22af3d7235bc7d1ad2e7"
+  },
+  "started_utc": "2026-10-11T00:03:11.518620+00:00",
+  "gpu_launches": 0,
+  "private_staging": false,
+  "tensor_payloads_copied_to_evidence": false,
+  "returncode": 0,
+  "stdout": "{\"tensor_count\": 982, \"bytes\": 15082474368}\n",
+  "stderr": "",
+  "seconds": 136.84059218299808,
+  "finished_utc": "2026-10-11T00:05:28.366233+00:00",
+  "prelaunch_pins_unchanged": true
+}

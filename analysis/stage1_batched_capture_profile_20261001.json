@@ -1,0 +1,568 @@
+{
+  "after": {
+    "aggregate": {
+      "episodes": 12,
+      "mean_primary_reuse_pct": 30.65,
+      "mean_step_ms": 250.14278333333334,
+      "mean_wrist_reuse_pct": 32.177499999999995,
+      "std_step_ms": 155.4684005432928,
+      "success_rate": 1.0,
+      "successes": 12
+    },
+    "by_task": {
+      "0": {
+        "episodes": 3,
+        "mean_step_ms": 495.07393333333334,
+        "successes": 3
+      },
+      "1": {
+        "episodes": 3,
+        "mean_step_ms": 213.5143,
+        "successes": 3
+      },
+      "2": {
+        "episodes": 3,
+        "mean_step_ms": 153.99869999999999,
+        "successes": 3
+      },
+      "9": {
+        "episodes": 3,
+        "mean_step_ms": 137.9842,
+        "successes": 3
+      }
+    },
+    "episodes": [
+      {
+        "average_step_ms": 619.3359,
+        "control_frequency_hz": 12.92,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 7,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 208.7272,
+        "control_frequency_hz": 38.33,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 7,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 191.5274,
+        "control_frequency_hz": 41.77,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 7,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 139.8154,
+        "control_frequency_hz": 57.22,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 7,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 519.9677,
+        "control_frequency_hz": 15.39,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 11,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 223.5222,
+        "control_frequency_hz": 35.79,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 11,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 135.3688,
+        "control_frequency_hz": 59.1,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 11,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 136.5828,
+        "control_frequency_hz": 58.57,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 11,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 345.9182,
+        "control_frequency_hz": 23.13,
+        "reported_primary_reuse_pct": 30.2,
+        "reported_wrist_reuse_pct": 32.66,
+        "seed": 13,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 208.2935,
+        "control_frequency_hz": 38.41,
+        "reported_primary_reuse_pct": 32.03,
+        "reported_wrist_reuse_pct": 31.72,
+        "seed": 13,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 135.0999,
+        "control_frequency_hz": 59.22,
+        "reported_primary_reuse_pct": 30.32,
+        "reported_wrist_reuse_pct": 29.72,
+        "seed": 13,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 137.5544,
+        "control_frequency_hz": 58.16,
+        "reported_primary_reuse_pct": 30.05,
+        "reported_wrist_reuse_pct": 34.61,
+        "seed": 13,
+        "success": true,
+        "task_id": 9
+      }
+    ],
+    "kv_trace": {
+      "mean_applied_move_count": 30.666666666666668,
+      "mean_requested_move_count": 30.666666666666668,
+      "record_count": 9
+    },
+    "label": "After batched capture",
+    "root": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-kv-dynamic-wrist-risk-mixed-profile-batched-capture",
+    "timing_trace": {
+      "counts": {
+        "geometry_join_cache_hits": 306,
+        "geometry_join_calls": 288,
+        "kv_move_staging_calls": 153,
+        "kv_move_staging_moves": 276,
+        "selection_count": 288
+      },
+      "record_count": 156,
+      "timing": {
+        "after_get_action_ms": {
+          "mean_all_ms": 0.007601992155496891,
+          "mean_nonzero_ms": 0.007601992155496891,
+          "nonzero_records": 156
+        },
+        "before_get_action_ms": {
+          "mean_all_ms": 6.228421772949589,
+          "mean_nonzero_ms": 6.228421772949589,
+          "nonzero_records": 156
+        },
+        "capture_frame_batch_ms": {
+          "mean_all_ms": 4.367798745918733,
+          "mean_nonzero_ms": 4.367798745918733,
+          "nonzero_records": 156
+        },
+        "capture_frames_ms": {
+          "mean_all_ms": 4.367798745918733,
+          "mean_nonzero_ms": 4.367798745918733,
+          "nonzero_records": 156
+        },
+        "correspondence_ms": {
+          "mean_all_ms": 1.5015017587500505,
+          "mean_nonzero_ms": 1.6266269053125546,
+          "nonzero_records": 144
+        },
+        "correspondence_primary_ms": {
+          "mean_all_ms": 0.7974433306700144,
+          "mean_nonzero_ms": 0.8638969415591823,
+          "nonzero_records": 144
+        },
+        "correspondence_summary_ms": {
+          "mean_all_ms": 0.25089985380570096,
+          "mean_nonzero_ms": 0.27180817495617604,
+          "nonzero_records": 144
+        },
+        "correspondence_wrist_ms": {
+          "mean_all_ms": 0.7103321094734546,
+          "mean_nonzero_ms": 0.7695264519295759,
+          "nonzero_records": 144
+        },
+        "geometry_join_ms": {
+          "mean_all_ms": 1.9622365824687176,
+          "mean_nonzero_ms": 2.125756297674444,
+          "nonzero_records": 144
+        },
+        "geometry_join_primary_ms": {
+          "mean_all_ms": 1.074745277993572,
+          "mean_nonzero_ms": 1.1643073844930365,
+          "nonzero_records": 144
+        },
+        "geometry_join_wrist_ms": {
+          "mean_all_ms": 0.8934645985181515,
+          "mean_nonzero_ms": 0.9679199817279974,
+          "nonzero_records": 144
+        },
+        "kv_move_staging_ms": {
+          "mean_all_ms": 0.4834543662862136,
+          "mean_nonzero_ms": 0.523742230143398,
+          "nonzero_records": 144
+        },
+        "kv_transport_record_ms": {
+          "mean_all_ms": 0.16098406213598374,
+          "mean_nonzero_ms": 2.7903904103570514,
+          "nonzero_records": 9
+        },
+        "model_action_ms": {
+          "mean_all_ms": 433.54496735936175,
+          "mean_nonzero_ms": 433.54496735936175,
+          "nonzero_records": 156
+        },
+        "wrist_risk_decision_ms": {
+          "mean_all_ms": 0.12158858589828014,
+          "mean_nonzero_ms": 0.13172096805647016,
+          "nonzero_records": 144
+        },
+        "wrist_risk_decision_primary_ms": {
+          "mean_all_ms": 0.04472351895693021,
+          "mean_nonzero_ms": 0.048450478870007724,
+          "nonzero_records": 144
+        },
+        "wrist_risk_decision_wrist_ms": {
+          "mean_all_ms": 0.08128761934737365,
+          "mean_nonzero_ms": 0.08806158762632145,
+          "nonzero_records": 144
+        }
+      }
+    }
+  },
+  "before": {
+    "aggregate": {
+      "episodes": 12,
+      "mean_primary_reuse_pct": 30.677500000000002,
+      "mean_step_ms": 263.8394833333333,
+      "mean_wrist_reuse_pct": 31.465,
+      "std_step_ms": 160.5032366214507,
+      "success_rate": 1.0,
+      "successes": 12
+    },
+    "by_task": {
+      "0": {
+        "episodes": 3,
+        "mean_step_ms": 534.6065333333333,
+        "successes": 3
+      },
+      "1": {
+        "episodes": 3,
+        "mean_step_ms": 154.2384,
+        "successes": 3
+      },
+      "2": {
+        "episodes": 3,
+        "mean_step_ms": 181.82983333333334,
+        "successes": 3
+      },
+      "9": {
+        "episodes": 3,
+        "mean_step_ms": 184.68316666666666,
+        "successes": 3
+      }
+    },
+    "episodes": [
+      {
+        "average_step_ms": 590.781,
+        "control_frequency_hz": 13.54,
+        "reported_primary_reuse_pct": 30.39,
+        "reported_wrist_reuse_pct": 29.34,
+        "seed": 7,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 137.3621,
+        "control_frequency_hz": 58.24,
+        "reported_primary_reuse_pct": 31.75,
+        "reported_wrist_reuse_pct": 33.82,
+        "seed": 7,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 137.2473,
+        "control_frequency_hz": 58.29,
+        "reported_primary_reuse_pct": 29.93,
+        "reported_wrist_reuse_pct": 28.52,
+        "seed": 7,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 137.7651,
+        "control_frequency_hz": 58.07,
+        "reported_primary_reuse_pct": 30.64,
+        "reported_wrist_reuse_pct": 34.18,
+        "seed": 7,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 484.8163,
+        "control_frequency_hz": 16.5,
+        "reported_primary_reuse_pct": 30.39,
+        "reported_wrist_reuse_pct": 29.34,
+        "seed": 11,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 147.2982,
+        "control_frequency_hz": 54.31,
+        "reported_primary_reuse_pct": 31.75,
+        "reported_wrist_reuse_pct": 33.82,
+        "seed": 11,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 223.8064,
+        "control_frequency_hz": 35.75,
+        "reported_primary_reuse_pct": 29.93,
+        "reported_wrist_reuse_pct": 28.52,
+        "seed": 11,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 224.6648,
+        "control_frequency_hz": 35.61,
+        "reported_primary_reuse_pct": 30.64,
+        "reported_wrist_reuse_pct": 34.18,
+        "seed": 11,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 528.2223,
+        "control_frequency_hz": 15.15,
+        "reported_primary_reuse_pct": 30.39,
+        "reported_wrist_reuse_pct": 29.34,
+        "seed": 13,
+        "success": true,
+        "task_id": 0
+      },
+      {
+        "average_step_ms": 178.0549,
+        "control_frequency_hz": 44.93,
+        "reported_primary_reuse_pct": 31.75,
+        "reported_wrist_reuse_pct": 33.82,
+        "seed": 13,
+        "success": true,
+        "task_id": 1
+      },
+      {
+        "average_step_ms": 184.4358,
+        "control_frequency_hz": 43.38,
+        "reported_primary_reuse_pct": 29.93,
+        "reported_wrist_reuse_pct": 28.52,
+        "seed": 13,
+        "success": true,
+        "task_id": 2
+      },
+      {
+        "average_step_ms": 191.6196,
+        "control_frequency_hz": 41.75,
+        "reported_primary_reuse_pct": 30.64,
+        "reported_wrist_reuse_pct": 34.18,
+        "seed": 13,
+        "success": true,
+        "task_id": 9
+      }
+    ],
+    "kv_trace": {
+      "mean_applied_move_count": 21.666666666666668,
+      "mean_requested_move_count": 21.666666666666668,
+      "record_count": 9
+    },
+    "label": "Before batched capture",
+    "root": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-kv-dynamic-wrist-risk-mixed-profile-timing",
+    "timing_trace": {
+      "counts": {
+        "geometry_join_cache_hits": 312,
+        "geometry_join_calls": 294,
+        "kv_move_staging_calls": 156,
+        "kv_move_staging_moves": 195,
+        "selection_count": 294
+      },
+      "record_count": 159,
+      "timing": {
+        "after_get_action_ms": {
+          "mean_all_ms": 0.013606499810263796,
+          "mean_nonzero_ms": 0.013606499810263796,
+          "nonzero_records": 159
+        },
+        "before_get_action_ms": {
+          "mean_all_ms": 11.818461371995744,
+          "mean_nonzero_ms": 11.818461371995744,
+          "nonzero_records": 159
+        },
+        "capture_frame_primary_ms": {
+          "mean_all_ms": 5.372611108769036,
+          "mean_nonzero_ms": 5.372611108769036,
+          "nonzero_records": 159
+        },
+        "capture_frame_wrist_ms": {
+          "mean_all_ms": 4.125154448333402,
+          "mean_nonzero_ms": 4.125154448333402,
+          "nonzero_records": 159
+        },
+        "capture_frames_ms": {
+          "mean_all_ms": 9.48841116572701,
+          "mean_nonzero_ms": 9.48841116572701,
+          "nonzero_records": 159
+        },
+        "correspondence_ms": {
+          "mean_all_ms": 1.8012643844451544,
+          "mean_nonzero_ms": 1.948306375012106,
+          "nonzero_records": 147
+        },
+        "correspondence_primary_ms": {
+          "mean_all_ms": 0.98621019355531,
+          "mean_nonzero_ms": 1.0667171481312538,
+          "nonzero_records": 147
+        },
+        "correspondence_summary_ms": {
+          "mean_all_ms": 0.3564150757947058,
+          "mean_nonzero_ms": 0.38551018402284504,
+          "nonzero_records": 147
+        },
+        "correspondence_wrist_ms": {
+          "mean_all_ms": 0.8217519992646182,
+          "mean_nonzero_ms": 0.8888337951229544,
+          "nonzero_records": 147
+        },
+        "geometry_join_ms": {
+          "mean_all_ms": 2.2798810657933823,
+          "mean_nonzero_ms": 2.4659938058581483,
+          "nonzero_records": 147
+        },
+        "geometry_join_primary_ms": {
+          "mean_all_ms": 1.3354538922321122,
+          "mean_nonzero_ms": 1.444470536495958,
+          "nonzero_records": 147
+        },
+        "geometry_join_wrist_ms": {
+          "mean_all_ms": 0.951517531472557,
+          "mean_nonzero_ms": 1.029192432000929,
+          "nonzero_records": 147
+        },
+        "kv_move_staging_ms": {
+          "mean_all_ms": 0.6599437457116895,
+          "mean_nonzero_ms": 0.7138167045452968,
+          "nonzero_records": 147
+        },
+        "kv_transport_record_ms": {
+          "mean_all_ms": 0.27809984419705736,
+          "mean_nonzero_ms": 4.913097247481346,
+          "nonzero_records": 9
+        },
+        "model_action_ms": {
+          "mean_all_ms": 753.0116183894141,
+          "mean_nonzero_ms": 753.0116183894141,
+          "nonzero_records": 159
+        },
+        "wrist_risk_decision_ms": {
+          "mean_all_ms": 0.11009902769477113,
+          "mean_nonzero_ms": 0.11908670342495652,
+          "nonzero_records": 147
+        },
+        "wrist_risk_decision_primary_ms": {
+          "mean_all_ms": 0.05627168729057852,
+          "mean_nonzero_ms": 0.06086529441634003,
+          "nonzero_records": 147
+        },
+        "wrist_risk_decision_wrist_ms": {
+          "mean_all_ms": 0.05852295167791019,
+          "mean_nonzero_ms": 0.06330033548835183,
+          "nonzero_records": 147
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "before_get_action_ms": {
+      "after_mean_ms": 6.228421772949589,
+      "before_mean_ms": 11.818461371995744,
+      "delta_ms": -5.590039599046155,
+      "delta_pct": -47.299216227011996
+    },
+    "capture_frames_ms": {
+      "after_mean_ms": 4.367798745918733,
+      "before_mean_ms": 9.48841116572701,
+      "delta_ms": -5.120612419808277,
+      "delta_pct": -53.967016504347825
+    },
+    "correspondence_ms": {
+      "after_mean_ms": 1.5015017587500505,
+      "before_mean_ms": 1.8012643844451544,
+      "delta_ms": -0.2997626256951038,
+      "delta_pct": -16.64178941657363
+    },
+    "geometry_join_ms": {
+      "after_mean_ms": 1.9622365824687176,
+      "before_mean_ms": 2.2798810657933823,
+      "delta_ms": -0.3176444833246648,
+      "delta_pct": -13.932502361219742
+    },
+    "kv_move_staging_ms": {
+      "after_mean_ms": 0.4834543662862136,
+      "before_mean_ms": 0.6599437457116895,
+      "delta_ms": -0.17648937942547588,
+      "delta_pct": -26.74309447923445
+    },
+    "model_action_ms": {
+      "after_mean_ms": 433.54496735936175,
+      "before_mean_ms": 753.0116183894141,
+      "delta_ms": -319.4666510300524,
+      "delta_pct": -42.42519547219558
+    },
+    "wrist_risk_decision_ms": {
+      "after_mean_ms": 0.12158858589828014,
+      "before_mean_ms": 0.11009902769477113,
+      "delta_ms": 0.011489558203509012,
+      "delta_pct": 10.435658192515245
+    }
+  },
+  "finding": {
+    "main_result": "capture_frames_ms improved from 9.49 ms/query to 4.37 ms/query.",
+    "next_step": "Use the batched path in future Stage 1 runs and look next at geometry join/correspondence if more CPU-side savings are needed.",
+    "summary": "Batched two-camera frame capture preserved 12/12 success and cut measured frame-capture overhead by about half."
+  },
+  "scope": {
+    "date": "2026-10-01",
+    "gpu_training_launched": false,
+    "mode": "kv-transport-inline-filter-dynamic-wrist-risk",
+    "physical_gpu": 7,
+    "seeds": [
+      7,
+      11,
+      13
+    ],
+    "suite": "LIBERO-Spatial",
+    "task_ids": [
+      0,
+      1,
+      2,
+      9
+    ]
+  }
+}

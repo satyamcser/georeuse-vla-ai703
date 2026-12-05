@@ -1,0 +1,20 @@
+{
+  "created_at_utc": "2026-10-12T17:57:07Z",
+  "expired_window_end_utc": "2026-10-12T12:56:25Z",
+  "files": {
+    "GeoReuse-VLA_Working_Implementation_Specification.md": "cf2aa7679ec72a582e3cd2d45c784fb54d1a963fcabdaabf79755aa8a864c941",
+    "analysis/stage1_actual_policy_five_hour_recovery_closeout_20261013.md": "c60ff4b2a12f1039c658f92fb68d859f84bbd0efb7b8740496f3797c88994adf",
+    "analysis/stage1_actual_policy_precloseout_integrity_20261012.json": "7db14ce471fd06b2fe97288eb562cb4b52030b5a7432aabda29f8004a1a667b6",
+    "analysis/stage1_actual_policy_required_status_20261012.json": "5590b2e19467791c4d2acbde8c891bef43ab9e86cc8c951d59ec01055da4bbb4",
+    "analysis/stage1_actual_policy_runtime_source_derivability_20261012.json": "b69b516f8bc173d19672df36727764b6d49b7c957f093e50c18a421e3acde87a",
+    "context.md": "241450590fd80f945fd0ffed31be4ddc1f39e9c0403bae3e433ad1e4ae1d5cac"
+  },
+  "historical_claim_cutoff": "analysis/stage1_actual_policy_precloseout_integrity_20261012.json",
+  "latest_actual_implementation": "1.135",
+  "new_experiments_claimed": 0,
+  "old_automation_deleted_after_expiry": true,
+  "reconstructed_after_expiry": true,
+  "schema": "georeuse-stage1-actual-policy-recovery-closeout-delivery-v1",
+  "scope": "recovery bookkeeping and current read-only recorded-PID/stage-root absence check; no post-deadline experiment claim",
+  "stage1_exit_certified": false
+}

@@ -1,0 +1,13 @@
+{
+  "returncode": 0,
+  "stdout": "2 files reformatted\n",
+  "stderr": "",
+  "before": {
+    "georeuse/experiments/baseline_native_bindings.py": "d3888c7fb3e1c7c70f41921ba8849b049688417ac05bc1bcd3a61cd6dba0cae8",
+    "tests/test_baseline_native_bindings.py": "3843246953cffbf8424f9e04223e4be3d64ec83b135e70593fe33ecd278b1bd1"
+  },
+  "after": {
+    "georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+    "tests/test_baseline_native_bindings.py": "da342fcae73fe09eab7340327b6b6e8ceec597c0e3ca8c76bcebe8322b32ccf1"
+  }
+}

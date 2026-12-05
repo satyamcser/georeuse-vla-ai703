@@ -1,0 +1,71 @@
+{
+  "all_passed": true,
+  "hashes": {
+    "baselines/vla_cache/run_libero_baseline_timing.py": {
+      "sha256": "e33fb53c36f296d0b43050ec701b138695ce8633eadada08fdfdf816ef1dd830",
+      "exact": true
+    },
+    "tests/test_baseline_timing_entry.py": {
+      "sha256": "f7410db35dc9ce7d0833f18b2163286493253fa1f9a4daf26bfd2cf4d4282420",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_entry_cpu_20261010.md": {
+      "sha256": "c6ef62c73d45a59a3cb3949178f6bb475bc19292b684dcfa0d56c442a7b77491",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_entry_initial_20261010.json": {
+      "sha256": "117b58ada804c186637eed3a185c03130bc1ba2fbcf959a31ac74881d0e910f6",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_entry_lint_initial_20261010.json": {
+      "sha256": "6fcba813220ce62e450e26aa4f78bd2e31954b8d7f8f00401da53a1fcb6c4532",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_entry_checks_20261010.json": {
+      "sha256": "7d7142e08d31390274e1ea16520296d7e00db63079dc7d07b8862088da67a618",
+      "exact": true
+    },
+    "context.md": {
+      "sha256": "39200bb7c8d587bff84fca39ef7787bcbb082351a5aac6d78fd47b6e94345d89",
+      "exact": true
+    },
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "sha256": "66ae8a85b66131a2ed599b4bb82007b9178a8c424e1c3eb677fc8344f68494f6",
+      "exact": true
+    },
+    "analysis/stage1_registration_boundary_five_hour_work_plan_20261004.md": {
+      "sha256": "f28be11b20b363dbfe8f6c84299e46e119fdb512809b7e1b85f2fb3161a19ccc",
+      "exact": true
+    },
+    "analysis/stage1_closure_decision_20261010.md": {
+      "sha256": "59e2c0303bbe5c0be277688fa6f80bd7ec17fc06b7232efd4c554c34efaa383b",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_paired_profile.py": {
+      "sha256": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+      "exact": true
+    },
+    "GeoReuse-VLA_Final_Research_Specification.md": {
+      "sha256": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_query_timing.py": {
+      "sha256": "ab2823d3c362917cf0ea254606890b61a9942143e0aedd4fd998abb9f2a665bf",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_report.py": {
+      "sha256": "8fe470a0c47f02024f655bec83a2cf6745021a2a8198fce57b9edd62ee302740",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_subset_eval.py": {
+      "sha256": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+      "exact": true
+    }
+  },
+  "protected_files_unchanged": true,
+  "gpu_launches": 0,
+  "own_active_jobs": [],
+  "baseline_entry_cpu_integrated": true,
+  "actual_backend_validated": false,
+  "gpu_launch_cli_provided": false
+}

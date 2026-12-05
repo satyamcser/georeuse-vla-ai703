@@ -1,0 +1,12 @@
+{
+  "declared_at_utc": "2026-10-12T18:38:00Z",
+  "gpu_launch_authorized": false,
+  "policy_objects_constructed": 0,
+  "schema": "stage1-actual-runtime-observer-pins-v1",
+  "scope": "independent source-only pins for external FullPolicyReader observer callables",
+  "source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/random.py": "ce80a2471965e64ae93caea14490f16850432e65dce87f15edfe25b6f562f8d1",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/cuda/__init__.py": "9fa60f6cd72cb8eb7aa599fced3febf6c43739b483458a7304763d060b61f54d"
+  },
+  "stage1_exit_certified": false
+}

@@ -1,0 +1,224 @@
+{
+  "basis_sha256": {
+    "GeoReuse-VLA_Final_Research_Specification.md": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+    "analysis/stage1_baseline_acceptance_audit_validated_20261010.json": "c05a7ba74667ff9d8b522c1e6bb7165215bd64ba506e48bd4302fc4fe114844b",
+    "artifacts/remote/pinned_run_libero_eval_temporal_audit_20261003.py": "b265b241a608138ce09a4426312fe6eb32a6327af2c1b45377677c6723ec1cf8",
+    "baselines/vla_cache/run_libero_paired_profile.py": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9"
+  },
+  "cases": [
+    {
+      "case_id": "case-00-full-inference-seed-7",
+      "episode_records": 50,
+      "georeuse_cache_mode": "off",
+      "initial_state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "full-inference",
+      "num_trials_per_task": 5,
+      "seed": 7,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "temporal_frame_protocol": "faithful-upstream",
+      "use_vla_cache": false
+    },
+    {
+      "case_id": "case-01-cache-seed-7",
+      "episode_records": 50,
+      "georeuse_cache_mode": "off",
+      "initial_state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "cache",
+      "num_trials_per_task": 5,
+      "seed": 7,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "temporal_frame_protocol": "faithful-upstream",
+      "use_vla_cache": true
+    },
+    {
+      "case_id": "case-02-cache-seed-11",
+      "episode_records": 50,
+      "georeuse_cache_mode": "off",
+      "initial_state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "cache",
+      "num_trials_per_task": 5,
+      "seed": 11,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "temporal_frame_protocol": "faithful-upstream",
+      "use_vla_cache": true
+    },
+    {
+      "case_id": "case-03-full-inference-seed-11",
+      "episode_records": 50,
+      "georeuse_cache_mode": "off",
+      "initial_state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "full-inference",
+      "num_trials_per_task": 5,
+      "seed": 11,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "temporal_frame_protocol": "faithful-upstream",
+      "use_vla_cache": false
+    },
+    {
+      "case_id": "case-04-full-inference-seed-13",
+      "episode_records": 50,
+      "georeuse_cache_mode": "off",
+      "initial_state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "full-inference",
+      "num_trials_per_task": 5,
+      "seed": 13,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "temporal_frame_protocol": "faithful-upstream",
+      "use_vla_cache": false
+    },
+    {
+      "case_id": "case-05-cache-seed-13",
+      "episode_records": 50,
+      "georeuse_cache_mode": "off",
+      "initial_state_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "label": "cache",
+      "num_trials_per_task": 5,
+      "seed": 13,
+      "task_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "temporal_frame_protocol": "faithful-upstream",
+      "use_vla_cache": true
+    }
+  ],
+  "dependence_warning": "Seed repeats share the same task/initial-state index; do not count them as new initial states",
+  "episode_records_per_mode": 150,
+  "episode_records_total": 300,
+  "expected_duration_seconds": null,
+  "formal_reference_target": null,
+  "formal_reproduction_tolerance": null,
+  "launch_blockers": [
+    "Formal reference and tolerance unresolved; engineering coverage cannot certify original Stage 1",
+    "Existing paired timing runner rejects no-cache and trials != 1; separate CPU-validated integration required",
+    "Five distinct initial-state indices per task must be present and content-pinned before any launch",
+    "Expected duration and task timeout envelope not validated; never split a >1h job merely to evade approval",
+    "Fresh seven-host inventory, immediate UUID/idle guards and deadline fit required at launch time"
+  ],
+  "launch_ready": false,
+  "matched_task_state_seed_cells": 150,
+  "quality_reporting": {
+    "all_failures_retained": true,
+    "parity_claim_allowed": false,
+    "pool_historical_pilot": false,
+    "primary_unit": "task/initial-state index, with seed repeats kept in that cluster",
+    "report_per_task_state_seed": true
+  },
+  "scope": "engineering_coverage_only_not_formal_reproduction",
+  "source_sha256": "0bd3efb0f9fe5ec9fda0322bcbaadb09f7c4ba9c130d7ed3840aa6d82283c530",
+  "stage1_exit_certified": false,
+  "status": "proposal_not_launchable",
+  "timing_reporting": {
+    "pair_unit": "task/state/seed",
+    "percentiles": [
+      50,
+      95,
+      99
+    ],
+    "physical_gpu": "same UUID, sequential conditions",
+    "scope": "CUDA-synchronized full get_action wall time; record I/O excluded",
+    "threshold_for_success": null,
+    "timing_is_not_control_step_or_full_episode_latency": true,
+    "warmup_rule": "Keep all queries; exclude first 3 process queries and first 2 queries per task from warmed distribution"
+  },
+  "unique_task_initial_state_indices_per_mode": 50
+}

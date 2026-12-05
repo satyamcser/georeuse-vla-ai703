@@ -1,0 +1,809 @@
+{
+  "scope": "source-derived required Python role reference, not live backend evidence",
+  "contracts": {
+    "full_inference": {
+      "scope": "unwrapped fused OpenVLA L1/proprio required Python roles only",
+      "fields": {
+        "cfg": {
+          "model_family": "openvla",
+          "use_l1_regression": true,
+          "use_proprio": true,
+          "use_diffusion": false,
+          "use_film": false,
+          "load_in_8bit": false,
+          "load_in_4bit": false,
+          "num_images_in_input": 2,
+          "use_vla_cache": false,
+          "unnorm_key": "libero_spatial_no_noops"
+        },
+        "model": {
+          "llm_dim": 4096,
+          "pad_token_id": 32000,
+          "vocab_size": 32000,
+          "norm_stats": {
+            "libero_spatial_no_noops": {
+              "action": {
+                "mean": [
+                  0.15312479436397552,
+                  0.13707277178764343,
+                  -0.15526802837848663,
+                  -0.005176450591534376,
+                  -0.01120874285697937,
+                  -0.020194264128804207,
+                  0.4578818082809448
+                ],
+                "std": [
+                  0.41272708773612976,
+                  0.34724321961402893,
+                  0.50869220495224,
+                  0.037266165018081665,
+                  0.07244449853897095,
+                  0.05762382969260216,
+                  0.49827873706817627
+                ],
+                "max": [
+                  0.9375,
+                  0.9375,
+                  0.9375,
+                  0.1971428543329239,
+                  0.33642858266830444,
+                  0.375,
+                  1.0
+                ],
+                "min": [
+                  -0.9375,
+                  -0.9375,
+                  -0.9375,
+                  -0.1875,
+                  -0.3675000071525574,
+                  -0.36000001430511475,
+                  0.0
+                ],
+                "q01": [
+                  -0.7454732114076613,
+                  -0.6616071462631226,
+                  -0.9375,
+                  -0.1071428582072258,
+                  -0.20678570866584778,
+                  -0.1842857152223587,
+                  0.0
+                ],
+                "q99": [
+                  0.9375,
+                  0.8758928775787354,
+                  0.9321428537368774,
+                  0.1039285734295845,
+                  0.17678570747375488,
+                  0.14571428298950195,
+                  1.0
+                ],
+                "mask": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false
+                ]
+              },
+              "proprio": {
+                "mean": [
+                  -0.024462558329105377,
+                  0.106529600918293,
+                  1.0580483675003052,
+                  3.0628468990325928,
+                  -0.10464039444923401,
+                  0.08307311683893204,
+                  0.01995457336306572,
+                  -0.020162804052233696
+                ],
+                "std": [
+                  0.1101478561758995,
+                  0.13784688711166382,
+                  0.1044282391667366,
+                  0.10451053828001022,
+                  0.4112098217010498,
+                  0.2176690548658371,
+                  0.017260896041989326,
+                  0.0171116404235363
+                ],
+                "max": [
+                  0.1759040206670761,
+                  0.3904820382595062,
+                  1.3290715217590332,
+                  3.4566118717193604,
+                  1.2268599271774292,
+                  1.0429412126541138,
+                  0.041053611785173416,
+                  0.000775813648942858
+                ],
+                "min": [
+                  -0.3095473051071167,
+                  -0.29250794649124146,
+                  0.9095591306686401,
+                  2.497488260269165,
+                  -1.8006486892700195,
+                  -0.7207611203193665,
+                  -0.0004703797458205372,
+                  -0.041536275297403336
+                ],
+                "q01": [
+                  -0.2727657300233841,
+                  -0.23721413239836692,
+                  0.9160063165426254,
+                  2.77949666261673,
+                  -1.3187511622905732,
+                  -0.41989982962608335,
+                  0.001503719249740243,
+                  -0.03989770736545324
+                ],
+                "q99": [
+                  0.13529365032911292,
+                  0.3629165390133857,
+                  1.2862326657772063,
+                  3.2829698753356933,
+                  0.9332760351896285,
+                  0.6325724506378171,
+                  0.039933966137468815,
+                  -0.001671919699292631
+                ]
+              },
+              "num_transitions": 52970,
+              "num_trajectories": 432
+            }
+          }
+        },
+        "vision": {
+          "num_images_in_input": 2,
+          "use_fused_vision_backbone": true,
+          "embed_dim": 2176
+        },
+        "projector": {
+          "use_fused_vision_backbone": true,
+          "vision_dim": 2176,
+          "llm_dim": 4096
+        },
+        "proprio": {
+          "llm_dim": 4096,
+          "proprio_dim": 7
+        },
+        "head": {
+          "action_dim": 7
+        },
+        "featurizer": {
+          "embed_dim": 1024
+        },
+        "fused_featurizer": {
+          "embed_dim": 1152
+        },
+        "model_config": {
+          "use_fused_vision_backbone": true,
+          "image_sizes": [
+            224,
+            224
+          ],
+          "timm_model_ids": [
+            "vit_large_patch14_reg4_dinov2.lvd142m",
+            "vit_so400m_patch14_siglip_224"
+          ],
+          "timm_override_act_layers": [
+            null,
+            null
+          ],
+          "pad_token_id": 32000,
+          "pad_to_multiple_of": 64,
+          "n_action_bins": 256
+        },
+        "text_config": {
+          "hidden_size": 4096,
+          "intermediate_size": 11008,
+          "num_hidden_layers": 32,
+          "num_attention_heads": 32,
+          "num_key_value_heads": 32,
+          "vocab_size": 32064,
+          "pad_token_id": 32000,
+          "max_position_embeddings": 2048,
+          "head_dim": 128,
+          "rope_theta": 10000.0,
+          "rope_scaling": null,
+          "use_cache": true
+        },
+        "language_config": {
+          "hidden_size": 4096,
+          "intermediate_size": 11008,
+          "num_hidden_layers": 32,
+          "num_attention_heads": 32,
+          "num_key_value_heads": 32,
+          "vocab_size": 32064,
+          "pad_token_id": 32000,
+          "max_position_embeddings": 2048,
+          "head_dim": 128,
+          "rope_theta": 10000.0,
+          "rope_scaling": null,
+          "use_cache": true,
+          "_attn_implementation_internal": "sdpa"
+        },
+        "image_processor": {
+          "use_fused_vision_backbone": true,
+          "image_resize_strategy": "resize-naive",
+          "input_sizes": [
+            [
+              3,
+              224,
+              224
+            ],
+            [
+              3,
+              224,
+              224
+            ]
+          ],
+          "interpolations": [
+            "bicubic",
+            "bicubic"
+          ],
+          "means": [
+            [
+              0.485,
+              0.456,
+              0.406
+            ],
+            [
+              0.5,
+              0.5,
+              0.5
+            ]
+          ],
+          "stds": [
+            [
+              0.229,
+              0.224,
+              0.225
+            ],
+            [
+              0.5,
+              0.5,
+              0.5
+            ]
+          ],
+          "tvf_resize_params": [
+            {
+              "antialias": true,
+              "interpolation": 3,
+              "max_size": null,
+              "size": [
+                224,
+                224
+              ]
+            },
+            {
+              "antialias": true,
+              "interpolation": 3,
+              "max_size": null,
+              "size": [
+                224,
+                224
+              ]
+            }
+          ],
+          "tvf_crop_params": [
+            {
+              "output_size": [
+                224,
+                224
+              ]
+            },
+            {
+              "output_size": [
+                224,
+                224
+              ]
+            }
+          ],
+          "tvf_normalize_params": [
+            {
+              "inplace": false,
+              "mean": [
+                0.484375,
+                0.455078125,
+                0.40625
+              ],
+              "std": [
+                0.228515625,
+                0.2236328125,
+                0.224609375
+              ]
+            },
+            {
+              "inplace": false,
+              "mean": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "std": [
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "tvf_do_letterbox": false,
+          "tvf_letterbox_fill": null
+        },
+        "tokenizer": {
+          "_add_bos_token": true,
+          "_add_eos_token": false,
+          "legacy": false,
+          "model_max_length": 2048,
+          "padding_side": "right",
+          "truncation_side": "right"
+        }
+      },
+      "decoder_layers": 32,
+      "vision_blocks": [
+        24,
+        27
+      ],
+      "attention_class": "LlamaSdpaAttention"
+    },
+    "faithful_cache": {
+      "scope": "unwrapped fused OpenVLA L1/proprio required Python roles only",
+      "fields": {
+        "cfg": {
+          "model_family": "openvla",
+          "use_l1_regression": true,
+          "use_proprio": true,
+          "use_diffusion": false,
+          "use_film": false,
+          "load_in_8bit": false,
+          "load_in_4bit": false,
+          "num_images_in_input": 2,
+          "use_vla_cache": true,
+          "unnorm_key": "libero_spatial_no_noops"
+        },
+        "model": {
+          "llm_dim": 4096,
+          "pad_token_id": 32000,
+          "vocab_size": 32000,
+          "norm_stats": {
+            "libero_spatial_no_noops": {
+              "action": {
+                "mean": [
+                  0.15312479436397552,
+                  0.13707277178764343,
+                  -0.15526802837848663,
+                  -0.005176450591534376,
+                  -0.01120874285697937,
+                  -0.020194264128804207,
+                  0.4578818082809448
+                ],
+                "std": [
+                  0.41272708773612976,
+                  0.34724321961402893,
+                  0.50869220495224,
+                  0.037266165018081665,
+                  0.07244449853897095,
+                  0.05762382969260216,
+                  0.49827873706817627
+                ],
+                "max": [
+                  0.9375,
+                  0.9375,
+                  0.9375,
+                  0.1971428543329239,
+                  0.33642858266830444,
+                  0.375,
+                  1.0
+                ],
+                "min": [
+                  -0.9375,
+                  -0.9375,
+                  -0.9375,
+                  -0.1875,
+                  -0.3675000071525574,
+                  -0.36000001430511475,
+                  0.0
+                ],
+                "q01": [
+                  -0.7454732114076613,
+                  -0.6616071462631226,
+                  -0.9375,
+                  -0.1071428582072258,
+                  -0.20678570866584778,
+                  -0.1842857152223587,
+                  0.0
+                ],
+                "q99": [
+                  0.9375,
+                  0.8758928775787354,
+                  0.9321428537368774,
+                  0.1039285734295845,
+                  0.17678570747375488,
+                  0.14571428298950195,
+                  1.0
+                ],
+                "mask": [
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  true,
+                  false
+                ]
+              },
+              "proprio": {
+                "mean": [
+                  -0.024462558329105377,
+                  0.106529600918293,
+                  1.0580483675003052,
+                  3.0628468990325928,
+                  -0.10464039444923401,
+                  0.08307311683893204,
+                  0.01995457336306572,
+                  -0.020162804052233696
+                ],
+                "std": [
+                  0.1101478561758995,
+                  0.13784688711166382,
+                  0.1044282391667366,
+                  0.10451053828001022,
+                  0.4112098217010498,
+                  0.2176690548658371,
+                  0.017260896041989326,
+                  0.0171116404235363
+                ],
+                "max": [
+                  0.1759040206670761,
+                  0.3904820382595062,
+                  1.3290715217590332,
+                  3.4566118717193604,
+                  1.2268599271774292,
+                  1.0429412126541138,
+                  0.041053611785173416,
+                  0.000775813648942858
+                ],
+                "min": [
+                  -0.3095473051071167,
+                  -0.29250794649124146,
+                  0.9095591306686401,
+                  2.497488260269165,
+                  -1.8006486892700195,
+                  -0.7207611203193665,
+                  -0.0004703797458205372,
+                  -0.041536275297403336
+                ],
+                "q01": [
+                  -0.2727657300233841,
+                  -0.23721413239836692,
+                  0.9160063165426254,
+                  2.77949666261673,
+                  -1.3187511622905732,
+                  -0.41989982962608335,
+                  0.001503719249740243,
+                  -0.03989770736545324
+                ],
+                "q99": [
+                  0.13529365032911292,
+                  0.3629165390133857,
+                  1.2862326657772063,
+                  3.2829698753356933,
+                  0.9332760351896285,
+                  0.6325724506378171,
+                  0.039933966137468815,
+                  -0.001671919699292631
+                ]
+              },
+              "num_transitions": 52970,
+              "num_trajectories": 432
+            }
+          }
+        },
+        "vision": {
+          "num_images_in_input": 2,
+          "use_fused_vision_backbone": true,
+          "embed_dim": 2176
+        },
+        "projector": {
+          "use_fused_vision_backbone": true,
+          "vision_dim": 2176,
+          "llm_dim": 4096
+        },
+        "proprio": {
+          "llm_dim": 4096,
+          "proprio_dim": 7
+        },
+        "head": {
+          "action_dim": 7
+        },
+        "featurizer": {
+          "embed_dim": 1024
+        },
+        "fused_featurizer": {
+          "embed_dim": 1152
+        },
+        "model_config": {
+          "use_fused_vision_backbone": true,
+          "image_sizes": [
+            224,
+            224
+          ],
+          "timm_model_ids": [
+            "vit_large_patch14_reg4_dinov2.lvd142m",
+            "vit_so400m_patch14_siglip_224"
+          ],
+          "timm_override_act_layers": [
+            null,
+            null
+          ],
+          "pad_token_id": 32000,
+          "pad_to_multiple_of": 64,
+          "n_action_bins": 256
+        },
+        "text_config": {
+          "hidden_size": 4096,
+          "intermediate_size": 11008,
+          "num_hidden_layers": 32,
+          "num_attention_heads": 32,
+          "num_key_value_heads": 32,
+          "vocab_size": 32064,
+          "pad_token_id": 32000,
+          "max_position_embeddings": 2048,
+          "head_dim": 128,
+          "rope_theta": 10000.0,
+          "rope_scaling": null,
+          "use_cache": true
+        },
+        "language_config": {
+          "hidden_size": 4096,
+          "intermediate_size": 11008,
+          "num_hidden_layers": 32,
+          "num_attention_heads": 32,
+          "num_key_value_heads": 32,
+          "vocab_size": 32064,
+          "pad_token_id": 32000,
+          "max_position_embeddings": 2048,
+          "head_dim": 128,
+          "rope_theta": 10000.0,
+          "rope_scaling": null,
+          "use_cache": true,
+          "_attn_implementation_internal": "sdpa"
+        },
+        "image_processor": {
+          "use_fused_vision_backbone": true,
+          "image_resize_strategy": "resize-naive",
+          "input_sizes": [
+            [
+              3,
+              224,
+              224
+            ],
+            [
+              3,
+              224,
+              224
+            ]
+          ],
+          "interpolations": [
+            "bicubic",
+            "bicubic"
+          ],
+          "means": [
+            [
+              0.485,
+              0.456,
+              0.406
+            ],
+            [
+              0.5,
+              0.5,
+              0.5
+            ]
+          ],
+          "stds": [
+            [
+              0.229,
+              0.224,
+              0.225
+            ],
+            [
+              0.5,
+              0.5,
+              0.5
+            ]
+          ],
+          "tvf_resize_params": [
+            {
+              "antialias": true,
+              "interpolation": 3,
+              "max_size": null,
+              "size": [
+                224,
+                224
+              ]
+            },
+            {
+              "antialias": true,
+              "interpolation": 3,
+              "max_size": null,
+              "size": [
+                224,
+                224
+              ]
+            }
+          ],
+          "tvf_crop_params": [
+            {
+              "output_size": [
+                224,
+                224
+              ]
+            },
+            {
+              "output_size": [
+                224,
+                224
+              ]
+            }
+          ],
+          "tvf_normalize_params": [
+            {
+              "inplace": false,
+              "mean": [
+                0.484375,
+                0.455078125,
+                0.40625
+              ],
+              "std": [
+                0.228515625,
+                0.2236328125,
+                0.224609375
+              ]
+            },
+            {
+              "inplace": false,
+              "mean": [
+                0.5,
+                0.5,
+                0.5
+              ],
+              "std": [
+                0.5,
+                0.5,
+                0.5
+              ]
+            }
+          ],
+          "tvf_do_letterbox": false,
+          "tvf_letterbox_fill": null
+        },
+        "tokenizer": {
+          "_add_bos_token": true,
+          "_add_eos_token": false,
+          "legacy": false,
+          "model_max_length": 2048,
+          "padding_side": "right",
+          "truncation_side": "right"
+        }
+      },
+      "decoder_layers": 32,
+      "vision_blocks": [
+        24,
+        27
+      ],
+      "attention_class": "LlamaSdpaAttention"
+    }
+  },
+  "vision_dimensions_depths": [
+    1024,
+    1152,
+    24,
+    27
+  ],
+  "source_files": {
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/processing_prismatic.py": {
+      "sha256": "2474a5c3fdd4ff15234924636dc0ead6419c89f49699193be47dbb87510a5425",
+      "bytes": 12713,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/processing_prismatic.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/configuration_prismatic.py": {
+      "sha256": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+      "bytes": 5865,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/configuration_prismatic.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/action_heads.py": {
+      "sha256": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+      "bytes": 9053,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/action_heads.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/projectors.py": {
+      "sha256": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+      "bytes": 1873,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/projectors.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/vla/constants.py": {
+      "sha256": "5b53c3a07cf1ed27bf94a88da9929e82818792d6fdc32343d133afea1a0acf3d",
+      "bytes": 2712,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/vla/constants.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/processing_utils.py": {
+      "sha256": "66813329dbf7de5558b14c086a1c8bf8642c217e05d4818a0649455989649fcc",
+      "bytes": 54234,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/processing_utils.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/configuration_utils.py": {
+      "sha256": "98058b565aa4cf1505ecea5a25fcf3e815d9dd432ad0d387158edf0413bb5318",
+      "bytes": 57153,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/configuration_utils.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py": {
+      "sha256": "4b74573ec9f4c1620606dbef545844f521db6df96cf1ef6f9c84002651f54367",
+      "bytes": 39835,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/tokenization_utils_fast.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/tokenization_utils_base.py": {
+      "sha256": "5cc71b8c77e1affc7c8b85b74117d87cbe7db25fd0ef9e4dc0fef4aa76544141",
+      "bytes": 207053,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/tokenization_utils_base.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py": {
+      "sha256": "52ec7e10a051e5bb9b7f39af2ebca5c7e7f5e138043b458eba5633fc7f34ec1e",
+      "bytes": 11147,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/configuration_llama.py": {
+      "sha256": "61154d95e6be71d68279e60450a0e56a748f96dcc6efe39e7295db5f07d43832",
+      "bytes": 11723,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/configuration_llama.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py": {
+      "sha256": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+      "bytes": 116863,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py": {
+      "sha256": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84",
+      "bytes": 2615,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/__init__.py": {
+      "sha256": "92c988289b8c225a92f25e487ad5d7a1eb7e326eec0fedfc6b75e6f04d85e32f",
+      "bytes": 210,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/safetensors/__init__.py"
+    }
+  },
+  "input_files": {
+    "config.json": {
+      "archive": "artifacts/remote/baseline_prismatic_provider_configs_20261011/config.json",
+      "source": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/config.json",
+      "sha256": "bcb688a66f3e94a42311b77d37b7e1484886701f7b2aa8e36d165dfccac92ae6",
+      "bytes": 60711
+    },
+    "preprocessor_config.json": {
+      "archive": "artifacts/remote/baseline_prismatic_provider_configs_20261011/preprocessor_config.json",
+      "source": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/preprocessor_config.json",
+      "sha256": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+      "bytes": 1650
+    },
+    "tokenizer_config.json": {
+      "archive": "artifacts/remote/baseline_prismatic_provider_configs_20261011/tokenizer_config.json",
+      "source": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer_config.json",
+      "sha256": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea",
+      "bytes": 1192
+    },
+    "dataset_statistics.json": {
+      "archive": "artifacts/remote/baseline_prismatic_provider_configs_20261011/dataset_statistics.json",
+      "source": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/dataset_statistics.json",
+      "sha256": "3f8b7854c8634ea6ccfd6ef6b8f983e3b30b067c2cdaf690b152c0899d5d9282",
+      "bytes": 2957
+    }
+  },
+  "attention_branch": "sdpa",
+  "attention_branch_live_validated": false,
+  "actual_model_loader_validated": false,
+  "checkpoint_consumption_verified": false,
+  "gpu_launch_authorized": false,
+  "stage1_exit_certified": false
+}

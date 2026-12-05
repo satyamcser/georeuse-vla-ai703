@@ -1,0 +1,54 @@
+{
+  "precheck_source_hashes": {
+    "analysis/stage1_baseline_component_installation.py": "b2a0b3e35988fad7b8fe9caee8dcc3b20f9c98087aa03f180a67d8b5d192212d",
+    "tests/test_baseline_component_installation.py": "da1ce508c2cceb043f6540c3fa5406458b13c424cc048b588f5ea3000e29e112",
+    "analysis/stage1_baseline_component_references.py": "d0e4aea2829ff132a3a48d8146e1af3f486b4dbbf88c8a58774740251d939e5f",
+    "tests/test_baseline_component_references.py": "61206022861a34465bf3e431d1f3f7b98c94242a00bdde5a8ed37bf43b4aa0ca",
+    "analysis/stage1_baseline_checkpoint_metadata.py": "a084c47a639b13bf8579eb3ed8fdd03fa8056d62f41945b015f6151ab0724924",
+    "tests/test_baseline_checkpoint_metadata.py": "060622768d8cf4d595d4f86148d4a2d08f8d990f81d80259c8f9e0610bfe7edb",
+    "analysis/stage1_baseline_checkpoint_copy_plan_20261010.json": "e3944001e6169c7634736266d841877e1cb0272d65de50ef90af95204d1b6ae3",
+    "tests/test_baseline_prismatic_entry.py": "7a432e2d74701d69a3daff5a2153535460c78cbb6b1db16f4381b7d0f1a793e3",
+    "georeuse/experiments/baseline_prismatic_runtime.py": "8b7e2c9e228410903493217ced64855297e11bfb33e5edb3d1df9ccc52239da6",
+    "tests/test_baseline_prismatic_runtime.py": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+    "analysis/stage1_baseline_prismatic_contract.py": "d8319cf714317302c25a6a90d26d011557c58eb5ec9eaa639dd026ca91f0bc6f",
+    "analysis/stage1_baseline_prismatic_cpu_probe.py": "f36ae5eb310f1c7635e6572214beefd51312bbc6e86c2b5e5f98d5796219d188",
+    "georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+    "tests/test_baseline_native_bindings.py": "da342fcae73fe09eab7340327b6b6e8ceec597c0e3ca8c76bcebe8322b32ccf1",
+    "baselines/vla_cache/run_libero_private_baseline.py": "67636efe902a8f5c1e17726ec5349b75991af73093f5f6bc3955e7428e968b3e",
+    "tests/test_baseline_private_entry.py": "5ff6d9fa35c6ca9a22f049df1d979a3616af6b96ec225a22ab50b8882db2338b",
+    "georeuse/experiments/baseline_runtime_graph.py": "bfeafbe6b137cd225a3ba02f2807bf46fc08f14b256d3bc3a0c46f1071d083b0",
+    "tests/test_baseline_runtime_graph.py": "4f18e21aaf54aa936638c359f771847e3164967a18193e2712ce2d776a407aff",
+    "georeuse/experiments/baseline_runtime_capture.py": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+    "tests/test_baseline_runtime_capture.py": "33d430cbdfbe060c1d2147d757bd8e40dd1a8a39bee4cd8e3f7ca288036e6d47",
+    "georeuse/experiments/baseline_checkpoint_calls.py": "df547ed07deb6b0132e52380de16909923a5f883ff3f13198e095b79db01d999",
+    "tests/test_baseline_checkpoint_calls.py": "168a1a3a7ebf2c0ee92886fcc00dd8b0afea7c53baaf9b8d741d2544efbfc0c1",
+    "analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+    "GeoReuse-VLA_Final_Research_Specification.md": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+    "baselines/vla_cache/run_libero_subset_eval.py": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+    "baselines/vla_cache/run_libero_paired_profile.py": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+    "pyproject.toml": "889c938fc1b582d2c0c1dceec2524ac4e1c0988d0f85ffd033d5febd73bc1ae7"
+  },
+  "remote_tests": {
+    "returncode": 1,
+    "stdout": "",
+    "stderr": "======================================================================\nERROR: test_foreign_loader_hook_rejects_before_file_or_hook_access (test_baseline_component_installation.ComponentInstallationTests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_component_installation.py\", line 99, in test_foreign_loader_hook_rejects_before_file_or_hook_access\n    hook = module.register_load_state_dict_pre_hook(lambda *args: called.append(True))\n  File \"/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/module.py\", line 1688, in __getattr__\n    raise AttributeError(f\"'{type(self).__name__}' object has no attribute '{name}'\")\nAttributeError: 'Linear' object has no attribute 'register_load_state_dict_pre_hook'\n\n----------------------------------------------------------------------\nRan 291 tests in 11.433s\n\nFAILED (errors=1)\n"
+  },
+  "ruff": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (103 > 100)\n   --> analysis/stage1_baseline_component_installation.py:216:101\n    |\n214 |             raise ValueError(\"CPU component source/image changed during installation\")\n215 |     return {\n216 |         \"scope\": \"pinned exact class-definition AST plus actual Torch CPU component installation only\",\n    |                                                                                                     ^^^\n217 |         \"components\": records,\n218 |         \"source_pins\": sources,\n    |\n\nFound 1 error.\n",
+    "stderr": ""
+  },
+  "format": {
+    "returncode": 0,
+    "stdout": "17 files already formatted\n",
+    "stderr": ""
+  },
+  "source_hashes_unchanged": true,
+  "all_passed": false,
+  "gpu_launches": 0,
+  "local_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 291 tests in 1.700s\n\nOK\n"
+  }
+}

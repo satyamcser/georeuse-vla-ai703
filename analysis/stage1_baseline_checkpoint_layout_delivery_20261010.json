@@ -1,0 +1,95 @@
+{
+  "all_passed": true,
+  "hashes": {
+    "georeuse/experiments/baseline_checkpoint_layout.py": {
+      "sha256": "4f79e866374d7a29f9eca826b1174d80b510bde605c2849be500ab743935dd9e",
+      "exact": true
+    },
+    "tests/test_baseline_checkpoint_layout.py": {
+      "sha256": "d575e937be05d4ab0fabf64be7b1f6cc8a0a6b4fb1876730de581fc4bfc3b135",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_copy_plan_20261010.json": {
+      "sha256": "e3944001e6169c7634736266d841877e1cb0272d65de50ef90af95204d1b6ae3",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_layout_cpu_20261010.md": {
+      "sha256": "a2e09f6ee58bfc85d91b9160811e16684ef5e7f2d5a228567ac873e0b87dd56d",
+      "exact": true
+    },
+    "context.md": {
+      "sha256": "85335b0e065b054f7cc27aafbb95d1d0d66fde3b4ff4dbda5e14cbae423dbc51",
+      "exact": true
+    },
+    "GeoReuse-VLA_Working_Implementation_Specification.md": {
+      "sha256": "20002f9dd3dcff39bcd554d2ae8df345e260b90a3d61064e87fb9247af327b05",
+      "exact": true
+    },
+    "analysis/stage1_registration_boundary_five_hour_work_plan_20261004.md": {
+      "sha256": "abdbcd78f51b540632f7ba3abf63f74fb7527224a25a1b0662e5f07269b964c2",
+      "exact": true
+    },
+    "analysis/stage1_closure_decision_20261010.md": {
+      "sha256": "525aaebfaa87708fd2ead8dc7ae414d87b2ec4195c775d927d20b281082d420a",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_layout_checks_20261010.json": {
+      "sha256": "edbe2eb2a9b84f31e112c7fc706a7f9f7ac79c60840262669a5838b7d64c9e6f",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_layout_complete_checks_20261010.json": {
+      "sha256": "470cf38750218e7860f85ec9848bc4c6c655644d7f3727c068fffc5d46940707",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_layout_final_checks_20261010.json": {
+      "sha256": "16acc6724f6eb0d10b283b044fe7c105d6e9c5bf1051447b85f00f375eced18d",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_layout_lint_initial_20261010.json": {
+      "sha256": "cb4dbb04bbd86eeb669e051c2ed34904ad0f2ad080c0e16dd4fdccad41811f1e",
+      "exact": true
+    },
+    "analysis/stage1_baseline_checkpoint_layout_validated_checks_20261010.json": {
+      "sha256": "18e2e51538215451b39263d6461249128b25ed3fc77bf40a64340d69383f8c95",
+      "exact": true
+    },
+    "GeoReuse-VLA_Final_Research_Specification.md": {
+      "sha256": "3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_subset_eval.py": {
+      "sha256": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_paired_profile.py": {
+      "sha256": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+      "exact": true
+    },
+    "baselines/vla_cache/run_libero_baseline_timing.py": {
+      "sha256": "e33fb53c36f296d0b43050ec701b138695ce8633eadada08fdfdf816ef1dd830",
+      "exact": true
+    },
+    "georeuse/experiments/baseline_query_timing.py": {
+      "sha256": "ab2823d3c362917cf0ea254606890b61a9942143e0aedd4fd998abb9f2a665bf",
+      "exact": true
+    },
+    "analysis/stage1_baseline_timing_report.py": {
+      "sha256": "8fe470a0c47f02024f655bec83a2cf6745021a2a8198fce57b9edd62ee302740",
+      "exact": true
+    },
+    "analysis/stage1_baseline_input_audit.py": {
+      "sha256": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "exact": true
+    }
+  },
+  "mirrored_files": 13,
+  "protected_files_unchanged": true,
+  "gpu_launches": 0,
+  "own_active_jobs": [],
+  "real_checkpoint_materialized": false,
+  "private_layout_cpu_contract_passed": true,
+  "actual_model_loader_validated": false,
+  "actual_runtime_provider_implemented": false,
+  "launch_ready": false,
+  "stage1_exit_certified": false
+}

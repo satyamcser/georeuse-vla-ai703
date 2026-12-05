@@ -1,0 +1,102 @@
+{
+  "accepted_initialization_reference_sha256": "812fc5c92b825cfdd76b0558b50a26f4a7f6ea1ffc6f10676fef12d543c077d7",
+  "endpoint_specs": {
+    "geometry_installer": {
+      "module": "baselines.vla_cache.run_libero_subset_eval",
+      "name": "_install_same_frame_geometry_trace",
+      "origin": {
+        "firstlineno": 834,
+        "name": "_install_same_frame_geometry_trace",
+        "path": "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_subset_eval.py"
+      }
+    },
+    "get_action": {
+      "module": "experiments.robot.libero.run_libero_eval",
+      "name": "get_action",
+      "origin": {
+        "firstlineno": 99,
+        "name": "get_action",
+        "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/robot_utils.py"
+      }
+    },
+    "get_libero_env": {
+      "module": "experiments.robot.libero.run_libero_eval",
+      "name": "get_libero_env",
+      "origin": {
+        "firstlineno": 18,
+        "name": "get_libero_env",
+        "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/libero_utils.py"
+      }
+    },
+    "save_rollout_video": {
+      "module": "experiments.robot.libero.run_libero_eval",
+      "name": "save_rollout_video",
+      "origin": {
+        "firstlineno": 47,
+        "name": "save_rollout_video",
+        "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/libero_utils.py"
+      }
+    },
+    "selection_installer": {
+      "module": "baselines.vla_cache.run_libero_subset_eval",
+      "name": "_install_vla_cache_selection_trace",
+      "origin": {
+        "firstlineno": 687,
+        "name": "_install_vla_cache_selection_trace",
+        "path": "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_subset_eval.py"
+      }
+    },
+    "task_relevant_selection": {
+      "module": "experiments.robot.openvla_utils",
+      "name": "task_relevant_selection",
+      "origin": {
+        "firstlineno": 151,
+        "name": "task_relevant_selection",
+        "path": "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/vla_cache_utils.py"
+      }
+    },
+    "temporal_action_factory": {
+      "module": "georeuse.experiments.temporal_frame_protocol",
+      "name": "TemporalFrameProtocol.wrap_action",
+      "origin": {
+        "firstlineno": 40,
+        "name": "wrap_action",
+        "path": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/temporal_frame_protocol.py"
+      }
+    },
+    "video_installer": {
+      "module": "baselines.vla_cache.run_libero_subset_eval",
+      "name": "_install_skip_rollout_video",
+      "origin": {
+        "firstlineno": 668,
+        "name": "_install_skip_rollout_video",
+        "path": "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_subset_eval.py"
+      }
+    }
+  },
+  "launch_ready": false,
+  "remaining": [
+    "fresh live source and endpoint identity checks",
+    "complete Python class/global reference",
+    "private copies, dated launch connection, GPU inventory, matched cases and capacity"
+  ],
+  "scope": "source-only GeoReuse comparison endpoint delta; incomplete Python or launch declaration",
+  "source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_subset_eval.py": "2a6ab29fe6938ce2cc7e2788b5faf633d1cbc85bbf7c95055f0a1e70970f106a",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/temporal_frame_protocol.py": "3dc6bd690b88f12c9d7aae9e9e52ac40156971c71de566fbc38341c740933947",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/libero_utils.py": "4abbdabe8a91758fa89329a7d0301e34954a48b27b0340f4429b6d764f197b39",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/run_libero_eval.py": "b265b241a608138ce09a4426312fe6eb32a6327af2c1b45377677c6723ec1cf8",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py": "0ee61ce0eb79f9a661ec4a99454878d8842cc0d6d62fb00c4b2ba5de4573631c",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/robot_utils.py": "61109d1de8f7ed4cfc4d97a65b8ca5326fefe0d4da4b15c73732f77568d3e34d",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/vla_cache_utils.py": "d5330c565feabcb3845bdff43925b988315cf0dd70a68d58b0d7327139651447"
+  },
+  "stage1_exit_certified": false,
+  "upstream_commit": "a4909880573868dee2769343d52e793c0341678b",
+  "upstream_source_mirrors": {
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/libero_utils.py": "artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/libero_utils.py",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/run_libero_eval.py": "artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/run_libero_eval.py",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py": "artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/robot_utils.py": "artifacts/remote/decoder_capture_loaded_sources_20261010/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/robot_utils.py",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/vla_cache_utils.py": "artifacts/remote/georeuse-python-endpoints-20261201T1417Z/vla_cache_utils.py"
+  }
+}

@@ -1,0 +1,1183 @@
+{
+  "python": "3.10.21",
+  "numpy": "1.26.4",
+  "rows": {
+    "two_camera_capture_without_refresh": {
+      "median_us": 835.19485,
+      "samples_us": [
+        949.13933,
+        854.6732099999999,
+        824.0249399999999,
+        822.74622,
+        837.8823199999999,
+        843.0668900000001,
+        842.15093,
+        835.87977,
+        831.7602099999999,
+        839.8849,
+        843.4502,
+        834.3140400000001,
+        816.54963,
+        814.5004200000001,
+        811.28456,
+        813.36477,
+        827.89066,
+        835.19485,
+        837.79331,
+        838.18247,
+        832.72575
+      ],
+      "profile_top_cumulative": [
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_capture_correspondence_cpu_profile.py",
+          "line": 86,
+          "function": "capture",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.2494900000000002,
+          "cumulative_us_per_iteration": 978.53753
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py",
+          "line": 549,
+          "function": "_capture_calibrated_frames",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 23.758520000000004,
+          "cumulative_us_per_iteration": 977.28804
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/adapters/libero.py",
+          "line": 57,
+          "function": "observation_from_libero_mapping",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 9.512129999999999,
+          "cumulative_us_per_iteration": 496.07518000000005
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/adapters/libero.py",
+          "line": 130,
+          "function": "_as_se3",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 5.486689999999999,
+          "cumulative_us_per_iteration": 284.44817
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py",
+          "line": 106,
+          "function": "get_real_depth_map",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 253.56853000000004,
+          "cumulative_us_per_iteration": 282.19808
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 65,
+          "function": "__post_init__",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 25.81527,
+          "cumulative_us_per_iteration": 273.26072000000005
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 2249,
+          "function": "isclose",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 25.11513,
+          "cumulative_us_per_iteration": 166.98027000000002
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 71,
+          "function": "_wrapreduction",
+          "primitive_calls": 2400,
+          "total_calls": 2400,
+          "self_us_per_iteration": 30.62861,
+          "cumulative_us_per_iteration": 113.64029000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/adapters/libero.py",
+          "line": 92,
+          "function": "_as_depth",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 77.27350000000001,
+          "cumulative_us_per_iteration": 108.21072
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_smoke.py",
+          "line": 185,
+          "function": "extract_camera_calibration",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 9.06914,
+          "cumulative_us_per_iteration": 103.03936000000002
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 2421,
+          "function": "all",
+          "primitive_calls": 2000,
+          "total_calls": 2000,
+          "self_us_per_iteration": 14.604610000000003,
+          "cumulative_us_per_iteration": 102.28763000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 2170,
+          "function": "allclose",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 4.19975,
+          "cumulative_us_per_iteration": 100.02624
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 2330,
+          "function": "within_tol",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 33.409349999999996,
+          "cumulative_us_per_iteration": 99.48385
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 28,
+          "function": "_require_finite",
+          "primitive_calls": 600,
+          "total_calls": 600,
+          "self_us_per_iteration": 50.48516000000001,
+          "cumulative_us_per_iteration": 80.41287000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asarray>",
+          "primitive_calls": 2600,
+          "total_calls": 2600,
+          "self_us_per_iteration": 74.3637,
+          "cumulative_us_per_iteration": 74.3637
+        },
+        {
+          "file": "<string>",
+          "line": 2,
+          "function": "__init__",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 4.08065,
+          "cumulative_us_per_iteration": 66.44371
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 2400,
+          "total_calls": 2400,
+          "self_us_per_iteration": 64.24491,
+          "cumulative_us_per_iteration": 64.24491
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 143,
+          "function": "__post_init__",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 8.53284,
+          "cumulative_us_per_iteration": 62.363060000000004
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py",
+          "line": 67,
+          "function": "get_camera_transform_matrix",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 8.617460000000001,
+          "cumulative_us_per_iteration": 53.37265
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py",
+          "line": 39,
+          "function": "get_camera_extrinsic_matrix",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 17.04529,
+          "cumulative_us_per_iteration": 37.31273
+        }
+      ],
+      "profile_top_self": [
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py",
+          "line": 106,
+          "function": "get_real_depth_map",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 253.56853000000004,
+          "cumulative_us_per_iteration": 282.19808
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/adapters/libero.py",
+          "line": 92,
+          "function": "_as_depth",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 77.27350000000001,
+          "cumulative_us_per_iteration": 108.21072
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asarray>",
+          "primitive_calls": 2600,
+          "total_calls": 2600,
+          "self_us_per_iteration": 74.3637,
+          "cumulative_us_per_iteration": 74.3637
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 2400,
+          "total_calls": 2400,
+          "self_us_per_iteration": 64.24491,
+          "cumulative_us_per_iteration": 64.24491
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 28,
+          "function": "_require_finite",
+          "primitive_calls": 600,
+          "total_calls": 600,
+          "self_us_per_iteration": 50.48516000000001,
+          "cumulative_us_per_iteration": 80.41287000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 2330,
+          "function": "within_tol",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 33.409349999999996,
+          "cumulative_us_per_iteration": 99.48385
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 71,
+          "function": "_wrapreduction",
+          "primitive_calls": 2400,
+          "total_calls": 2400,
+          "self_us_per_iteration": 30.62861,
+          "cumulative_us_per_iteration": 113.64029000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 65,
+          "function": "__post_init__",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 25.81527,
+          "cumulative_us_per_iteration": 273.26072000000005
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 2249,
+          "function": "isclose",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 25.11513,
+          "cumulative_us_per_iteration": 166.98027000000002
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py",
+          "line": 549,
+          "function": "_capture_calibrated_frames",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 23.758520000000004,
+          "cumulative_us_per_iteration": 977.28804
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py",
+          "line": 39,
+          "function": "get_camera_extrinsic_matrix",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 17.04529,
+          "cumulative_us_per_iteration": 37.31273
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/twodim_base.py",
+          "line": 158,
+          "function": "eye",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 15.20176,
+          "cumulative_us_per_iteration": 19.24931
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 2421,
+          "function": "all",
+          "primitive_calls": 2000,
+          "total_calls": 2000,
+          "self_us_per_iteration": 14.604610000000003,
+          "cumulative_us_per_iteration": 102.28763000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/linalg/linalg.py",
+          "line": 2126,
+          "function": "det",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 13.94761,
+          "cumulative_us_per_iteration": 27.750960000000006
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.array>",
+          "primitive_calls": 800,
+          "total_calls": 800,
+          "self_us_per_iteration": 13.89693,
+          "cumulative_us_per_iteration": 13.89693
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py",
+          "line": 20,
+          "function": "get_camera_intrinsic_matrix",
+          "primitive_calls": 400,
+          "total_calls": 400,
+          "self_us_per_iteration": 13.50681,
+          "cumulative_us_per_iteration": 22.97333
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_ufunc_config.py",
+          "line": 33,
+          "function": "seterr",
+          "primitive_calls": 800,
+          "total_calls": 800,
+          "self_us_per_iteration": 12.886780000000002,
+          "cumulative_us_per_iteration": 28.99659
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_ufunc_config.py",
+          "line": 132,
+          "function": "geterr",
+          "primitive_calls": 800,
+          "total_calls": 800,
+          "self_us_per_iteration": 10.12883,
+          "cumulative_us_per_iteration": 10.79307
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/adapters/libero.py",
+          "line": 57,
+          "function": "observation_from_libero_mapping",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 9.512129999999999,
+          "cumulative_us_per_iteration": 496.07518000000005
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_smoke.py",
+          "line": 185,
+          "function": "extract_camera_calibration",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 9.06914,
+          "cumulative_us_per_iteration": 103.03936000000002
+        }
+      ]
+    },
+    "one_camera_correspondence": {
+      "median_us": 253.64083,
+      "samples_us": [
+        253.23047,
+        249.12038,
+        243.20649,
+        245.24079999999998,
+        259.57147,
+        253.64083,
+        254.93673,
+        256.05884,
+        258.98903,
+        253.0219,
+        254.42523,
+        265.21682,
+        261.73597,
+        253.71854000000002,
+        247.41278,
+        249.18032,
+        245.98017000000002,
+        277.73815,
+        273.19782,
+        252.87154999999998,
+        248.63997
+      ],
+      "profile_top_cumulative": [
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_capture_correspondence_cpu_profile.py",
+          "line": 96,
+          "function": "correspondence",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.7305200000000003,
+          "cumulative_us_per_iteration": 305.53922
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 267,
+          "function": "correspond_tokens",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 64.61276,
+          "cumulative_us_per_iteration": 303.8087
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 107,
+          "function": "project_points",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 37.19092,
+          "cumulative_us_per_iteration": 46.29692
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 57,
+          "function": "backproject_pixels",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 19.02519,
+          "cumulative_us_per_iteration": 45.40505
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 198,
+          "function": "token_indices_for_pixels",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 35.135149999999996,
+          "cumulative_us_per_iteration": 40.86017
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 166,
+          "function": "_visibility_mask_from_projection",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 28.98733,
+          "cumulative_us_per_iteration": 37.642860000000006
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 2421,
+          "function": "all",
+          "primitive_calls": 500,
+          "total_calls": 500,
+          "self_us_per_iteration": 3.9688500000000007,
+          "cumulative_us_per_iteration": 22.93813
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 71,
+          "function": "_wrapreduction",
+          "primitive_calls": 600,
+          "total_calls": 600,
+          "self_us_per_iteration": 7.0159600000000015,
+          "cumulative_us_per_iteration": 21.77824
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 99,
+          "function": "transform_points",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 11.714770000000001,
+          "cumulative_us_per_iteration": 19.303620000000002
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 252,
+          "function": "_world_to_camera_points",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 9.04833,
+          "cumulative_us_per_iteration": 13.69614
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 274,
+          "function": "full",
+          "primitive_calls": 500,
+          "total_calls": 500,
+          "self_us_per_iteration": 10.056280000000001,
+          "cumulative_us_per_iteration": 13.54076
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 600,
+          "total_calls": 600,
+          "self_us_per_iteration": 11.68364,
+          "cumulative_us_per_iteration": 11.68364
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/shape_base.py",
+          "line": 372,
+          "function": "stack",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 6.863290000000001,
+          "cumulative_us_per_iteration": 10.439839999999998
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 53,
+          "function": "_wrapfunc",
+          "primitive_calls": 300,
+          "total_calls": 300,
+          "self_us_per_iteration": 2.0060000000000002,
+          "cumulative_us_per_iteration": 9.644110000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 2100,
+          "function": "clip",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 1.67126,
+          "cumulative_us_per_iteration": 9.50162
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 28,
+          "function": "_require_finite",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 2.1390800000000003,
+          "cumulative_us_per_iteration": 7.1377500000000005
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'clip' of 'numpy.ndarray' objects>",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 0.9636100000000001,
+          "cumulative_us_per_iteration": 6.243760000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'astype' of 'numpy.ndarray' objects>",
+          "primitive_calls": 700,
+          "total_calls": 700,
+          "self_us_per_iteration": 5.8656700000000015,
+          "cumulative_us_per_iteration": 5.8656700000000015
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 615,
+          "function": "flatnonzero",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.49788,
+          "cumulative_us_per_iteration": 5.840450000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_methods.py",
+          "line": 90,
+          "function": "_clip",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 5.280150000000001,
+          "cumulative_us_per_iteration": 5.280150000000001
+        }
+      ],
+      "profile_top_self": [
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 267,
+          "function": "correspond_tokens",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 64.61276,
+          "cumulative_us_per_iteration": 303.8087
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 107,
+          "function": "project_points",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 37.19092,
+          "cumulative_us_per_iteration": 46.29692
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 198,
+          "function": "token_indices_for_pixels",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 35.135149999999996,
+          "cumulative_us_per_iteration": 40.86017
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 166,
+          "function": "_visibility_mask_from_projection",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 28.98733,
+          "cumulative_us_per_iteration": 37.642860000000006
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 57,
+          "function": "backproject_pixels",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 19.02519,
+          "cumulative_us_per_iteration": 45.40505
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 99,
+          "function": "transform_points",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 11.714770000000001,
+          "cumulative_us_per_iteration": 19.303620000000002
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 600,
+          "total_calls": 600,
+          "self_us_per_iteration": 11.68364,
+          "cumulative_us_per_iteration": 11.68364
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 274,
+          "function": "full",
+          "primitive_calls": 500,
+          "total_calls": 500,
+          "self_us_per_iteration": 10.056280000000001,
+          "cumulative_us_per_iteration": 13.54076
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 252,
+          "function": "_world_to_camera_points",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 9.04833,
+          "cumulative_us_per_iteration": 13.69614
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 71,
+          "function": "_wrapreduction",
+          "primitive_calls": 600,
+          "total_calls": 600,
+          "self_us_per_iteration": 7.0159600000000015,
+          "cumulative_us_per_iteration": 21.77824
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/shape_base.py",
+          "line": 372,
+          "function": "stack",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 6.863290000000001,
+          "cumulative_us_per_iteration": 10.439839999999998
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'astype' of 'numpy.ndarray' objects>",
+          "primitive_calls": 700,
+          "total_calls": 700,
+          "self_us_per_iteration": 5.8656700000000015,
+          "cumulative_us_per_iteration": 5.8656700000000015
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_methods.py",
+          "line": 90,
+          "function": "_clip",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 5.280150000000001,
+          "cumulative_us_per_iteration": 5.280150000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py",
+          "line": 38,
+          "function": "valid_depth_mask",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 4.06197,
+          "cumulative_us_per_iteration": 4.50294
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 2421,
+          "function": "all",
+          "primitive_calls": 500,
+          "total_calls": 500,
+          "self_us_per_iteration": 3.9688500000000007,
+          "cumulative_us_per_iteration": 22.93813
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numeric.py",
+          "line": 341,
+          "function": "full_like",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 3.2890300000000003,
+          "cumulative_us_per_iteration": 3.5489699999999997
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.empty>",
+          "primitive_calls": 500,
+          "total_calls": 500,
+          "self_us_per_iteration": 2.8205299999999998,
+          "cumulative_us_per_iteration": 2.8205299999999998
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method numpy.asarray>",
+          "primitive_calls": 1300,
+          "total_calls": 1300,
+          "self_us_per_iteration": 2.6132600000000004,
+          "cumulative_us_per_iteration": 2.6132600000000004
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 72,
+          "function": "<dictcomp>",
+          "primitive_calls": 600,
+          "total_calls": 600,
+          "self_us_per_iteration": 2.31367,
+          "cumulative_us_per_iteration": 2.31367
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py",
+          "line": 28,
+          "function": "_require_finite",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 2.1390800000000003,
+          "cumulative_us_per_iteration": 7.1377500000000005
+        }
+      ]
+    },
+    "one_camera_correspondence_summary": {
+      "median_us": 85.3925,
+      "samples_us": [
+        85.3925,
+        84.34964,
+        84.37475,
+        85.10035,
+        85.60128999999999,
+        84.19588,
+        84.1988,
+        86.68016,
+        84.29111999999999,
+        86.82641000000001,
+        85.60403,
+        87.332,
+        85.35219000000001,
+        85.76232,
+        83.63004,
+        85.28157,
+        86.37187,
+        85.17822,
+        85.46073,
+        85.65231,
+        87.26441
+      ],
+      "profile_top_cumulative": [
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_capture_correspondence_cpu_profile.py",
+          "line": 104,
+          "function": "<lambda>",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.7954400000000001,
+          "cumulative_us_per_iteration": 147.73712
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py",
+          "line": 453,
+          "function": "summarize_token_correspondence",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 45.22577000000001,
+          "cumulative_us_per_iteration": 146.94168
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py",
+          "line": 489,
+          "function": "<genexpr>",
+          "primitive_calls": 25700,
+          "total_calls": 25700,
+          "self_us_per_iteration": 38.292049999999996,
+          "cumulative_us_per_iteration": 38.292049999999996
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/function_base.py",
+          "line": 3845,
+          "function": "median",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.9145500000000001,
+          "cumulative_us_per_iteration": 33.65962
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/function_base.py",
+          "line": 3763,
+          "function": "_ureduce",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.9464700000000001,
+          "cumulative_us_per_iteration": 32.74507
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/function_base.py",
+          "line": 3931,
+          "function": "_median",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 5.83821,
+          "cumulative_us_per_iteration": 30.46674
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 3385,
+          "function": "mean",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 2.19213,
+          "cumulative_us_per_iteration": 17.203100000000003
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_methods.py",
+          "line": 101,
+          "function": "_mean",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 5.76471,
+          "cumulative_us_per_iteration": 15.01097
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 500,
+          "total_calls": 500,
+          "self_us_per_iteration": 12.951880000000001,
+          "cumulative_us_per_iteration": 12.951880000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/linalg/linalg.py",
+          "line": 2383,
+          "function": "norm",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 4.74154,
+          "cumulative_us_per_iteration": 11.34286
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/utils.py",
+          "line": 1081,
+          "function": "_median_nancheck",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 2.92132,
+          "cumulative_us_per_iteration": 7.528530000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 662,
+          "function": "partition",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.99665,
+          "cumulative_us_per_iteration": 5.99282
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 2692,
+          "function": "max",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.02153,
+          "cumulative_us_per_iteration": 4.941739999999999
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_methods.py",
+          "line": 67,
+          "function": "_count_reduce_items",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 3.69694,
+          "cumulative_us_per_iteration": 4.24061
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'partition' of 'numpy.ndarray' objects>",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 4.13302,
+          "cumulative_us_per_iteration": 4.13302
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 71,
+          "function": "_wrapreduction",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.3898100000000002,
+          "cumulative_us_per_iteration": 3.920210000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'any' of 'numpy.generic' objects>",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.20825,
+          "cumulative_us_per_iteration": 3.1948000000000003
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numerictypes.py",
+          "line": 357,
+          "function": "issubdtype",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.9861,
+          "cumulative_us_per_iteration": 2.57178
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_methods.py",
+          "line": 55,
+          "function": "_any",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.34259999999999996,
+          "cumulative_us_per_iteration": 1.98655
+        },
+        {
+          "file": "<string>",
+          "line": 2,
+          "function": "__init__",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.66162,
+          "cumulative_us_per_iteration": 1.66162
+        }
+      ],
+      "profile_top_self": [
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py",
+          "line": 453,
+          "function": "summarize_token_correspondence",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 45.22577000000001,
+          "cumulative_us_per_iteration": 146.94168
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py",
+          "line": 489,
+          "function": "<genexpr>",
+          "primitive_calls": 25700,
+          "total_calls": 25700,
+          "self_us_per_iteration": 38.292049999999996,
+          "cumulative_us_per_iteration": 38.292049999999996
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'reduce' of 'numpy.ufunc' objects>",
+          "primitive_calls": 500,
+          "total_calls": 500,
+          "self_us_per_iteration": 12.951880000000001,
+          "cumulative_us_per_iteration": 12.951880000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/function_base.py",
+          "line": 3931,
+          "function": "_median",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 5.83821,
+          "cumulative_us_per_iteration": 30.46674
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_methods.py",
+          "line": 101,
+          "function": "_mean",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 5.76471,
+          "cumulative_us_per_iteration": 15.01097
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/linalg/linalg.py",
+          "line": 2383,
+          "function": "norm",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 4.74154,
+          "cumulative_us_per_iteration": 11.34286
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'partition' of 'numpy.ndarray' objects>",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 4.13302,
+          "cumulative_us_per_iteration": 4.13302
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/_methods.py",
+          "line": 67,
+          "function": "_count_reduce_items",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 3.69694,
+          "cumulative_us_per_iteration": 4.24061
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/utils.py",
+          "line": 1081,
+          "function": "_median_nancheck",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 2.92132,
+          "cumulative_us_per_iteration": 7.528530000000001
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 3385,
+          "function": "mean",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 2.19213,
+          "cumulative_us_per_iteration": 17.203100000000003
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/lib/function_base.py",
+          "line": 3763,
+          "function": "_ureduce",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.9464700000000001,
+          "cumulative_us_per_iteration": 32.74507
+        },
+        {
+          "file": "<string>",
+          "line": 2,
+          "function": "__init__",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.66162,
+          "cumulative_us_per_iteration": 1.66162
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 71,
+          "function": "_wrapreduction",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.3898100000000002,
+          "cumulative_us_per_iteration": 3.920210000000001
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'any' of 'numpy.generic' objects>",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.20825,
+          "cumulative_us_per_iteration": 3.1948000000000003
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<built-in method builtins.issubclass>",
+          "primitive_calls": 800,
+          "total_calls": 800,
+          "self_us_per_iteration": 1.1509000000000003,
+          "cumulative_us_per_iteration": 1.1509000000000003
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numerictypes.py",
+          "line": 283,
+          "function": "issubclass_",
+          "primitive_calls": 200,
+          "total_calls": 200,
+          "self_us_per_iteration": 1.0939800000000002,
+          "cumulative_us_per_iteration": 1.51697
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 2692,
+          "function": "max",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 1.02153,
+          "cumulative_us_per_iteration": 4.941739999999999
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/fromnumeric.py",
+          "line": 662,
+          "function": "partition",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.99665,
+          "cumulative_us_per_iteration": 5.99282
+        },
+        {
+          "file": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/numpy/core/numerictypes.py",
+          "line": 357,
+          "function": "issubdtype",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.9861,
+          "cumulative_us_per_iteration": 2.57178
+        },
+        {
+          "file": "~",
+          "line": 0,
+          "function": "<method 'take' of 'numpy.ndarray' objects>",
+          "primitive_calls": 100,
+          "total_calls": 100,
+          "self_us_per_iteration": 0.96445,
+          "cumulative_us_per_iteration": 0.96445
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_capture_correspondence_cpu_profile.py": "4f718a9857ba5fbf325b4e1a34f7ff819e2609cb4f780c8ea39c0f21176b88ce",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py": "c73351cef80c64a4f7200b8415ed2e912ea502b8ee8df355c6d63758b5cbfb45",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py": "e7e36f2d9f146801d34532c99ab72a43b51ff6ef6a4b6bf023865c4b29306de2",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py": "320d1fccc23ea09334d747093c12ec014fdad072b71308026cf1dfe48db98afb"
+  },
+  "limitation": "Synthetic 256x256 RGB-D; refresh and rendering excluded. cProfile cumulative buckets overlap and cannot be summed. Profile timings are diagnostic, not production/full-query timings."
+}

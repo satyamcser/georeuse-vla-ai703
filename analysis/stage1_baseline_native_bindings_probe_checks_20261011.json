@@ -1,0 +1,24 @@
+{
+  "precheck_hashes": {
+    "georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+    "tests/test_baseline_native_bindings.py": "da342fcae73fe09eab7340327b6b6e8ceec597c0e3ca8c76bcebe8322b32ccf1",
+    "analysis/stage1_baseline_native_cpu_probe.py": "3a727073c4d29fe6aa0129e572768ba8683280332d6be45e38ada71581a7b596"
+  },
+  "lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format": {
+    "returncode": 0,
+    "stdout": "3 files already formatted\n",
+    "stderr": ""
+  },
+  "native_cpu_probe": {
+    "returncode": 0,
+    "stdout": "{\"roles\": 3, \"output\": \"/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_native_bindings_remote_probe_20261011.json\"}\n",
+    "stderr": ""
+  },
+  "source_hashes_unchanged": true,
+  "all_passed": true
+}

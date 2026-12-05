@@ -1,0 +1,55 @@
+{
+  "scope": "native-only independent input parsing/serialization diagnostic; not another full-policy/tokenizer candidate run",
+  "checked_utc": "2026-10-11T00:18:30.891539+00:00",
+  "owned_pid": 2307234,
+  "seconds": 0.8348186669754796,
+  "native_version": "0.21.1",
+  "input_pins_before_after_exact": true,
+  "pins": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so": {
+      "sha256": "900d9f22a3606b6c47a090215dfc2ab096508569d6362a47a22d24670b79c8ff",
+      "bytes": 9086856,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi": {
+      "sha256": "8f0df85995da62ef0d041276fdcca97cea8963123b09728fce5bde8ac5f0e174",
+      "bytes": 40182,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.pyi"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json": {
+      "sha256": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+      "bytes": 1842976,
+      "archive": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/checkpoints/openvla-7b-oft-finetuned-libero-spatial/tokenizer.json"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py": {
+      "sha256": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84",
+      "bytes": 2615,
+      "archive": "artifacts/remote/baseline_prismatic_provider_sources_20261011/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py"
+    }
+  },
+  "raw_canonical_sha256": "22ee070143f927f01c3eccb82c095a9193b462fae77b093e42c09ede1468f306",
+  "native_canonical_sha256": "86e98572e47a63103f458c65fe89d11b6b6dfba0eac13559d37ea021ad36fec9",
+  "changed_sections": [
+    "model"
+  ],
+  "changed_model_fields": [
+    "merges"
+  ],
+  "raw_merge_count": 61249,
+  "native_merge_count": 61249,
+  "raw_merge_entry_type": "str",
+  "native_merge_entry_type": "list",
+  "native_roundtrip_stable": true,
+  "generated_independent_native_reference": {
+    "path": "artifacts/remote/baseline_full_policy_tokenizer_sources_20261011/tokenizer_native_reference.json",
+    "bytes": 1402077,
+    "sha256": "6e58e24133afc05ace79ab320ef00c042a52ef943947ddbf3b5870391621c145",
+    "canonical_sha256": "86e98572e47a63103f458c65fe89d11b6b6dfba0eac13559d37ea021ad36fec9",
+    "actual_HF_candidate_observation_used": false
+  },
+  "actual_HF_full_policy_gate_resolved": false,
+  "gpu_launch_authorized": false,
+  "encoding_calls": 0,
+  "full_policy_initialized": false,
+  "stage1_certified": false
+}

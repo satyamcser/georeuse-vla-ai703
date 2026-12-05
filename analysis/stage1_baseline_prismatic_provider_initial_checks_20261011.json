@@ -1,0 +1,10 @@
+{
+  "returncode": 1,
+  "stdout": "",
+  "stderr": "======================================================================\nERROR: test_component_tuple_and_missing_roots_reject (test_baseline_prismatic_runtime.PrismaticRuntimeTests.test_component_tuple_and_missing_roots_reject) (broken=(None, <test_baseline_prismatic_runtime.L1RegressionActionHead object at 0x7be24291bd10>, <test_baseline_prismatic_runtime.ProprioProjector object at 0x7be24291a5d0>, None, <test_baseline_prismatic_runtime.PrismaticProcessor object at 0x7be2429180d0>))\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/home/satyam/Documents/AI.703/tests/test_baseline_prismatic_runtime.py\", line 250, in test_component_tuple_and_missing_roots_reject\n    runtime.resolve_roles(broken, cfg, contract)\n  File \"/home/satyam/Documents/AI.703/georeuse/experiments/baseline_prismatic_runtime.py\", line 226, in resolve_roles\n    roles[role] = _child(model, name)\n                  ^^^^^^^^^^^^^^^^^^^\n  File \"/home/satyam/Documents/AI.703/georeuse/experiments/baseline_prismatic_runtime.py\", line 188, in _child\n    children = _raw(owner).get(\"_modules\")\n               ^^^^^^^^^^^\n  File \"/home/satyam/Documents/AI.703/georeuse/experiments/baseline_runtime_graph.py\", line 35, in _raw\n    result = object.__getattribute__(value, \"__dict__\")\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute '__dict__'\n\n----------------------------------------------------------------------\nRan 16 tests in 0.063s\n\nFAILED (errors=1)\n",
+  "source_hashes": {
+    "georeuse/experiments/baseline_prismatic_runtime.py": "f30e74b8d874950791d187dbda5ae0c7854db7fa7e4728ef74f72f8efe5ce836",
+    "tests/test_baseline_prismatic_runtime.py": "e19cb4aa61ebcff805c4c9f0190604220c45853a090c53b361f0830815e83f2d"
+  },
+  "gpu_launches": 0
+}

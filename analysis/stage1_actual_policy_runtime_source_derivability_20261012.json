@@ -1,0 +1,47 @@
+{
+  "schema": "georeuse-stage1-runtime-source-derivability-v1",
+  "recorded_at_utc": "2026-10-12T11:54:31Z",
+  "collector_sources": {
+    "georeuse/experiments/baseline_prismatic_runtime.py": "add74e300ce856b09f448a11c3083def9063b0cd0bd9571868c693a614d1726a",
+    "georeuse/experiments/baseline_runtime_capture.py": "aab8f0da2950bbed7aebb0ab292406974d4817f750ab360105f72d942c9a5d44",
+    "georeuse/experiments/baseline_runtime_graph.py": "ee5fd67aaa361033c1adea37476d4a99998bda30814e0b2ec2f5143a0e8d83d0"
+  },
+  "exact_runtime_source_contributors": [
+    "every concrete node class reached by recursive traversal of each root's registered _modules mapping",
+    "every non-object class in each concrete node's MRO and the selected forward, predict_action, __call__ and get_intermediate_layers methods",
+    "all Python methods from every resolved required role class and its non-object MRO",
+    "Cache, DynamicCache, apply_rotary_pos_emb and repeat_kv globals resolved from the actual decoder and attention forward namespaces, including class methods",
+    "vision partial wrappers and generated bindings",
+    "PrismaticRuntimeWitness, resolve_roles and field-literal observer callables"
+  ],
+  "independently_declared_inputs_available": {
+    "field_contract": "analysis/stage1_baseline_prismatic_provider_source_corrected_contract_20261011.json",
+    "field_contract_sha256": "b24c825ec12cc86e170379cca68e6aa47628a37d63849e3578e4f35a699ff6b9",
+    "decoder_layers": 32,
+    "vision_blocks": [24, 27],
+    "attention_class": "LlamaSdpaAttention",
+    "static_source_files": 14
+  },
+  "not_independently_declared": [
+    "complete concrete registered child class and alias graph for the actual model, head, proprio and processor tuple",
+    "complete MRO method-origin set for every registered child",
+    "actual dynamic model and processor source-path mapping for all resolved roles",
+    "complete selected global and generated-binding source origins"
+  ],
+  "rejected_shortcuts": [
+    "substituting a subset or broad import closure for exact dictionary equality",
+    "combining tiny synthetic observed sources with static provider files",
+    "using AST or executable equivalence in place of byte-identical dynamic source paths",
+    "learning expected membership from the same candidate later accepted by the witness"
+  ],
+  "admissible_future_input": "A source-pinned offline manifest that independently derives the complete concrete registered architecture, MRO method origins, selected globals, wrappers/generated bindings and actual dynamic path hashes from the pinned config and constructor branches before FullPolicyReader construction.",
+  "decision": {
+    "offline_manifest_available": false,
+    "runtime_sources_resolved": false,
+    "expected_sources_resolved": false,
+    "staging_admissible": false,
+    "gpu_launch_admissible": false,
+    "actual_policy_initialized": false,
+    "stage1_exit_certified": false
+  }
+}

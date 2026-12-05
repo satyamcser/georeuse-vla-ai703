@@ -1,0 +1,23 @@
+{
+  "added_runtime_sources": {
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_capture.py": "aab8f0da2950bbed7aebb0ab292406974d4817f750ab360105f72d942c9a5d44"
+  },
+  "base_reference_sha256": "5bfc6e5e77e62ad9d74cebb8d38f801715841abe830553a9c5bee5f5b7a8aad7",
+  "broad_manifest_union_used": false,
+  "candidate_runtime_state_used": false,
+  "expected_source_count_unchanged": 49,
+  "expected_sources_unchanged": true,
+  "gpu_launch_authorized": false,
+  "runtime_manifest_sha256": "d2bed6a4ea5a7062dd3b7b3b36969623883aa99a4f6fb1674e5a8841bec66512",
+  "runtime_source_count_after": 37,
+  "runtime_source_count_before": 35,
+  "schema": "stage1-runtime-source-reference-repair-v1",
+  "scope": "exact direct _snapshot helper omission repair only",
+  "snapshot_helpers": [
+    "_snapshot",
+    "_inspect_callables",
+    "file_pin"
+  ],
+  "stage1_exit_certified": false
+}

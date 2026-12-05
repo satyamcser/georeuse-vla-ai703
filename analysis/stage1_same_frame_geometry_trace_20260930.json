@@ -1,0 +1,36 @@
+{
+  "method_note": "Direct same-frame rollout trace: VLA-Cache post-attention token ids are joined with RGB-D/camera-pose geometry captured at the same cached-query points in the rollout.",
+  "record_count": 20,
+  "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-same-frame-geometry-trace/with-cache-tasks-0-trials-1-seed-7-20260930Tsameframe",
+  "streams": {
+    "primary": {
+      "call_count": 10,
+      "max_reuse_rate": 1.0,
+      "mean_moved_token_rate": 0.0,
+      "mean_post_attention_candidate_count": 89.3,
+      "mean_recompute_count": 3.9,
+      "mean_recompute_rate": 0.04266575043212594,
+      "mean_reuse_rate": 0.957334249567874,
+      "mean_same_token_reuse_count": 85.4,
+      "mean_transport_rate": 0.0,
+      "mean_transported_token_count": 0.0,
+      "mean_valid_correspondence_rate": 0.938671875,
+      "min_reuse_rate": 0.8631578947368421
+    },
+    "wrist": {
+      "call_count": 10,
+      "max_reuse_rate": 0.7884615384615384,
+      "mean_moved_token_rate": 0.9640892447111268,
+      "mean_post_attention_candidate_count": 91.8,
+      "mean_recompute_count": 44.5,
+      "mean_recompute_rate": 0.4894540056830926,
+      "mean_reuse_rate": 0.5105459943169074,
+      "mean_same_token_reuse_count": 1.8,
+      "mean_transport_rate": 0.49283914974670884,
+      "mean_transported_token_count": 45.5,
+      "mean_valid_correspondence_rate": 0.58203125,
+      "min_reuse_rate": 0.29411764705882354
+    }
+  },
+  "trace_jsonl": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-same-frame-geometry-trace/with-cache-tasks-0-trials-1-seed-7-20260930Tsameframe/vla_cache_same_frame_geometry_trace.jsonl"
+}

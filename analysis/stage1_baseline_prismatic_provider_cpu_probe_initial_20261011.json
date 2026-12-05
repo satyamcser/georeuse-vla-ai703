@@ -1,0 +1,4576 @@
+{
+  "scope": "tiny CPU hybrid: actual Llama/TIMM and AST L1/proprio; synthetic VLA/processor roots",
+  "valid_within_fixture_scope": true,
+  "observer": {
+    "scope": "required Prismatic Python structure/config/global identity only",
+    "closed": true,
+    "valid": true,
+    "errors": [],
+    "required_python_roles_bound": true,
+    "graph": {
+      "scope": "registered_python_graph_and_explicit_fields_only",
+      "nodes": {
+        "root:cfg": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "FixtureModule",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": []
+        },
+        "root:model": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "OpenVLAForActionPrediction",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": [
+            "vision_backbone",
+            "projector",
+            "language_model"
+          ]
+        },
+        "root:model.vision_backbone": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "PrismaticVisionBackbone",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": [
+            "featurizer",
+            "fused_featurizer"
+          ]
+        },
+        "root:model.vision_backbone.featurizer": {
+          "module": "timm.models.vision_transformer",
+          "class": "VisionTransformer",
+          "methods": [
+            "forward",
+            "__call__",
+            "get_intermediate_layers"
+          ],
+          "children": [
+            "patch_embed",
+            "pos_drop",
+            "patch_drop",
+            "norm_pre",
+            "blocks",
+            "norm",
+            "fc_norm",
+            "head_drop",
+            "head"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.patch_embed": {
+          "module": "timm.layers.patch_embed",
+          "class": "PatchEmbed",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "proj",
+            "norm"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.patch_embed.proj": {
+          "module": "torch.nn.modules.conv",
+          "class": "Conv2d",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.patch_embed.norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.pos_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.patch_drop": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.norm_pre": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks": {
+          "module": "torch.nn.modules.container",
+          "class": "Sequential",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "0",
+            "1"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.blocks.0": {
+          "module": "timm.models.vision_transformer",
+          "class": "Block",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "norm1",
+            "attn",
+            "ls1",
+            "drop_path1",
+            "norm2",
+            "mlp",
+            "ls2",
+            "drop_path2"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.norm1": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.attn": {
+          "module": "timm.models.vision_transformer",
+          "class": "Attention",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "qkv",
+            "q_norm",
+            "k_norm",
+            "attn_drop",
+            "proj",
+            "proj_drop"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.attn.qkv": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.attn.q_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.attn.k_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.attn.attn_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.attn.proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.attn.proj_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.ls1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.drop_path1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.norm2": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.mlp": {
+          "module": "timm.layers.mlp",
+          "class": "Mlp",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "fc1",
+            "act",
+            "drop1",
+            "norm",
+            "fc2",
+            "drop2"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.mlp.fc1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.mlp.act": {
+          "module": "torch.nn.modules.activation",
+          "class": "GELU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.mlp.drop1": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.mlp.norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.mlp.fc2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.mlp.drop2": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.ls2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.0.drop_path2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1": {
+          "module": "timm.models.vision_transformer",
+          "class": "Block",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "norm1",
+            "attn",
+            "ls1",
+            "drop_path1",
+            "norm2",
+            "mlp",
+            "ls2",
+            "drop_path2"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.norm1": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.attn": {
+          "module": "timm.models.vision_transformer",
+          "class": "Attention",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "qkv",
+            "q_norm",
+            "k_norm",
+            "attn_drop",
+            "proj",
+            "proj_drop"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.attn.qkv": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.attn.q_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.attn.k_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.attn.attn_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.attn.proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.attn.proj_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.ls1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.drop_path1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.norm2": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.mlp": {
+          "module": "timm.layers.mlp",
+          "class": "Mlp",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "fc1",
+            "act",
+            "drop1",
+            "norm",
+            "fc2",
+            "drop2"
+          ]
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.mlp.fc1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.mlp.act": {
+          "module": "torch.nn.modules.activation",
+          "class": "GELU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.mlp.drop1": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.mlp.norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.mlp.fc2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.mlp.drop2": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.ls2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.blocks.1.drop_path2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.norm": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.fc_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.head_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.featurizer.head": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer": {
+          "module": "timm.models.vision_transformer",
+          "class": "VisionTransformer",
+          "methods": [
+            "forward",
+            "__call__",
+            "get_intermediate_layers"
+          ],
+          "children": [
+            "patch_embed",
+            "pos_drop",
+            "patch_drop",
+            "norm_pre",
+            "blocks",
+            "norm",
+            "fc_norm",
+            "head_drop",
+            "head"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.patch_embed": {
+          "module": "timm.layers.patch_embed",
+          "class": "PatchEmbed",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "proj",
+            "norm"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.patch_embed.proj": {
+          "module": "torch.nn.modules.conv",
+          "class": "Conv2d",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.patch_embed.norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.pos_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.patch_drop": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.norm_pre": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks": {
+          "module": "torch.nn.modules.container",
+          "class": "Sequential",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0": {
+          "module": "timm.models.vision_transformer",
+          "class": "Block",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "norm1",
+            "attn",
+            "ls1",
+            "drop_path1",
+            "norm2",
+            "mlp",
+            "ls2",
+            "drop_path2"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.norm1": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.attn": {
+          "module": "timm.models.vision_transformer",
+          "class": "Attention",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "qkv",
+            "q_norm",
+            "k_norm",
+            "attn_drop",
+            "proj",
+            "proj_drop"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.attn.qkv": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.attn.q_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.attn.k_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.attn.attn_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.attn.proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.attn.proj_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.ls1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.drop_path1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.norm2": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.mlp": {
+          "module": "timm.layers.mlp",
+          "class": "Mlp",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "fc1",
+            "act",
+            "drop1",
+            "norm",
+            "fc2",
+            "drop2"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.mlp.fc1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.mlp.act": {
+          "module": "torch.nn.modules.activation",
+          "class": "GELU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.mlp.drop1": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.mlp.norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.mlp.fc2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.mlp.drop2": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.ls2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.0.drop_path2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1": {
+          "module": "timm.models.vision_transformer",
+          "class": "Block",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "norm1",
+            "attn",
+            "ls1",
+            "drop_path1",
+            "norm2",
+            "mlp",
+            "ls2",
+            "drop_path2"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.norm1": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.attn": {
+          "module": "timm.models.vision_transformer",
+          "class": "Attention",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "qkv",
+            "q_norm",
+            "k_norm",
+            "attn_drop",
+            "proj",
+            "proj_drop"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.attn.qkv": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.attn.q_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.attn.k_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.attn.attn_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.attn.proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.attn.proj_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.ls1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.drop_path1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.norm2": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.mlp": {
+          "module": "timm.layers.mlp",
+          "class": "Mlp",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "fc1",
+            "act",
+            "drop1",
+            "norm",
+            "fc2",
+            "drop2"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.mlp.fc1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.mlp.act": {
+          "module": "torch.nn.modules.activation",
+          "class": "GELU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.mlp.drop1": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.mlp.norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.mlp.fc2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.mlp.drop2": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.ls2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.1.drop_path2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2": {
+          "module": "timm.models.vision_transformer",
+          "class": "Block",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "norm1",
+            "attn",
+            "ls1",
+            "drop_path1",
+            "norm2",
+            "mlp",
+            "ls2",
+            "drop_path2"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.norm1": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.attn": {
+          "module": "timm.models.vision_transformer",
+          "class": "Attention",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "qkv",
+            "q_norm",
+            "k_norm",
+            "attn_drop",
+            "proj",
+            "proj_drop"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.attn.qkv": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.attn.q_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.attn.k_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.attn.attn_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.attn.proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.attn.proj_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.ls1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.drop_path1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.norm2": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.mlp": {
+          "module": "timm.layers.mlp",
+          "class": "Mlp",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "fc1",
+            "act",
+            "drop1",
+            "norm",
+            "fc2",
+            "drop2"
+          ]
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.mlp.fc1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.mlp.act": {
+          "module": "torch.nn.modules.activation",
+          "class": "GELU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.mlp.drop1": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.mlp.norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.mlp.fc2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.mlp.drop2": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.ls2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.blocks.2.drop_path2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.norm": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.fc_norm": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.head_drop": {
+          "module": "torch.nn.modules.dropout",
+          "class": "Dropout",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.vision_backbone.fused_featurizer.head": {
+          "module": "torch.nn.modules.linear",
+          "class": "Identity",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.projector": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "PrismaticProjector",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": []
+        },
+        "root:model.language_model": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaForCausalLM",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "model",
+            "lm_head"
+          ]
+        },
+        "root:model.language_model.model": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaModel",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "embed_tokens",
+            "layers",
+            "norm"
+          ]
+        },
+        "root:model.language_model.model.embed_tokens": {
+          "module": "torch.nn.modules.sparse",
+          "class": "Embedding",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers": {
+          "module": "torch.nn.modules.container",
+          "class": "ModuleList",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "0",
+            "1"
+          ]
+        },
+        "root:model.language_model.model.layers.0": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaDecoderLayer",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "self_attn",
+            "mlp",
+            "input_layernorm",
+            "post_attention_layernorm"
+          ]
+        },
+        "root:model.language_model.model.layers.0.self_attn": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaSdpaAttention",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "rotary_emb"
+          ]
+        },
+        "root:model.language_model.model.layers.0.self_attn.q_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.self_attn.k_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.self_attn.v_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.self_attn.o_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.self_attn.rotary_emb": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaRotaryEmbedding",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.mlp": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaMLP",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "gate_proj",
+            "up_proj",
+            "down_proj",
+            "act_fn"
+          ]
+        },
+        "root:model.language_model.model.layers.0.mlp.gate_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.mlp.up_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.mlp.down_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.mlp.act_fn": {
+          "module": "torch.nn.modules.activation",
+          "class": "SiLU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.input_layernorm": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaRMSNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.0.post_attention_layernorm": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaRMSNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaDecoderLayer",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "self_attn",
+            "mlp",
+            "input_layernorm",
+            "post_attention_layernorm"
+          ]
+        },
+        "root:model.language_model.model.layers.1.self_attn": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaSdpaAttention",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "q_proj",
+            "k_proj",
+            "v_proj",
+            "o_proj",
+            "rotary_emb"
+          ]
+        },
+        "root:model.language_model.model.layers.1.self_attn.q_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.self_attn.k_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.self_attn.v_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.self_attn.o_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.self_attn.rotary_emb": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaRotaryEmbedding",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.mlp": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaMLP",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "gate_proj",
+            "up_proj",
+            "down_proj",
+            "act_fn"
+          ]
+        },
+        "root:model.language_model.model.layers.1.mlp.gate_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.mlp.up_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.mlp.down_proj": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.mlp.act_fn": {
+          "module": "torch.nn.modules.activation",
+          "class": "SiLU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.input_layernorm": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaRMSNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.layers.1.post_attention_layernorm": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaRMSNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.model.norm": {
+          "module": "transformers.models.llama.modeling_llama",
+          "class": "LlamaRMSNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:model.language_model.lm_head": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head": {
+          "module": "georeuse_stage1_cpu_action_heads",
+          "class": "L1RegressionActionHead",
+          "methods": [
+            "forward",
+            "predict_action",
+            "__call__"
+          ],
+          "children": [
+            "model"
+          ]
+        },
+        "root:head.model": {
+          "module": "georeuse_stage1_cpu_action_heads",
+          "class": "MLPResNet",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "layer_norm1",
+            "fc1",
+            "relu",
+            "mlp_resnet_blocks",
+            "layer_norm2",
+            "fc2"
+          ]
+        },
+        "root:head.model.layer_norm1": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.fc1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.relu": {
+          "module": "torch.nn.modules.activation",
+          "class": "ReLU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.mlp_resnet_blocks": {
+          "module": "torch.nn.modules.container",
+          "class": "ModuleList",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "0",
+            "1"
+          ]
+        },
+        "root:head.model.mlp_resnet_blocks.0": {
+          "module": "georeuse_stage1_cpu_action_heads",
+          "class": "MLPResNetBlock",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "ffn"
+          ]
+        },
+        "root:head.model.mlp_resnet_blocks.0.ffn": {
+          "module": "torch.nn.modules.container",
+          "class": "Sequential",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        "root:head.model.mlp_resnet_blocks.0.ffn.0": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.mlp_resnet_blocks.0.ffn.1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.mlp_resnet_blocks.0.ffn.2": {
+          "module": "torch.nn.modules.activation",
+          "class": "ReLU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.mlp_resnet_blocks.1": {
+          "module": "georeuse_stage1_cpu_action_heads",
+          "class": "MLPResNetBlock",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "ffn"
+          ]
+        },
+        "root:head.model.mlp_resnet_blocks.1.ffn": {
+          "module": "torch.nn.modules.container",
+          "class": "Sequential",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        "root:head.model.mlp_resnet_blocks.1.ffn.0": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.mlp_resnet_blocks.1.ffn.1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.mlp_resnet_blocks.1.ffn.2": {
+          "module": "torch.nn.modules.activation",
+          "class": "ReLU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.layer_norm2": {
+          "module": "torch.nn.modules.normalization",
+          "class": "LayerNorm",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:head.model.fc2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:proprio": {
+          "module": "georeuse_stage1_cpu_proprio",
+          "class": "ProprioProjector",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": [
+            "fc1",
+            "fc2",
+            "act_fn1"
+          ]
+        },
+        "root:proprio.fc1": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:proprio.fc2": {
+          "module": "torch.nn.modules.linear",
+          "class": "Linear",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:proprio.act_fn1": {
+          "module": "torch.nn.modules.activation",
+          "class": "GELU",
+          "methods": [
+            "forward",
+            "__call__"
+          ],
+          "children": []
+        },
+        "root:processor": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "PrismaticProcessor",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": []
+        },
+        "root:image_processor": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "PrismaticImageProcessor",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": []
+        },
+        "root:tokenizer": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "LlamaTokenizerFast",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": []
+        },
+        "root:model_config": {
+          "module": "test_baseline_prismatic_runtime",
+          "class": "OpenVLAConfig",
+          "methods": [
+            "forward",
+            "get_intermediate_layers"
+          ],
+          "children": []
+        },
+        "root:text_config": {
+          "module": "transformers.models.llama.configuration_llama",
+          "class": "LlamaConfig",
+          "methods": [],
+          "children": []
+        }
+      },
+      "aliases": {
+        "root:vision": "root:model.vision_backbone",
+        "root:projector": "root:model.projector",
+        "root:language": "root:model.language_model",
+        "root:decoder": "root:model.language_model.model",
+        "root:layers": "root:model.language_model.model.layers",
+        "root:featurizer": "root:model.vision_backbone.featurizer",
+        "root:fused_featurizer": "root:model.vision_backbone.fused_featurizer",
+        "root:language_config": "root:text_config"
+      },
+      "configurations": {
+        "cfg": [
+          {
+            "path": [
+              "model_family"
+            ],
+            "value": {
+              "scalar_type": "str",
+              "value": "openvla"
+            }
+          },
+          {
+            "path": [
+              "use_l1_regression"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "use_proprio"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "use_diffusion"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": false
+            }
+          },
+          {
+            "path": [
+              "use_film"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": false
+            }
+          },
+          {
+            "path": [
+              "load_in_8bit"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": false
+            }
+          },
+          {
+            "path": [
+              "load_in_4bit"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": false
+            }
+          },
+          {
+            "path": [
+              "num_images_in_input"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "use_vla_cache"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "unnorm_key"
+            ],
+            "value": {
+              "scalar_type": "str",
+              "value": "fixture"
+            }
+          }
+        ],
+        "model": [
+          {
+            "path": [
+              "llm_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "pad_token_id"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "vocab_size"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "norm_stats"
+            ],
+            "value": {
+              "mapping_type": "dict",
+              "items": {
+                "fixture": {
+                  "mapping_type": "dict",
+                  "items": {
+                    "action": {
+                      "mapping_type": "dict",
+                      "items": {
+                        "q01": {
+                          "sequence_type": "list",
+                          "items": [
+                            {
+                              "scalar_type": "float",
+                              "value": "-0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "-0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "-0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "-0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "-0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "-0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "-0x1.0000000000000p+0"
+                            }
+                          ]
+                        },
+                        "q99": {
+                          "sequence_type": "list",
+                          "items": [
+                            {
+                              "scalar_type": "float",
+                              "value": "0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "0x1.0000000000000p+0"
+                            },
+                            {
+                              "scalar_type": "float",
+                              "value": "0x1.0000000000000p+0"
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "vision": [
+          {
+            "path": [
+              "num_images_in_input"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "use_fused_vision_backbone"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "embed_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 9
+            }
+          }
+        ],
+        "projector": [
+          {
+            "path": [
+              "use_fused_vision_backbone"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "vision_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 9
+            }
+          },
+          {
+            "path": [
+              "llm_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          }
+        ],
+        "proprio": [
+          {
+            "path": [
+              "llm_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "proprio_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          }
+        ],
+        "head": [
+          {
+            "path": [
+              "action_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 7
+            }
+          }
+        ],
+        "featurizer": [
+          {
+            "path": [
+              "embed_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 4
+            }
+          }
+        ],
+        "fused_featurizer": [
+          {
+            "path": [
+              "embed_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 5
+            }
+          }
+        ],
+        "model_config": [
+          {
+            "path": [
+              "use_fused_vision_backbone"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "image_sizes"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "scalar_type": "int",
+                  "value": 16
+                },
+                {
+                  "scalar_type": "int",
+                  "value": 16
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "timm_model_ids"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "scalar_type": "str",
+                  "value": "fixture-a"
+                },
+                {
+                  "scalar_type": "str",
+                  "value": "fixture-b"
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "timm_override_act_layers"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "scalar_type": "NoneType",
+                  "value": null
+                },
+                {
+                  "scalar_type": "NoneType",
+                  "value": null
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "pad_token_id"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "pad_to_multiple_of"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "n_action_bins"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 256
+            }
+          }
+        ],
+        "text_config": [
+          {
+            "path": [
+              "hidden_size"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "intermediate_size"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 16
+            }
+          },
+          {
+            "path": [
+              "num_hidden_layers"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "num_attention_heads"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "num_key_value_heads"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "vocab_size"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 16
+            }
+          },
+          {
+            "path": [
+              "pad_token_id"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "max_position_embeddings"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 32
+            }
+          },
+          {
+            "path": [
+              "head_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 4
+            }
+          },
+          {
+            "path": [
+              "rope_theta"
+            ],
+            "value": {
+              "scalar_type": "float",
+              "value": "0x1.3880000000000p+13"
+            }
+          },
+          {
+            "path": [
+              "rope_scaling"
+            ],
+            "value": {
+              "scalar_type": "NoneType",
+              "value": null
+            }
+          },
+          {
+            "path": [
+              "use_cache"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          }
+        ],
+        "language_config": [
+          {
+            "path": [
+              "hidden_size"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "intermediate_size"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 16
+            }
+          },
+          {
+            "path": [
+              "num_hidden_layers"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "num_attention_heads"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "num_key_value_heads"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 2
+            }
+          },
+          {
+            "path": [
+              "vocab_size"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 16
+            }
+          },
+          {
+            "path": [
+              "pad_token_id"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 8
+            }
+          },
+          {
+            "path": [
+              "max_position_embeddings"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 32
+            }
+          },
+          {
+            "path": [
+              "head_dim"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 4
+            }
+          },
+          {
+            "path": [
+              "rope_theta"
+            ],
+            "value": {
+              "scalar_type": "float",
+              "value": "0x1.3880000000000p+13"
+            }
+          },
+          {
+            "path": [
+              "rope_scaling"
+            ],
+            "value": {
+              "scalar_type": "NoneType",
+              "value": null
+            }
+          },
+          {
+            "path": [
+              "use_cache"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "_attn_implementation_internal"
+            ],
+            "value": {
+              "scalar_type": "str",
+              "value": "sdpa"
+            }
+          }
+        ],
+        "image_processor": [
+          {
+            "path": [
+              "use_fused_vision_backbone"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "image_resize_strategy"
+            ],
+            "value": {
+              "scalar_type": "str",
+              "value": "resize-naive"
+            }
+          },
+          {
+            "path": [
+              "input_sizes"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "sequence_type": "list",
+                  "items": [
+                    {
+                      "scalar_type": "int",
+                      "value": 3
+                    },
+                    {
+                      "scalar_type": "int",
+                      "value": 16
+                    },
+                    {
+                      "scalar_type": "int",
+                      "value": 16
+                    }
+                  ]
+                },
+                {
+                  "sequence_type": "list",
+                  "items": [
+                    {
+                      "scalar_type": "int",
+                      "value": 3
+                    },
+                    {
+                      "scalar_type": "int",
+                      "value": 16
+                    },
+                    {
+                      "scalar_type": "int",
+                      "value": 16
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "interpolations"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "scalar_type": "str",
+                  "value": "bicubic"
+                },
+                {
+                  "scalar_type": "str",
+                  "value": "bicubic"
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "means"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "sequence_type": "list",
+                  "items": [
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    }
+                  ]
+                },
+                {
+                  "sequence_type": "list",
+                  "items": [
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "stds"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "sequence_type": "list",
+                  "items": [
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    }
+                  ]
+                },
+                {
+                  "sequence_type": "list",
+                  "items": [
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    },
+                    {
+                      "scalar_type": "float",
+                      "value": "0x1.0000000000000p-1"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "tvf_resize_params"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "mapping_type": "dict",
+                  "items": {
+                    "size": {
+                      "sequence_type": "list",
+                      "items": [
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        },
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "mapping_type": "dict",
+                  "items": {
+                    "size": {
+                      "sequence_type": "list",
+                      "items": [
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        },
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "tvf_crop_params"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "mapping_type": "dict",
+                  "items": {
+                    "output_size": {
+                      "sequence_type": "list",
+                      "items": [
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        },
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        }
+                      ]
+                    }
+                  }
+                },
+                {
+                  "mapping_type": "dict",
+                  "items": {
+                    "output_size": {
+                      "sequence_type": "list",
+                      "items": [
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        },
+                        {
+                          "scalar_type": "int",
+                          "value": 16
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "tvf_normalize_params"
+            ],
+            "value": {
+              "sequence_type": "list",
+              "items": [
+                {
+                  "mapping_type": "dict",
+                  "items": {
+                    "inplace": {
+                      "scalar_type": "bool",
+                      "value": false
+                    }
+                  }
+                },
+                {
+                  "mapping_type": "dict",
+                  "items": {
+                    "inplace": {
+                      "scalar_type": "bool",
+                      "value": false
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "path": [
+              "tvf_do_letterbox"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": false
+            }
+          },
+          {
+            "path": [
+              "tvf_letterbox_fill"
+            ],
+            "value": {
+              "scalar_type": "NoneType",
+              "value": null
+            }
+          }
+        ],
+        "tokenizer": [
+          {
+            "path": [
+              "_add_bos_token"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": true
+            }
+          },
+          {
+            "path": [
+              "_add_eos_token"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": false
+            }
+          },
+          {
+            "path": [
+              "legacy"
+            ],
+            "value": {
+              "scalar_type": "bool",
+              "value": false
+            }
+          },
+          {
+            "path": [
+              "model_max_length"
+            ],
+            "value": {
+              "scalar_type": "int",
+              "value": 32
+            }
+          },
+          {
+            "path": [
+              "padding_side"
+            ],
+            "value": {
+              "scalar_type": "str",
+              "value": "right"
+            }
+          },
+          {
+            "path": [
+              "truncation_side"
+            ],
+            "value": {
+              "scalar_type": "str",
+              "value": "right"
+            }
+          }
+        ]
+      },
+      "library_roles": [
+        "field_literal",
+        "global-method:Cache:Cache:__init__",
+        "global-method:Cache:Cache:get_max_cache_shape",
+        "global-method:Cache:Cache:get_max_length",
+        "global-method:Cache:Cache:get_seq_length",
+        "global-method:Cache:Cache:get_usable_length",
+        "global-method:Cache:Cache:reorder_cache",
+        "global-method:Cache:Cache:update",
+        "global-method:Cache:Module:__call__",
+        "global-method:Cache:Module:__delattr__",
+        "global-method:Cache:Module:__dir__",
+        "global-method:Cache:Module:__getattr__",
+        "global-method:Cache:Module:__getstate__",
+        "global-method:Cache:Module:__init__",
+        "global-method:Cache:Module:__repr__",
+        "global-method:Cache:Module:__setattr__",
+        "global-method:Cache:Module:__setstate__",
+        "global-method:Cache:Module:_apply",
+        "global-method:Cache:Module:_call_impl",
+        "global-method:Cache:Module:_get_backward_hooks",
+        "global-method:Cache:Module:_get_backward_pre_hooks",
+        "global-method:Cache:Module:_get_name",
+        "global-method:Cache:Module:_load_from_state_dict",
+        "global-method:Cache:Module:_maybe_warn_non_full_backward_hook",
+        "global-method:Cache:Module:_named_members",
+        "global-method:Cache:Module:_register_load_state_dict_pre_hook",
+        "global-method:Cache:Module:_register_state_dict_hook",
+        "global-method:Cache:Module:_replicate_for_data_parallel",
+        "global-method:Cache:Module:_save_to_state_dict",
+        "global-method:Cache:Module:_slow_forward",
+        "global-method:Cache:Module:_wrapped_call_impl",
+        "global-method:Cache:Module:add_module",
+        "global-method:Cache:Module:apply",
+        "global-method:Cache:Module:bfloat16",
+        "global-method:Cache:Module:buffers",
+        "global-method:Cache:Module:children",
+        "global-method:Cache:Module:compile",
+        "global-method:Cache:Module:cpu",
+        "global-method:Cache:Module:cuda",
+        "global-method:Cache:Module:double",
+        "global-method:Cache:Module:eval",
+        "global-method:Cache:Module:extra_repr",
+        "global-method:Cache:Module:float",
+        "global-method:Cache:Module:forward",
+        "global-method:Cache:Module:get_buffer",
+        "global-method:Cache:Module:get_extra_state",
+        "global-method:Cache:Module:get_parameter",
+        "global-method:Cache:Module:get_submodule",
+        "global-method:Cache:Module:half",
+        "global-method:Cache:Module:ipu",
+        "global-method:Cache:Module:load_state_dict",
+        "global-method:Cache:Module:modules",
+        "global-method:Cache:Module:named_buffers",
+        "global-method:Cache:Module:named_children",
+        "global-method:Cache:Module:named_modules",
+        "global-method:Cache:Module:named_parameters",
+        "global-method:Cache:Module:parameters",
+        "global-method:Cache:Module:register_backward_hook",
+        "global-method:Cache:Module:register_buffer",
+        "global-method:Cache:Module:register_forward_hook",
+        "global-method:Cache:Module:register_forward_pre_hook",
+        "global-method:Cache:Module:register_full_backward_hook",
+        "global-method:Cache:Module:register_full_backward_pre_hook",
+        "global-method:Cache:Module:register_load_state_dict_post_hook",
+        "global-method:Cache:Module:register_module",
+        "global-method:Cache:Module:register_parameter",
+        "global-method:Cache:Module:register_state_dict_pre_hook",
+        "global-method:Cache:Module:requires_grad_",
+        "global-method:Cache:Module:set_extra_state",
+        "global-method:Cache:Module:share_memory",
+        "global-method:Cache:Module:state_dict",
+        "global-method:Cache:Module:to",
+        "global-method:Cache:Module:to_empty",
+        "global-method:Cache:Module:train",
+        "global-method:Cache:Module:type",
+        "global-method:Cache:Module:xpu",
+        "global-method:Cache:Module:zero_grad",
+        "global-method:DynamicCache:Cache:__init__",
+        "global-method:DynamicCache:Cache:get_max_cache_shape",
+        "global-method:DynamicCache:Cache:get_max_length",
+        "global-method:DynamicCache:Cache:get_seq_length",
+        "global-method:DynamicCache:Cache:get_usable_length",
+        "global-method:DynamicCache:Cache:reorder_cache",
+        "global-method:DynamicCache:Cache:update",
+        "global-method:DynamicCache:DynamicCache:__getitem__",
+        "global-method:DynamicCache:DynamicCache:__init__",
+        "global-method:DynamicCache:DynamicCache:__iter__",
+        "global-method:DynamicCache:DynamicCache:__len__",
+        "global-method:DynamicCache:DynamicCache:batch_repeat_interleave",
+        "global-method:DynamicCache:DynamicCache:batch_select_indices",
+        "global-method:DynamicCache:DynamicCache:batch_split",
+        "global-method:DynamicCache:DynamicCache:crop",
+        "global-method:DynamicCache:DynamicCache:drop_tokens",
+        "global-method:DynamicCache:DynamicCache:from_batch_splits",
+        "global-method:DynamicCache:DynamicCache:from_legacy_cache",
+        "global-method:DynamicCache:DynamicCache:get_max_cache_shape",
+        "global-method:DynamicCache:DynamicCache:get_seq_length",
+        "global-method:DynamicCache:DynamicCache:to_legacy_cache",
+        "global-method:DynamicCache:DynamicCache:update",
+        "global-method:DynamicCache:Module:__call__",
+        "global-method:DynamicCache:Module:__delattr__",
+        "global-method:DynamicCache:Module:__dir__",
+        "global-method:DynamicCache:Module:__getattr__",
+        "global-method:DynamicCache:Module:__getstate__",
+        "global-method:DynamicCache:Module:__init__",
+        "global-method:DynamicCache:Module:__repr__",
+        "global-method:DynamicCache:Module:__setattr__",
+        "global-method:DynamicCache:Module:__setstate__",
+        "global-method:DynamicCache:Module:_apply",
+        "global-method:DynamicCache:Module:_call_impl",
+        "global-method:DynamicCache:Module:_get_backward_hooks",
+        "global-method:DynamicCache:Module:_get_backward_pre_hooks",
+        "global-method:DynamicCache:Module:_get_name",
+        "global-method:DynamicCache:Module:_load_from_state_dict",
+        "global-method:DynamicCache:Module:_maybe_warn_non_full_backward_hook",
+        "global-method:DynamicCache:Module:_named_members",
+        "global-method:DynamicCache:Module:_register_load_state_dict_pre_hook",
+        "global-method:DynamicCache:Module:_register_state_dict_hook",
+        "global-method:DynamicCache:Module:_replicate_for_data_parallel",
+        "global-method:DynamicCache:Module:_save_to_state_dict",
+        "global-method:DynamicCache:Module:_slow_forward",
+        "global-method:DynamicCache:Module:_wrapped_call_impl",
+        "global-method:DynamicCache:Module:add_module",
+        "global-method:DynamicCache:Module:apply",
+        "global-method:DynamicCache:Module:bfloat16",
+        "global-method:DynamicCache:Module:buffers",
+        "global-method:DynamicCache:Module:children",
+        "global-method:DynamicCache:Module:compile",
+        "global-method:DynamicCache:Module:cpu",
+        "global-method:DynamicCache:Module:cuda",
+        "global-method:DynamicCache:Module:double",
+        "global-method:DynamicCache:Module:eval",
+        "global-method:DynamicCache:Module:extra_repr",
+        "global-method:DynamicCache:Module:float",
+        "global-method:DynamicCache:Module:forward",
+        "global-method:DynamicCache:Module:get_buffer",
+        "global-method:DynamicCache:Module:get_extra_state",
+        "global-method:DynamicCache:Module:get_parameter",
+        "global-method:DynamicCache:Module:get_submodule",
+        "global-method:DynamicCache:Module:half",
+        "global-method:DynamicCache:Module:ipu",
+        "global-method:DynamicCache:Module:load_state_dict",
+        "global-method:DynamicCache:Module:modules",
+        "global-method:DynamicCache:Module:named_buffers",
+        "global-method:DynamicCache:Module:named_children",
+        "global-method:DynamicCache:Module:named_modules",
+        "global-method:DynamicCache:Module:named_parameters",
+        "global-method:DynamicCache:Module:parameters",
+        "global-method:DynamicCache:Module:register_backward_hook",
+        "global-method:DynamicCache:Module:register_buffer",
+        "global-method:DynamicCache:Module:register_forward_hook",
+        "global-method:DynamicCache:Module:register_forward_pre_hook",
+        "global-method:DynamicCache:Module:register_full_backward_hook",
+        "global-method:DynamicCache:Module:register_full_backward_pre_hook",
+        "global-method:DynamicCache:Module:register_load_state_dict_post_hook",
+        "global-method:DynamicCache:Module:register_module",
+        "global-method:DynamicCache:Module:register_parameter",
+        "global-method:DynamicCache:Module:register_state_dict_pre_hook",
+        "global-method:DynamicCache:Module:requires_grad_",
+        "global-method:DynamicCache:Module:set_extra_state",
+        "global-method:DynamicCache:Module:share_memory",
+        "global-method:DynamicCache:Module:state_dict",
+        "global-method:DynamicCache:Module:to",
+        "global-method:DynamicCache:Module:to_empty",
+        "global-method:DynamicCache:Module:train",
+        "global-method:DynamicCache:Module:type",
+        "global-method:DynamicCache:Module:xpu",
+        "global-method:DynamicCache:Module:zero_grad",
+        "global:Cache",
+        "global:DynamicCache",
+        "global:apply_rotary_pos_emb",
+        "global:repeat_kv",
+        "method:cfg:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:cfg:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:cfg:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "method:decoder:torch.nn.modules.module.Module:__call__",
+        "method:decoder:torch.nn.modules.module.Module:__delattr__",
+        "method:decoder:torch.nn.modules.module.Module:__dir__",
+        "method:decoder:torch.nn.modules.module.Module:__getattr__",
+        "method:decoder:torch.nn.modules.module.Module:__getstate__",
+        "method:decoder:torch.nn.modules.module.Module:__init__",
+        "method:decoder:torch.nn.modules.module.Module:__repr__",
+        "method:decoder:torch.nn.modules.module.Module:__setattr__",
+        "method:decoder:torch.nn.modules.module.Module:__setstate__",
+        "method:decoder:torch.nn.modules.module.Module:_apply",
+        "method:decoder:torch.nn.modules.module.Module:_call_impl",
+        "method:decoder:torch.nn.modules.module.Module:_get_backward_hooks",
+        "method:decoder:torch.nn.modules.module.Module:_get_backward_pre_hooks",
+        "method:decoder:torch.nn.modules.module.Module:_get_name",
+        "method:decoder:torch.nn.modules.module.Module:_load_from_state_dict",
+        "method:decoder:torch.nn.modules.module.Module:_maybe_warn_non_full_backward_hook",
+        "method:decoder:torch.nn.modules.module.Module:_named_members",
+        "method:decoder:torch.nn.modules.module.Module:_register_load_state_dict_pre_hook",
+        "method:decoder:torch.nn.modules.module.Module:_register_state_dict_hook",
+        "method:decoder:torch.nn.modules.module.Module:_replicate_for_data_parallel",
+        "method:decoder:torch.nn.modules.module.Module:_save_to_state_dict",
+        "method:decoder:torch.nn.modules.module.Module:_slow_forward",
+        "method:decoder:torch.nn.modules.module.Module:_wrapped_call_impl",
+        "method:decoder:torch.nn.modules.module.Module:add_module",
+        "method:decoder:torch.nn.modules.module.Module:apply",
+        "method:decoder:torch.nn.modules.module.Module:bfloat16",
+        "method:decoder:torch.nn.modules.module.Module:buffers",
+        "method:decoder:torch.nn.modules.module.Module:children",
+        "method:decoder:torch.nn.modules.module.Module:compile",
+        "method:decoder:torch.nn.modules.module.Module:cpu",
+        "method:decoder:torch.nn.modules.module.Module:cuda",
+        "method:decoder:torch.nn.modules.module.Module:double",
+        "method:decoder:torch.nn.modules.module.Module:eval",
+        "method:decoder:torch.nn.modules.module.Module:extra_repr",
+        "method:decoder:torch.nn.modules.module.Module:float",
+        "method:decoder:torch.nn.modules.module.Module:forward",
+        "method:decoder:torch.nn.modules.module.Module:get_buffer",
+        "method:decoder:torch.nn.modules.module.Module:get_extra_state",
+        "method:decoder:torch.nn.modules.module.Module:get_parameter",
+        "method:decoder:torch.nn.modules.module.Module:get_submodule",
+        "method:decoder:torch.nn.modules.module.Module:half",
+        "method:decoder:torch.nn.modules.module.Module:ipu",
+        "method:decoder:torch.nn.modules.module.Module:load_state_dict",
+        "method:decoder:torch.nn.modules.module.Module:modules",
+        "method:decoder:torch.nn.modules.module.Module:named_buffers",
+        "method:decoder:torch.nn.modules.module.Module:named_children",
+        "method:decoder:torch.nn.modules.module.Module:named_modules",
+        "method:decoder:torch.nn.modules.module.Module:named_parameters",
+        "method:decoder:torch.nn.modules.module.Module:parameters",
+        "method:decoder:torch.nn.modules.module.Module:register_backward_hook",
+        "method:decoder:torch.nn.modules.module.Module:register_buffer",
+        "method:decoder:torch.nn.modules.module.Module:register_forward_hook",
+        "method:decoder:torch.nn.modules.module.Module:register_forward_pre_hook",
+        "method:decoder:torch.nn.modules.module.Module:register_full_backward_hook",
+        "method:decoder:torch.nn.modules.module.Module:register_full_backward_pre_hook",
+        "method:decoder:torch.nn.modules.module.Module:register_load_state_dict_post_hook",
+        "method:decoder:torch.nn.modules.module.Module:register_module",
+        "method:decoder:torch.nn.modules.module.Module:register_parameter",
+        "method:decoder:torch.nn.modules.module.Module:register_state_dict_pre_hook",
+        "method:decoder:torch.nn.modules.module.Module:requires_grad_",
+        "method:decoder:torch.nn.modules.module.Module:set_extra_state",
+        "method:decoder:torch.nn.modules.module.Module:share_memory",
+        "method:decoder:torch.nn.modules.module.Module:state_dict",
+        "method:decoder:torch.nn.modules.module.Module:to",
+        "method:decoder:torch.nn.modules.module.Module:to_empty",
+        "method:decoder:torch.nn.modules.module.Module:train",
+        "method:decoder:torch.nn.modules.module.Module:type",
+        "method:decoder:torch.nn.modules.module.Module:xpu",
+        "method:decoder:torch.nn.modules.module.Module:zero_grad",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_assisted_decoding",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_beam_search",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_constrained_beam_search",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_contrastive_search",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_dola_decoding",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_expand_inputs_for_generation",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_extract_past_from_model_output",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_get_cache",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_get_candidate_generator",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_get_initial_cache_position",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_get_logits_processor",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_get_stopping_criteria",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_group_beam_search",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_has_unfinished_sequences",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_maybe_initialize_input_ids_for_generation",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_merge_criteria_processor_list",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_attention_mask_for_generation",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_cache_for_generation",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_decoder_input_ids_for_generation",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_encoder_decoder_kwargs_for_generation",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_generated_length",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_generation_config",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_model_inputs",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_prepare_special_tokens",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_reorder_cache",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_sample",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_supports_default_dynamic_cache",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_supports_num_logits_to_keep",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_temporary_reorder_cache",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_update_model_kwargs_for_generation",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_validate_assistant",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_validate_generated_length",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_validate_model_class",
+        "method:decoder:transformers.generation.utils.GenerationMixin:_validate_model_kwargs",
+        "method:decoder:transformers.generation.utils.GenerationMixin:compute_transition_scores",
+        "method:decoder:transformers.generation.utils.GenerationMixin:generate",
+        "method:decoder:transformers.generation.utils.GenerationMixin:heal_tokens",
+        "method:decoder:transformers.generation.utils.GenerationMixin:prepare_inputs_for_generation",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:_dispatch_accelerate_model",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:active_adapter",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:active_adapters",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:add_adapter",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:disable_adapters",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:enable_adapters",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:get_adapter_state_dict",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:load_adapter",
+        "method:decoder:transformers.integrations.peft.PeftAdapterMixin:set_adapter",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:_convert_head_mask_to_5d",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:_hook_rss_memory_post_forward",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:_hook_rss_memory_pre_forward",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:add_memory_hooks",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:create_extended_attention_mask_for_decoder",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:estimate_tokens",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:floating_point_ops",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:get_extended_attention_mask",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:get_head_mask",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:invert_attention_mask",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:num_parameters",
+        "method:decoder:transformers.modeling_utils.ModuleUtilsMixin:reset_memory_hooks_state",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:__init__",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_autoset_attn_implementation",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_backward_compatibility_gradient_checkpointing",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_check_and_enable_flash_attn_2",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_check_and_enable_flex_attn",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_check_and_enable_sdpa",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_copy_lm_head_original_to_resized",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_from_config",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_get_no_split_modules",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_get_resized_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_get_resized_lm_head",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_init_added_embeddings_weights_with_mean",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_init_added_lm_head_bias_with_mean",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_init_added_lm_head_weights_with_mean",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_init_weights",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_initialize_weights",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_load_pretrained_model",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_load_pretrained_model_low_mem",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_resize_token_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_set_default_torch_dtype",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_set_gradient_checkpointing",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_tie_encoder_decoder_weights",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:_tie_or_clone_weights",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:add_model_tags",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:can_generate",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:cuda",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:dequantize",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:disable_input_require_grads",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:enable_input_require_grads",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:float",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:from_pretrained",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:get_compiled_call",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:get_input_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:get_memory_footprint",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:get_output_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:get_position_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:gradient_checkpointing_disable",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:gradient_checkpointing_enable",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:half",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:init_weights",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:post_init",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:prune_heads",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:push_to_hub",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:register_for_auto_class",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:resize_position_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:resize_token_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:retrieve_modules_from_names",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:reverse_bettertransformer",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:save_pretrained",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:set_input_embeddings",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:tensor_parallel",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:tie_weights",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:to",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:to_bettertransformer",
+        "method:decoder:transformers.modeling_utils.PreTrainedModel:warn_if_padding_and_no_attention_mask",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaModel:__init__",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaModel:_update_causal_mask",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaModel:forward",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaModel:get_input_embeddings",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaModel:set_input_embeddings",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaPreTrainedModel:_init_weights",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaPreTrainedModel:_reset_cache",
+        "method:decoder:transformers.models.llama.modeling_llama.LlamaPreTrainedModel:_setup_cache",
+        "method:decoder:transformers.utils.hub.PushToHubMixin:_create_repo",
+        "method:decoder:transformers.utils.hub.PushToHubMixin:_get_files_timestamps",
+        "method:decoder:transformers.utils.hub.PushToHubMixin:_upload_modified_files",
+        "method:decoder:transformers.utils.hub.PushToHubMixin:push_to_hub",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:__init__",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:_init_weights",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:_intermediate_layers",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:_pos_embed",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:forward",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:forward_features",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:forward_head",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:get_classifier",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:get_intermediate_layers",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:group_matcher",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:init_weights",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:load_pretrained",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:no_weight_decay",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:reset_classifier",
+        "method:featurizer:timm.models.vision_transformer.VisionTransformer:set_grad_checkpointing",
+        "method:featurizer:torch.nn.modules.module.Module:__call__",
+        "method:featurizer:torch.nn.modules.module.Module:__delattr__",
+        "method:featurizer:torch.nn.modules.module.Module:__dir__",
+        "method:featurizer:torch.nn.modules.module.Module:__getattr__",
+        "method:featurizer:torch.nn.modules.module.Module:__getstate__",
+        "method:featurizer:torch.nn.modules.module.Module:__init__",
+        "method:featurizer:torch.nn.modules.module.Module:__repr__",
+        "method:featurizer:torch.nn.modules.module.Module:__setattr__",
+        "method:featurizer:torch.nn.modules.module.Module:__setstate__",
+        "method:featurizer:torch.nn.modules.module.Module:_apply",
+        "method:featurizer:torch.nn.modules.module.Module:_call_impl",
+        "method:featurizer:torch.nn.modules.module.Module:_get_backward_hooks",
+        "method:featurizer:torch.nn.modules.module.Module:_get_backward_pre_hooks",
+        "method:featurizer:torch.nn.modules.module.Module:_get_name",
+        "method:featurizer:torch.nn.modules.module.Module:_load_from_state_dict",
+        "method:featurizer:torch.nn.modules.module.Module:_maybe_warn_non_full_backward_hook",
+        "method:featurizer:torch.nn.modules.module.Module:_named_members",
+        "method:featurizer:torch.nn.modules.module.Module:_register_load_state_dict_pre_hook",
+        "method:featurizer:torch.nn.modules.module.Module:_register_state_dict_hook",
+        "method:featurizer:torch.nn.modules.module.Module:_replicate_for_data_parallel",
+        "method:featurizer:torch.nn.modules.module.Module:_save_to_state_dict",
+        "method:featurizer:torch.nn.modules.module.Module:_slow_forward",
+        "method:featurizer:torch.nn.modules.module.Module:_wrapped_call_impl",
+        "method:featurizer:torch.nn.modules.module.Module:add_module",
+        "method:featurizer:torch.nn.modules.module.Module:apply",
+        "method:featurizer:torch.nn.modules.module.Module:bfloat16",
+        "method:featurizer:torch.nn.modules.module.Module:buffers",
+        "method:featurizer:torch.nn.modules.module.Module:children",
+        "method:featurizer:torch.nn.modules.module.Module:compile",
+        "method:featurizer:torch.nn.modules.module.Module:cpu",
+        "method:featurizer:torch.nn.modules.module.Module:cuda",
+        "method:featurizer:torch.nn.modules.module.Module:double",
+        "method:featurizer:torch.nn.modules.module.Module:eval",
+        "method:featurizer:torch.nn.modules.module.Module:extra_repr",
+        "method:featurizer:torch.nn.modules.module.Module:float",
+        "method:featurizer:torch.nn.modules.module.Module:forward",
+        "method:featurizer:torch.nn.modules.module.Module:get_buffer",
+        "method:featurizer:torch.nn.modules.module.Module:get_extra_state",
+        "method:featurizer:torch.nn.modules.module.Module:get_parameter",
+        "method:featurizer:torch.nn.modules.module.Module:get_submodule",
+        "method:featurizer:torch.nn.modules.module.Module:half",
+        "method:featurizer:torch.nn.modules.module.Module:ipu",
+        "method:featurizer:torch.nn.modules.module.Module:load_state_dict",
+        "method:featurizer:torch.nn.modules.module.Module:modules",
+        "method:featurizer:torch.nn.modules.module.Module:named_buffers",
+        "method:featurizer:torch.nn.modules.module.Module:named_children",
+        "method:featurizer:torch.nn.modules.module.Module:named_modules",
+        "method:featurizer:torch.nn.modules.module.Module:named_parameters",
+        "method:featurizer:torch.nn.modules.module.Module:parameters",
+        "method:featurizer:torch.nn.modules.module.Module:register_backward_hook",
+        "method:featurizer:torch.nn.modules.module.Module:register_buffer",
+        "method:featurizer:torch.nn.modules.module.Module:register_forward_hook",
+        "method:featurizer:torch.nn.modules.module.Module:register_forward_pre_hook",
+        "method:featurizer:torch.nn.modules.module.Module:register_full_backward_hook",
+        "method:featurizer:torch.nn.modules.module.Module:register_full_backward_pre_hook",
+        "method:featurizer:torch.nn.modules.module.Module:register_load_state_dict_post_hook",
+        "method:featurizer:torch.nn.modules.module.Module:register_module",
+        "method:featurizer:torch.nn.modules.module.Module:register_parameter",
+        "method:featurizer:torch.nn.modules.module.Module:register_state_dict_pre_hook",
+        "method:featurizer:torch.nn.modules.module.Module:requires_grad_",
+        "method:featurizer:torch.nn.modules.module.Module:set_extra_state",
+        "method:featurizer:torch.nn.modules.module.Module:share_memory",
+        "method:featurizer:torch.nn.modules.module.Module:state_dict",
+        "method:featurizer:torch.nn.modules.module.Module:to",
+        "method:featurizer:torch.nn.modules.module.Module:to_empty",
+        "method:featurizer:torch.nn.modules.module.Module:train",
+        "method:featurizer:torch.nn.modules.module.Module:type",
+        "method:featurizer:torch.nn.modules.module.Module:xpu",
+        "method:featurizer:torch.nn.modules.module.Module:zero_grad",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:__init__",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:_init_weights",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:_intermediate_layers",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:_pos_embed",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:forward",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:forward_features",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:forward_head",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:get_classifier",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:get_intermediate_layers",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:group_matcher",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:init_weights",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:load_pretrained",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:no_weight_decay",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:reset_classifier",
+        "method:fused_featurizer:timm.models.vision_transformer.VisionTransformer:set_grad_checkpointing",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__call__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__delattr__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__dir__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__getattr__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__getstate__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__init__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__repr__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__setattr__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:__setstate__",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_apply",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_call_impl",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_get_backward_hooks",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_get_backward_pre_hooks",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_get_name",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_load_from_state_dict",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_maybe_warn_non_full_backward_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_named_members",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_register_load_state_dict_pre_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_register_state_dict_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_replicate_for_data_parallel",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_save_to_state_dict",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_slow_forward",
+        "method:fused_featurizer:torch.nn.modules.module.Module:_wrapped_call_impl",
+        "method:fused_featurizer:torch.nn.modules.module.Module:add_module",
+        "method:fused_featurizer:torch.nn.modules.module.Module:apply",
+        "method:fused_featurizer:torch.nn.modules.module.Module:bfloat16",
+        "method:fused_featurizer:torch.nn.modules.module.Module:buffers",
+        "method:fused_featurizer:torch.nn.modules.module.Module:children",
+        "method:fused_featurizer:torch.nn.modules.module.Module:compile",
+        "method:fused_featurizer:torch.nn.modules.module.Module:cpu",
+        "method:fused_featurizer:torch.nn.modules.module.Module:cuda",
+        "method:fused_featurizer:torch.nn.modules.module.Module:double",
+        "method:fused_featurizer:torch.nn.modules.module.Module:eval",
+        "method:fused_featurizer:torch.nn.modules.module.Module:extra_repr",
+        "method:fused_featurizer:torch.nn.modules.module.Module:float",
+        "method:fused_featurizer:torch.nn.modules.module.Module:forward",
+        "method:fused_featurizer:torch.nn.modules.module.Module:get_buffer",
+        "method:fused_featurizer:torch.nn.modules.module.Module:get_extra_state",
+        "method:fused_featurizer:torch.nn.modules.module.Module:get_parameter",
+        "method:fused_featurizer:torch.nn.modules.module.Module:get_submodule",
+        "method:fused_featurizer:torch.nn.modules.module.Module:half",
+        "method:fused_featurizer:torch.nn.modules.module.Module:ipu",
+        "method:fused_featurizer:torch.nn.modules.module.Module:load_state_dict",
+        "method:fused_featurizer:torch.nn.modules.module.Module:modules",
+        "method:fused_featurizer:torch.nn.modules.module.Module:named_buffers",
+        "method:fused_featurizer:torch.nn.modules.module.Module:named_children",
+        "method:fused_featurizer:torch.nn.modules.module.Module:named_modules",
+        "method:fused_featurizer:torch.nn.modules.module.Module:named_parameters",
+        "method:fused_featurizer:torch.nn.modules.module.Module:parameters",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_backward_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_buffer",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_forward_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_forward_pre_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_full_backward_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_full_backward_pre_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_load_state_dict_post_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_module",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_parameter",
+        "method:fused_featurizer:torch.nn.modules.module.Module:register_state_dict_pre_hook",
+        "method:fused_featurizer:torch.nn.modules.module.Module:requires_grad_",
+        "method:fused_featurizer:torch.nn.modules.module.Module:set_extra_state",
+        "method:fused_featurizer:torch.nn.modules.module.Module:share_memory",
+        "method:fused_featurizer:torch.nn.modules.module.Module:state_dict",
+        "method:fused_featurizer:torch.nn.modules.module.Module:to",
+        "method:fused_featurizer:torch.nn.modules.module.Module:to_empty",
+        "method:fused_featurizer:torch.nn.modules.module.Module:train",
+        "method:fused_featurizer:torch.nn.modules.module.Module:type",
+        "method:fused_featurizer:torch.nn.modules.module.Module:xpu",
+        "method:fused_featurizer:torch.nn.modules.module.Module:zero_grad",
+        "method:head:georeuse_stage1_cpu_action_heads.L1RegressionActionHead:__init__",
+        "method:head:georeuse_stage1_cpu_action_heads.L1RegressionActionHead:predict_action",
+        "method:head:torch.nn.modules.module.Module:__call__",
+        "method:head:torch.nn.modules.module.Module:__delattr__",
+        "method:head:torch.nn.modules.module.Module:__dir__",
+        "method:head:torch.nn.modules.module.Module:__getattr__",
+        "method:head:torch.nn.modules.module.Module:__getstate__",
+        "method:head:torch.nn.modules.module.Module:__init__",
+        "method:head:torch.nn.modules.module.Module:__repr__",
+        "method:head:torch.nn.modules.module.Module:__setattr__",
+        "method:head:torch.nn.modules.module.Module:__setstate__",
+        "method:head:torch.nn.modules.module.Module:_apply",
+        "method:head:torch.nn.modules.module.Module:_call_impl",
+        "method:head:torch.nn.modules.module.Module:_get_backward_hooks",
+        "method:head:torch.nn.modules.module.Module:_get_backward_pre_hooks",
+        "method:head:torch.nn.modules.module.Module:_get_name",
+        "method:head:torch.nn.modules.module.Module:_load_from_state_dict",
+        "method:head:torch.nn.modules.module.Module:_maybe_warn_non_full_backward_hook",
+        "method:head:torch.nn.modules.module.Module:_named_members",
+        "method:head:torch.nn.modules.module.Module:_register_load_state_dict_pre_hook",
+        "method:head:torch.nn.modules.module.Module:_register_state_dict_hook",
+        "method:head:torch.nn.modules.module.Module:_replicate_for_data_parallel",
+        "method:head:torch.nn.modules.module.Module:_save_to_state_dict",
+        "method:head:torch.nn.modules.module.Module:_slow_forward",
+        "method:head:torch.nn.modules.module.Module:_wrapped_call_impl",
+        "method:head:torch.nn.modules.module.Module:add_module",
+        "method:head:torch.nn.modules.module.Module:apply",
+        "method:head:torch.nn.modules.module.Module:bfloat16",
+        "method:head:torch.nn.modules.module.Module:buffers",
+        "method:head:torch.nn.modules.module.Module:children",
+        "method:head:torch.nn.modules.module.Module:compile",
+        "method:head:torch.nn.modules.module.Module:cpu",
+        "method:head:torch.nn.modules.module.Module:cuda",
+        "method:head:torch.nn.modules.module.Module:double",
+        "method:head:torch.nn.modules.module.Module:eval",
+        "method:head:torch.nn.modules.module.Module:extra_repr",
+        "method:head:torch.nn.modules.module.Module:float",
+        "method:head:torch.nn.modules.module.Module:forward",
+        "method:head:torch.nn.modules.module.Module:get_buffer",
+        "method:head:torch.nn.modules.module.Module:get_extra_state",
+        "method:head:torch.nn.modules.module.Module:get_parameter",
+        "method:head:torch.nn.modules.module.Module:get_submodule",
+        "method:head:torch.nn.modules.module.Module:half",
+        "method:head:torch.nn.modules.module.Module:ipu",
+        "method:head:torch.nn.modules.module.Module:load_state_dict",
+        "method:head:torch.nn.modules.module.Module:modules",
+        "method:head:torch.nn.modules.module.Module:named_buffers",
+        "method:head:torch.nn.modules.module.Module:named_children",
+        "method:head:torch.nn.modules.module.Module:named_modules",
+        "method:head:torch.nn.modules.module.Module:named_parameters",
+        "method:head:torch.nn.modules.module.Module:parameters",
+        "method:head:torch.nn.modules.module.Module:register_backward_hook",
+        "method:head:torch.nn.modules.module.Module:register_buffer",
+        "method:head:torch.nn.modules.module.Module:register_forward_hook",
+        "method:head:torch.nn.modules.module.Module:register_forward_pre_hook",
+        "method:head:torch.nn.modules.module.Module:register_full_backward_hook",
+        "method:head:torch.nn.modules.module.Module:register_full_backward_pre_hook",
+        "method:head:torch.nn.modules.module.Module:register_load_state_dict_post_hook",
+        "method:head:torch.nn.modules.module.Module:register_module",
+        "method:head:torch.nn.modules.module.Module:register_parameter",
+        "method:head:torch.nn.modules.module.Module:register_state_dict_pre_hook",
+        "method:head:torch.nn.modules.module.Module:requires_grad_",
+        "method:head:torch.nn.modules.module.Module:set_extra_state",
+        "method:head:torch.nn.modules.module.Module:share_memory",
+        "method:head:torch.nn.modules.module.Module:state_dict",
+        "method:head:torch.nn.modules.module.Module:to",
+        "method:head:torch.nn.modules.module.Module:to_empty",
+        "method:head:torch.nn.modules.module.Module:train",
+        "method:head:torch.nn.modules.module.Module:type",
+        "method:head:torch.nn.modules.module.Module:xpu",
+        "method:head:torch.nn.modules.module.Module:zero_grad",
+        "method:image_processor:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:image_processor:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:image_processor:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "method:language:torch.nn.modules.module.Module:__call__",
+        "method:language:torch.nn.modules.module.Module:__delattr__",
+        "method:language:torch.nn.modules.module.Module:__dir__",
+        "method:language:torch.nn.modules.module.Module:__getattr__",
+        "method:language:torch.nn.modules.module.Module:__getstate__",
+        "method:language:torch.nn.modules.module.Module:__init__",
+        "method:language:torch.nn.modules.module.Module:__repr__",
+        "method:language:torch.nn.modules.module.Module:__setattr__",
+        "method:language:torch.nn.modules.module.Module:__setstate__",
+        "method:language:torch.nn.modules.module.Module:_apply",
+        "method:language:torch.nn.modules.module.Module:_call_impl",
+        "method:language:torch.nn.modules.module.Module:_get_backward_hooks",
+        "method:language:torch.nn.modules.module.Module:_get_backward_pre_hooks",
+        "method:language:torch.nn.modules.module.Module:_get_name",
+        "method:language:torch.nn.modules.module.Module:_load_from_state_dict",
+        "method:language:torch.nn.modules.module.Module:_maybe_warn_non_full_backward_hook",
+        "method:language:torch.nn.modules.module.Module:_named_members",
+        "method:language:torch.nn.modules.module.Module:_register_load_state_dict_pre_hook",
+        "method:language:torch.nn.modules.module.Module:_register_state_dict_hook",
+        "method:language:torch.nn.modules.module.Module:_replicate_for_data_parallel",
+        "method:language:torch.nn.modules.module.Module:_save_to_state_dict",
+        "method:language:torch.nn.modules.module.Module:_slow_forward",
+        "method:language:torch.nn.modules.module.Module:_wrapped_call_impl",
+        "method:language:torch.nn.modules.module.Module:add_module",
+        "method:language:torch.nn.modules.module.Module:apply",
+        "method:language:torch.nn.modules.module.Module:bfloat16",
+        "method:language:torch.nn.modules.module.Module:buffers",
+        "method:language:torch.nn.modules.module.Module:children",
+        "method:language:torch.nn.modules.module.Module:compile",
+        "method:language:torch.nn.modules.module.Module:cpu",
+        "method:language:torch.nn.modules.module.Module:cuda",
+        "method:language:torch.nn.modules.module.Module:double",
+        "method:language:torch.nn.modules.module.Module:eval",
+        "method:language:torch.nn.modules.module.Module:extra_repr",
+        "method:language:torch.nn.modules.module.Module:float",
+        "method:language:torch.nn.modules.module.Module:forward",
+        "method:language:torch.nn.modules.module.Module:get_buffer",
+        "method:language:torch.nn.modules.module.Module:get_extra_state",
+        "method:language:torch.nn.modules.module.Module:get_parameter",
+        "method:language:torch.nn.modules.module.Module:get_submodule",
+        "method:language:torch.nn.modules.module.Module:half",
+        "method:language:torch.nn.modules.module.Module:ipu",
+        "method:language:torch.nn.modules.module.Module:load_state_dict",
+        "method:language:torch.nn.modules.module.Module:modules",
+        "method:language:torch.nn.modules.module.Module:named_buffers",
+        "method:language:torch.nn.modules.module.Module:named_children",
+        "method:language:torch.nn.modules.module.Module:named_modules",
+        "method:language:torch.nn.modules.module.Module:named_parameters",
+        "method:language:torch.nn.modules.module.Module:parameters",
+        "method:language:torch.nn.modules.module.Module:register_backward_hook",
+        "method:language:torch.nn.modules.module.Module:register_buffer",
+        "method:language:torch.nn.modules.module.Module:register_forward_hook",
+        "method:language:torch.nn.modules.module.Module:register_forward_pre_hook",
+        "method:language:torch.nn.modules.module.Module:register_full_backward_hook",
+        "method:language:torch.nn.modules.module.Module:register_full_backward_pre_hook",
+        "method:language:torch.nn.modules.module.Module:register_load_state_dict_post_hook",
+        "method:language:torch.nn.modules.module.Module:register_module",
+        "method:language:torch.nn.modules.module.Module:register_parameter",
+        "method:language:torch.nn.modules.module.Module:register_state_dict_pre_hook",
+        "method:language:torch.nn.modules.module.Module:requires_grad_",
+        "method:language:torch.nn.modules.module.Module:set_extra_state",
+        "method:language:torch.nn.modules.module.Module:share_memory",
+        "method:language:torch.nn.modules.module.Module:state_dict",
+        "method:language:torch.nn.modules.module.Module:to",
+        "method:language:torch.nn.modules.module.Module:to_empty",
+        "method:language:torch.nn.modules.module.Module:train",
+        "method:language:torch.nn.modules.module.Module:type",
+        "method:language:torch.nn.modules.module.Module:xpu",
+        "method:language:torch.nn.modules.module.Module:zero_grad",
+        "method:language:transformers.generation.utils.GenerationMixin:_assisted_decoding",
+        "method:language:transformers.generation.utils.GenerationMixin:_beam_search",
+        "method:language:transformers.generation.utils.GenerationMixin:_constrained_beam_search",
+        "method:language:transformers.generation.utils.GenerationMixin:_contrastive_search",
+        "method:language:transformers.generation.utils.GenerationMixin:_dola_decoding",
+        "method:language:transformers.generation.utils.GenerationMixin:_expand_inputs_for_generation",
+        "method:language:transformers.generation.utils.GenerationMixin:_extract_past_from_model_output",
+        "method:language:transformers.generation.utils.GenerationMixin:_get_cache",
+        "method:language:transformers.generation.utils.GenerationMixin:_get_candidate_generator",
+        "method:language:transformers.generation.utils.GenerationMixin:_get_initial_cache_position",
+        "method:language:transformers.generation.utils.GenerationMixin:_get_logits_processor",
+        "method:language:transformers.generation.utils.GenerationMixin:_get_stopping_criteria",
+        "method:language:transformers.generation.utils.GenerationMixin:_group_beam_search",
+        "method:language:transformers.generation.utils.GenerationMixin:_has_unfinished_sequences",
+        "method:language:transformers.generation.utils.GenerationMixin:_maybe_initialize_input_ids_for_generation",
+        "method:language:transformers.generation.utils.GenerationMixin:_merge_criteria_processor_list",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_attention_mask_for_generation",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_cache_for_generation",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_decoder_input_ids_for_generation",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_encoder_decoder_kwargs_for_generation",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_generated_length",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_generation_config",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_model_inputs",
+        "method:language:transformers.generation.utils.GenerationMixin:_prepare_special_tokens",
+        "method:language:transformers.generation.utils.GenerationMixin:_reorder_cache",
+        "method:language:transformers.generation.utils.GenerationMixin:_sample",
+        "method:language:transformers.generation.utils.GenerationMixin:_supports_default_dynamic_cache",
+        "method:language:transformers.generation.utils.GenerationMixin:_supports_num_logits_to_keep",
+        "method:language:transformers.generation.utils.GenerationMixin:_temporary_reorder_cache",
+        "method:language:transformers.generation.utils.GenerationMixin:_update_model_kwargs_for_generation",
+        "method:language:transformers.generation.utils.GenerationMixin:_validate_assistant",
+        "method:language:transformers.generation.utils.GenerationMixin:_validate_generated_length",
+        "method:language:transformers.generation.utils.GenerationMixin:_validate_model_class",
+        "method:language:transformers.generation.utils.GenerationMixin:_validate_model_kwargs",
+        "method:language:transformers.generation.utils.GenerationMixin:compute_transition_scores",
+        "method:language:transformers.generation.utils.GenerationMixin:generate",
+        "method:language:transformers.generation.utils.GenerationMixin:heal_tokens",
+        "method:language:transformers.generation.utils.GenerationMixin:prepare_inputs_for_generation",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:_dispatch_accelerate_model",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:active_adapter",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:active_adapters",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:add_adapter",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:disable_adapters",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:enable_adapters",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:get_adapter_state_dict",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:load_adapter",
+        "method:language:transformers.integrations.peft.PeftAdapterMixin:set_adapter",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:_convert_head_mask_to_5d",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:_hook_rss_memory_post_forward",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:_hook_rss_memory_pre_forward",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:add_memory_hooks",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:create_extended_attention_mask_for_decoder",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:estimate_tokens",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:floating_point_ops",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:get_extended_attention_mask",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:get_head_mask",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:invert_attention_mask",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:num_parameters",
+        "method:language:transformers.modeling_utils.ModuleUtilsMixin:reset_memory_hooks_state",
+        "method:language:transformers.modeling_utils.PreTrainedModel:__init__",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_autoset_attn_implementation",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_backward_compatibility_gradient_checkpointing",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_check_and_enable_flash_attn_2",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_check_and_enable_flex_attn",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_check_and_enable_sdpa",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_copy_lm_head_original_to_resized",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_from_config",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_get_no_split_modules",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_get_resized_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_get_resized_lm_head",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_init_added_embeddings_weights_with_mean",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_init_added_lm_head_bias_with_mean",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_init_added_lm_head_weights_with_mean",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_init_weights",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_initialize_weights",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_load_pretrained_model",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_load_pretrained_model_low_mem",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_resize_token_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_set_default_torch_dtype",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_set_gradient_checkpointing",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_tie_encoder_decoder_weights",
+        "method:language:transformers.modeling_utils.PreTrainedModel:_tie_or_clone_weights",
+        "method:language:transformers.modeling_utils.PreTrainedModel:add_model_tags",
+        "method:language:transformers.modeling_utils.PreTrainedModel:can_generate",
+        "method:language:transformers.modeling_utils.PreTrainedModel:cuda",
+        "method:language:transformers.modeling_utils.PreTrainedModel:dequantize",
+        "method:language:transformers.modeling_utils.PreTrainedModel:disable_input_require_grads",
+        "method:language:transformers.modeling_utils.PreTrainedModel:enable_input_require_grads",
+        "method:language:transformers.modeling_utils.PreTrainedModel:float",
+        "method:language:transformers.modeling_utils.PreTrainedModel:from_pretrained",
+        "method:language:transformers.modeling_utils.PreTrainedModel:get_compiled_call",
+        "method:language:transformers.modeling_utils.PreTrainedModel:get_input_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:get_memory_footprint",
+        "method:language:transformers.modeling_utils.PreTrainedModel:get_output_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:get_position_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:gradient_checkpointing_disable",
+        "method:language:transformers.modeling_utils.PreTrainedModel:gradient_checkpointing_enable",
+        "method:language:transformers.modeling_utils.PreTrainedModel:half",
+        "method:language:transformers.modeling_utils.PreTrainedModel:init_weights",
+        "method:language:transformers.modeling_utils.PreTrainedModel:post_init",
+        "method:language:transformers.modeling_utils.PreTrainedModel:prune_heads",
+        "method:language:transformers.modeling_utils.PreTrainedModel:push_to_hub",
+        "method:language:transformers.modeling_utils.PreTrainedModel:register_for_auto_class",
+        "method:language:transformers.modeling_utils.PreTrainedModel:resize_position_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:resize_token_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:retrieve_modules_from_names",
+        "method:language:transformers.modeling_utils.PreTrainedModel:reverse_bettertransformer",
+        "method:language:transformers.modeling_utils.PreTrainedModel:save_pretrained",
+        "method:language:transformers.modeling_utils.PreTrainedModel:set_input_embeddings",
+        "method:language:transformers.modeling_utils.PreTrainedModel:tensor_parallel",
+        "method:language:transformers.modeling_utils.PreTrainedModel:tie_weights",
+        "method:language:transformers.modeling_utils.PreTrainedModel:to",
+        "method:language:transformers.modeling_utils.PreTrainedModel:to_bettertransformer",
+        "method:language:transformers.modeling_utils.PreTrainedModel:warn_if_padding_and_no_attention_mask",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:__init__",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:_reorder_cache",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:forward",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:get_decoder",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:get_input_embeddings",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:get_output_embeddings",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:prepare_inputs_for_generation",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:set_decoder",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:set_input_embeddings",
+        "method:language:transformers.models.llama.modeling_llama.LlamaForCausalLM:set_output_embeddings",
+        "method:language:transformers.models.llama.modeling_llama.LlamaPreTrainedModel:_init_weights",
+        "method:language:transformers.models.llama.modeling_llama.LlamaPreTrainedModel:_reset_cache",
+        "method:language:transformers.models.llama.modeling_llama.LlamaPreTrainedModel:_setup_cache",
+        "method:language:transformers.utils.hub.PushToHubMixin:_create_repo",
+        "method:language:transformers.utils.hub.PushToHubMixin:_get_files_timestamps",
+        "method:language:transformers.utils.hub.PushToHubMixin:_upload_modified_files",
+        "method:language:transformers.utils.hub.PushToHubMixin:push_to_hub",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:__eq__",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:__getattribute__",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:__init__",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:__iter__",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:__repr__",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:__setattr__",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:_dict_from_json_file",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:_get_config_dict",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:_get_global_generation_defaults",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:_get_non_default_generation_parameters",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:_set_token_in_kwargs",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:dict_torch_dtype_to_str",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:from_dict",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:from_json_file",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:from_pretrained",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:get_config_dict",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:get_text_config",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:push_to_hub",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:register_for_auto_class",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:save_pretrained",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:to_dict",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:to_diff_dict",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:to_json_file",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:to_json_string",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:update",
+        "method:language_config:transformers.configuration_utils.PretrainedConfig:update_from_string",
+        "method:language_config:transformers.models.llama.configuration_llama.LlamaConfig:__init__",
+        "method:language_config:transformers.utils.hub.PushToHubMixin:_create_repo",
+        "method:language_config:transformers.utils.hub.PushToHubMixin:_get_files_timestamps",
+        "method:language_config:transformers.utils.hub.PushToHubMixin:_upload_modified_files",
+        "method:language_config:transformers.utils.hub.PushToHubMixin:push_to_hub",
+        "method:layers:torch.nn.modules.container.ModuleList:__add__",
+        "method:layers:torch.nn.modules.container.ModuleList:__delitem__",
+        "method:layers:torch.nn.modules.container.ModuleList:__dir__",
+        "method:layers:torch.nn.modules.container.ModuleList:__getitem__",
+        "method:layers:torch.nn.modules.container.ModuleList:__iadd__",
+        "method:layers:torch.nn.modules.container.ModuleList:__init__",
+        "method:layers:torch.nn.modules.container.ModuleList:__iter__",
+        "method:layers:torch.nn.modules.container.ModuleList:__len__",
+        "method:layers:torch.nn.modules.container.ModuleList:__repr__",
+        "method:layers:torch.nn.modules.container.ModuleList:__setitem__",
+        "method:layers:torch.nn.modules.container.ModuleList:_get_abs_string_index",
+        "method:layers:torch.nn.modules.container.ModuleList:append",
+        "method:layers:torch.nn.modules.container.ModuleList:extend",
+        "method:layers:torch.nn.modules.container.ModuleList:insert",
+        "method:layers:torch.nn.modules.container.ModuleList:pop",
+        "method:layers:torch.nn.modules.module.Module:__call__",
+        "method:layers:torch.nn.modules.module.Module:__delattr__",
+        "method:layers:torch.nn.modules.module.Module:__dir__",
+        "method:layers:torch.nn.modules.module.Module:__getattr__",
+        "method:layers:torch.nn.modules.module.Module:__getstate__",
+        "method:layers:torch.nn.modules.module.Module:__init__",
+        "method:layers:torch.nn.modules.module.Module:__repr__",
+        "method:layers:torch.nn.modules.module.Module:__setattr__",
+        "method:layers:torch.nn.modules.module.Module:__setstate__",
+        "method:layers:torch.nn.modules.module.Module:_apply",
+        "method:layers:torch.nn.modules.module.Module:_call_impl",
+        "method:layers:torch.nn.modules.module.Module:_get_backward_hooks",
+        "method:layers:torch.nn.modules.module.Module:_get_backward_pre_hooks",
+        "method:layers:torch.nn.modules.module.Module:_get_name",
+        "method:layers:torch.nn.modules.module.Module:_load_from_state_dict",
+        "method:layers:torch.nn.modules.module.Module:_maybe_warn_non_full_backward_hook",
+        "method:layers:torch.nn.modules.module.Module:_named_members",
+        "method:layers:torch.nn.modules.module.Module:_register_load_state_dict_pre_hook",
+        "method:layers:torch.nn.modules.module.Module:_register_state_dict_hook",
+        "method:layers:torch.nn.modules.module.Module:_replicate_for_data_parallel",
+        "method:layers:torch.nn.modules.module.Module:_save_to_state_dict",
+        "method:layers:torch.nn.modules.module.Module:_slow_forward",
+        "method:layers:torch.nn.modules.module.Module:_wrapped_call_impl",
+        "method:layers:torch.nn.modules.module.Module:add_module",
+        "method:layers:torch.nn.modules.module.Module:apply",
+        "method:layers:torch.nn.modules.module.Module:bfloat16",
+        "method:layers:torch.nn.modules.module.Module:buffers",
+        "method:layers:torch.nn.modules.module.Module:children",
+        "method:layers:torch.nn.modules.module.Module:compile",
+        "method:layers:torch.nn.modules.module.Module:cpu",
+        "method:layers:torch.nn.modules.module.Module:cuda",
+        "method:layers:torch.nn.modules.module.Module:double",
+        "method:layers:torch.nn.modules.module.Module:eval",
+        "method:layers:torch.nn.modules.module.Module:extra_repr",
+        "method:layers:torch.nn.modules.module.Module:float",
+        "method:layers:torch.nn.modules.module.Module:forward",
+        "method:layers:torch.nn.modules.module.Module:get_buffer",
+        "method:layers:torch.nn.modules.module.Module:get_extra_state",
+        "method:layers:torch.nn.modules.module.Module:get_parameter",
+        "method:layers:torch.nn.modules.module.Module:get_submodule",
+        "method:layers:torch.nn.modules.module.Module:half",
+        "method:layers:torch.nn.modules.module.Module:ipu",
+        "method:layers:torch.nn.modules.module.Module:load_state_dict",
+        "method:layers:torch.nn.modules.module.Module:modules",
+        "method:layers:torch.nn.modules.module.Module:named_buffers",
+        "method:layers:torch.nn.modules.module.Module:named_children",
+        "method:layers:torch.nn.modules.module.Module:named_modules",
+        "method:layers:torch.nn.modules.module.Module:named_parameters",
+        "method:layers:torch.nn.modules.module.Module:parameters",
+        "method:layers:torch.nn.modules.module.Module:register_backward_hook",
+        "method:layers:torch.nn.modules.module.Module:register_buffer",
+        "method:layers:torch.nn.modules.module.Module:register_forward_hook",
+        "method:layers:torch.nn.modules.module.Module:register_forward_pre_hook",
+        "method:layers:torch.nn.modules.module.Module:register_full_backward_hook",
+        "method:layers:torch.nn.modules.module.Module:register_full_backward_pre_hook",
+        "method:layers:torch.nn.modules.module.Module:register_load_state_dict_post_hook",
+        "method:layers:torch.nn.modules.module.Module:register_module",
+        "method:layers:torch.nn.modules.module.Module:register_parameter",
+        "method:layers:torch.nn.modules.module.Module:register_state_dict_pre_hook",
+        "method:layers:torch.nn.modules.module.Module:requires_grad_",
+        "method:layers:torch.nn.modules.module.Module:set_extra_state",
+        "method:layers:torch.nn.modules.module.Module:share_memory",
+        "method:layers:torch.nn.modules.module.Module:state_dict",
+        "method:layers:torch.nn.modules.module.Module:to",
+        "method:layers:torch.nn.modules.module.Module:to_empty",
+        "method:layers:torch.nn.modules.module.Module:train",
+        "method:layers:torch.nn.modules.module.Module:type",
+        "method:layers:torch.nn.modules.module.Module:xpu",
+        "method:layers:torch.nn.modules.module.Module:zero_grad",
+        "method:model:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:model:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:model:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "method:model_config:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:model_config:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:model_config:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "method:processor:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:processor:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:processor:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "method:projector:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:projector:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:projector:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "method:proprio:georeuse_stage1_cpu_proprio.ProprioProjector:__init__",
+        "method:proprio:georeuse_stage1_cpu_proprio.ProprioProjector:forward",
+        "method:proprio:torch.nn.modules.module.Module:__call__",
+        "method:proprio:torch.nn.modules.module.Module:__delattr__",
+        "method:proprio:torch.nn.modules.module.Module:__dir__",
+        "method:proprio:torch.nn.modules.module.Module:__getattr__",
+        "method:proprio:torch.nn.modules.module.Module:__getstate__",
+        "method:proprio:torch.nn.modules.module.Module:__init__",
+        "method:proprio:torch.nn.modules.module.Module:__repr__",
+        "method:proprio:torch.nn.modules.module.Module:__setattr__",
+        "method:proprio:torch.nn.modules.module.Module:__setstate__",
+        "method:proprio:torch.nn.modules.module.Module:_apply",
+        "method:proprio:torch.nn.modules.module.Module:_call_impl",
+        "method:proprio:torch.nn.modules.module.Module:_get_backward_hooks",
+        "method:proprio:torch.nn.modules.module.Module:_get_backward_pre_hooks",
+        "method:proprio:torch.nn.modules.module.Module:_get_name",
+        "method:proprio:torch.nn.modules.module.Module:_load_from_state_dict",
+        "method:proprio:torch.nn.modules.module.Module:_maybe_warn_non_full_backward_hook",
+        "method:proprio:torch.nn.modules.module.Module:_named_members",
+        "method:proprio:torch.nn.modules.module.Module:_register_load_state_dict_pre_hook",
+        "method:proprio:torch.nn.modules.module.Module:_register_state_dict_hook",
+        "method:proprio:torch.nn.modules.module.Module:_replicate_for_data_parallel",
+        "method:proprio:torch.nn.modules.module.Module:_save_to_state_dict",
+        "method:proprio:torch.nn.modules.module.Module:_slow_forward",
+        "method:proprio:torch.nn.modules.module.Module:_wrapped_call_impl",
+        "method:proprio:torch.nn.modules.module.Module:add_module",
+        "method:proprio:torch.nn.modules.module.Module:apply",
+        "method:proprio:torch.nn.modules.module.Module:bfloat16",
+        "method:proprio:torch.nn.modules.module.Module:buffers",
+        "method:proprio:torch.nn.modules.module.Module:children",
+        "method:proprio:torch.nn.modules.module.Module:compile",
+        "method:proprio:torch.nn.modules.module.Module:cpu",
+        "method:proprio:torch.nn.modules.module.Module:cuda",
+        "method:proprio:torch.nn.modules.module.Module:double",
+        "method:proprio:torch.nn.modules.module.Module:eval",
+        "method:proprio:torch.nn.modules.module.Module:extra_repr",
+        "method:proprio:torch.nn.modules.module.Module:float",
+        "method:proprio:torch.nn.modules.module.Module:forward",
+        "method:proprio:torch.nn.modules.module.Module:get_buffer",
+        "method:proprio:torch.nn.modules.module.Module:get_extra_state",
+        "method:proprio:torch.nn.modules.module.Module:get_parameter",
+        "method:proprio:torch.nn.modules.module.Module:get_submodule",
+        "method:proprio:torch.nn.modules.module.Module:half",
+        "method:proprio:torch.nn.modules.module.Module:ipu",
+        "method:proprio:torch.nn.modules.module.Module:load_state_dict",
+        "method:proprio:torch.nn.modules.module.Module:modules",
+        "method:proprio:torch.nn.modules.module.Module:named_buffers",
+        "method:proprio:torch.nn.modules.module.Module:named_children",
+        "method:proprio:torch.nn.modules.module.Module:named_modules",
+        "method:proprio:torch.nn.modules.module.Module:named_parameters",
+        "method:proprio:torch.nn.modules.module.Module:parameters",
+        "method:proprio:torch.nn.modules.module.Module:register_backward_hook",
+        "method:proprio:torch.nn.modules.module.Module:register_buffer",
+        "method:proprio:torch.nn.modules.module.Module:register_forward_hook",
+        "method:proprio:torch.nn.modules.module.Module:register_forward_pre_hook",
+        "method:proprio:torch.nn.modules.module.Module:register_full_backward_hook",
+        "method:proprio:torch.nn.modules.module.Module:register_full_backward_pre_hook",
+        "method:proprio:torch.nn.modules.module.Module:register_load_state_dict_post_hook",
+        "method:proprio:torch.nn.modules.module.Module:register_module",
+        "method:proprio:torch.nn.modules.module.Module:register_parameter",
+        "method:proprio:torch.nn.modules.module.Module:register_state_dict_pre_hook",
+        "method:proprio:torch.nn.modules.module.Module:requires_grad_",
+        "method:proprio:torch.nn.modules.module.Module:set_extra_state",
+        "method:proprio:torch.nn.modules.module.Module:share_memory",
+        "method:proprio:torch.nn.modules.module.Module:state_dict",
+        "method:proprio:torch.nn.modules.module.Module:to",
+        "method:proprio:torch.nn.modules.module.Module:to_empty",
+        "method:proprio:torch.nn.modules.module.Module:train",
+        "method:proprio:torch.nn.modules.module.Module:type",
+        "method:proprio:torch.nn.modules.module.Module:xpu",
+        "method:proprio:torch.nn.modules.module.Module:zero_grad",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:__eq__",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:__getattribute__",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:__init__",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:__iter__",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:__repr__",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:__setattr__",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:_dict_from_json_file",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:_get_config_dict",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:_get_global_generation_defaults",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:_get_non_default_generation_parameters",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:_set_token_in_kwargs",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:dict_torch_dtype_to_str",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:from_dict",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:from_json_file",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:from_pretrained",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:get_config_dict",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:get_text_config",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:push_to_hub",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:register_for_auto_class",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:save_pretrained",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:to_dict",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:to_diff_dict",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:to_json_file",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:to_json_string",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:update",
+        "method:text_config:transformers.configuration_utils.PretrainedConfig:update_from_string",
+        "method:text_config:transformers.models.llama.configuration_llama.LlamaConfig:__init__",
+        "method:text_config:transformers.utils.hub.PushToHubMixin:_create_repo",
+        "method:text_config:transformers.utils.hub.PushToHubMixin:_get_files_timestamps",
+        "method:text_config:transformers.utils.hub.PushToHubMixin:_upload_modified_files",
+        "method:text_config:transformers.utils.hub.PushToHubMixin:push_to_hub",
+        "method:tokenizer:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:tokenizer:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:tokenizer:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "method:vision:test_baseline_prismatic_runtime.FixtureModule:__init__",
+        "method:vision:test_baseline_prismatic_runtime.FixtureModule:forward",
+        "method:vision:test_baseline_prismatic_runtime.FixtureModule:get_intermediate_layers",
+        "provider",
+        "reader"
+      ],
+      "wrapper_data": [
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "partial_args": [],
+          "partial_keywords": {
+            "n": {
+              "sequence_type": "set",
+              "items": [
+                {
+                  "scalar_type": "int",
+                  "value": 0
+                }
+              ]
+            }
+          }
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "partial_args": [],
+          "partial_keywords": {
+            "n": {
+              "sequence_type": "set",
+              "items": [
+                {
+                  "scalar_type": "int",
+                  "value": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            },
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            },
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            },
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "callable": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "scalar_type": "str",
+              "value": "num_hidden_layers"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "str",
+              "value": "and removed starting from version 4.47.0"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "callable": true
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "callable": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "scalar_type": "str",
+              "value": "num_hidden_layers"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "str",
+              "value": "and removed starting from version 4.47.0"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "callable": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "scalar_type": "str",
+              "value": "num_hidden_layers"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "str",
+              "value": "and removed starting from version 4.47.0"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            }
+          ]
+        },
+        {
+          "closure_data": [
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "callable": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": true
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "NoneType",
+              "value": null
+            },
+            {
+              "scalar_type": "str",
+              "value": "num_hidden_layers"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            },
+            {
+              "scalar_type": "str",
+              "value": "and removed starting from version 4.47.0"
+            },
+            {
+              "scalar_type": "bool",
+              "value": false
+            }
+          ]
+        }
+      ],
+      "source_pins": {
+        "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_graph.py": "bfeafbe6b137cd225a3ba02f2807bf46fc08f14b256d3bc3a0c46f1071d083b0",
+        "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_capture.py": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+        "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+        "/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_prismatic_runtime.py": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/module.py": "41e667d7e848b3f83e9e5a44d360d03ad129c1ff09f8f7c603d7c3ba59ce5f2a",
+        "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/modeling_prismatic.py": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/layers/patch_embed.py": "83f7355d1b139e2bfdc16dc36b46fd0311badbfeaf0ca9969a0d11a560b90ae7",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/conv.py": "2deae689a64b98de2750401fabd12da279c1dd9bbc96ed9aec3c439469d04fa8",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/linear.py": "86ddc6010e944590eb39eb12bfcda6716be5da834a0f33c44c054e98ffad0c65",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/dropout.py": "da4f9c79d7289384fbaabd3c5be16dbe9950835705a11cd97119df292f9f63bd",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/container.py": "8e2a1829811af9845cb8bf9200ce66ebcac91efc7d6ba5d78b21cc70b34540f6",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/normalization.py": "91bc65019c5e2020d5a82d2d44e330d23ae84a48b9841a30518f7edcb4f02dbb",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/layers/mlp.py": "daf34147a30be416d2d70ae5784baa99567ba511af3da659c27dab58f055f8bb",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/activation.py": "4bbd8370c8b2c01a9199f1a4ba80221a3f9bd34d3025a0f2a42e624357e5c0fc",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/modeling_utils.py": "69b79e56cce5493cd8f474c4a0a5c27a7d1b650a554b4abd48a3e5cf72db0b86",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/generation/utils.py": "e651b104d1cfbacf3b0af4d19e3d89c8d0c3d004aa5ed3e19c363d685ba929c3",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/hub.py": "1947c45ed7451ba155008b304e0a8130d89455a4f208560950173d3cf1b6ba7f",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/integrations/peft.py": "3de0c71f0f48f5d597c76b3e7db1cf56c67f66ac6e276eaab2ac671478af7afb",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/sparse.py": "fea1b6dccb46df03799473142518f930cbd0bca97f137bdb40eea8ad1a60b425",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/utils/_contextlib.py": "7e96d18a2ba0cff0edfb440ef90699358cb0633cf58f06013a7be3cf0087539e",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/autograd/grad_mode.py": "53c3c7ec7ecd3434c13cc96a5aa008346f29c19fcbe9f98eec569ba3b728c52f",
+        "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/action_heads.py": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+        "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/projectors.py": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/configuration_llama.py": "61154d95e6be71d68279e60450a0e56a748f96dcc6efe39e7295db5f07d43832",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/configuration_utils.py": "98058b565aa4cf1505ecea5a25fcf3e815d9dd432ad0d387158edf0413bb5318",
+        "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_prismatic_runtime.py": "8b7e2c9e228410903493217ced64855297e11bfb33e5edb3d1df9ccc52239da6",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/cache_utils.py": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+        "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/deprecation.py": "d571c42c4134b2a424ac1fc586d05cc008c793911370b542b0479a9196bc25dc"
+      },
+      "checkpoint_consumption_verified": false,
+      "full_backend_verified": false,
+      "stage1_exit_certified": false,
+      "closed": true,
+      "valid": true,
+      "errors": []
+    },
+    "tokenizer_backend_state_verified": false,
+    "native_implementation_verified": false,
+    "loaded_weight_state_verified": false,
+    "checkpoint_consumption_verified": false,
+    "full_backend_verified": false,
+    "gpu_launch_authorized": false,
+    "stage1_exit_certified": false
+  },
+  "pre_fixture_source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/module.py": "41e667d7e848b3f83e9e5a44d360d03ad129c1ff09f8f7c603d7c3ba59ce5f2a",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/configuration_llama.py": "61154d95e6be71d68279e60450a0e56a748f96dcc6efe39e7295db5f07d43832",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+    "/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_prismatic_runtime.py": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_prismatic_cpu_probe.py": "f36ae5eb310f1c7635e6572214beefd51312bbc6e86c2b5e5f98d5796219d188",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/action_heads.py": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/projectors.py": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/modeling_prismatic.py": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a"
+  },
+  "observed_source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_graph.py": "bfeafbe6b137cd225a3ba02f2807bf46fc08f14b256d3bc3a0c46f1071d083b0",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_capture.py": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+    "/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_prismatic_runtime.py": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/module.py": "41e667d7e848b3f83e9e5a44d360d03ad129c1ff09f8f7c603d7c3ba59ce5f2a",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/modeling_prismatic.py": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/layers/patch_embed.py": "83f7355d1b139e2bfdc16dc36b46fd0311badbfeaf0ca9969a0d11a560b90ae7",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/conv.py": "2deae689a64b98de2750401fabd12da279c1dd9bbc96ed9aec3c439469d04fa8",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/linear.py": "86ddc6010e944590eb39eb12bfcda6716be5da834a0f33c44c054e98ffad0c65",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/dropout.py": "da4f9c79d7289384fbaabd3c5be16dbe9950835705a11cd97119df292f9f63bd",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/container.py": "8e2a1829811af9845cb8bf9200ce66ebcac91efc7d6ba5d78b21cc70b34540f6",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/normalization.py": "91bc65019c5e2020d5a82d2d44e330d23ae84a48b9841a30518f7edcb4f02dbb",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/layers/mlp.py": "daf34147a30be416d2d70ae5784baa99567ba511af3da659c27dab58f055f8bb",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/activation.py": "4bbd8370c8b2c01a9199f1a4ba80221a3f9bd34d3025a0f2a42e624357e5c0fc",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/modeling_utils.py": "69b79e56cce5493cd8f474c4a0a5c27a7d1b650a554b4abd48a3e5cf72db0b86",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/generation/utils.py": "e651b104d1cfbacf3b0af4d19e3d89c8d0c3d004aa5ed3e19c363d685ba929c3",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/hub.py": "1947c45ed7451ba155008b304e0a8130d89455a4f208560950173d3cf1b6ba7f",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/integrations/peft.py": "3de0c71f0f48f5d597c76b3e7db1cf56c67f66ac6e276eaab2ac671478af7afb",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/sparse.py": "fea1b6dccb46df03799473142518f930cbd0bca97f137bdb40eea8ad1a60b425",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/utils/_contextlib.py": "7e96d18a2ba0cff0edfb440ef90699358cb0633cf58f06013a7be3cf0087539e",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/autograd/grad_mode.py": "53c3c7ec7ecd3434c13cc96a5aa008346f29c19fcbe9f98eec569ba3b728c52f",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/action_heads.py": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/projectors.py": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/configuration_llama.py": "61154d95e6be71d68279e60450a0e56a748f96dcc6efe39e7295db5f07d43832",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/configuration_utils.py": "98058b565aa4cf1505ecea5a25fcf3e815d9dd432ad0d387158edf0413bb5318",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_prismatic_runtime.py": "8b7e2c9e228410903493217ced64855297e11bfb33e5edb3d1df9ccc52239da6",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/cache_utils.py": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/deprecation.py": "d571c42c4134b2a424ac1fc586d05cc008c793911370b542b0479a9196bc25dc"
+  },
+  "torch_version": "2.2.0+cu121",
+  "rng_unchanged_during_observation": true,
+  "cuda_initialized_before_observation": false,
+  "cuda_initialized_after": false,
+  "model_forward_calls": 0,
+  "gpu_launches": 0,
+  "checkpoint_weight_files_loaded": 0,
+  "discovery_is_independent_live_reference": false,
+  "actual_vla_provider_validated": false,
+  "native_backend_verified": false,
+  "checkpoint_consumption_verified": false,
+  "stage1_exit_certified": false
+}

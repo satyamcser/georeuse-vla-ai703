@@ -1,0 +1,21 @@
+{
+  "actual_policy_initialized": false,
+  "available_bytes": 1083840659456,
+  "available_inodes": 331932737,
+  "capacity_valid": true,
+  "copy_bytes": 15939159399,
+  "evidence_valid": true,
+  "gpu_used": false,
+  "pin_check_elapsed_seconds": 76.5734154820675,
+  "plan_sha256": "985c2c3742fb0c8c5d93246828a438282608abdad9c0673020322201e3c525e7",
+  "private_copy_materialized": false,
+  "required_available_bytes": 31878318798,
+  "required_available_inodes": 125,
+  "schema": "georeuse-private-preparation-readiness-v1",
+  "scope": "read-only capacity/inode/full-source-pin pre-staging evidence",
+  "source_file_count": 268,
+  "source_regular_files_only": true,
+  "source_tree_full_hashes_valid": true,
+  "stage1_exit_certified": false,
+  "staging_root_absent_before_after": true
+}

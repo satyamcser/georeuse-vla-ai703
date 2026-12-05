@@ -1,0 +1,415 @@
+{
+  "analyzer_sha256": "389434832ae81f4c660078369411d28a99f1afbd337d92aecbc031edee7fc666",
+  "archive": "/home/satyam/Documents/AI.703/artifacts/remote/decoder_capture_loaded_sources_20261010",
+  "archive_files": 50,
+  "launch_source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/cache_utils.py": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_decoder_numerical_shadow_protocol_20261004.md": "2580726f7b089cdb226c72b0526d3f34b1922263b3a30943ea97eaf57b98a896",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_renderer_ray_contract.py": "501c2df9d63d9def3a8227fbc3f710fcf6c24b9a45f3ac67a913ecffcacfcdc0",
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_paired_profile.py": "678745061e05df7e6359f0a588fc6c87086fa6ad7d05b4811af57b6f2d7189b9",
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_subset_eval.py": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/cache/kv_transport.py": "c7d634d62b67dc96cdf215cc7079c12b3c11437b1ae4c5d6ebc11edaac07fda3",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/cache_slot_observer.py": "48406a48771759286734feead9c00de786be4a6fb2133c2c9ad9220933edc596",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/cache_slot_provenance.py": "0f82da341aa795f5d81bb45115db581fda2b1d4fc4db080823df3bd6c695ab43",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/cache_slot_trace.py": "73d5a36b87991a1f022ee10a2d5d4052961a0dbdbe31fb838997b24227019dc2",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/contained_import_logging.py": "0efd5aa03a4c65677752d6f5a274b7a06883c4820df2db3f174b78e19221abee",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/decoder_boundary_capture.py": "eaf544f3fc0f720edaf94c3f77a85a1d0fb89182a6e4f1b4074a84c8edb8f7d0",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/frame_coherence_capture.py": "008e36fa5445cc062f63945c21800e1c5ba96b03d2dfd653734a46241d75dd2e",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/isolated_decoder_reference.py": "22524ab2879e547f9d778e2b3143ac331f7b68018da8366825b5de6776bdcf2d",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/joint_capture_device.py": "b1c46bade6b2529a165ad995770ca41a312db30583237fdc1b6bb58222a90d51",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py": "f17032957d522d1364d027876d7ba4403d43ddd1e72c8bf528267b6a3486ed53",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/metric_depth_lineage.py": "1752b44f7a02f40d84d1c758c993f3937ce89a74b1632a407223964141c8a0af",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/model_pixel_registration.py": "b8440992d3e2cb151457e5fa9227afab63145552b0a72a79071c02114981babf",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/sensor_origin_observer.py": "96ba2a1761a2f54a223243c2d678b08f62ed4106f279a2b077473e82ffc6c509",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/sensor_origin_trace.py": "9326e5f53c558a38fec2d4f6a9b77142a9e5d8b555781d12a9b82ecc116e10e0",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/temporal_frame_protocol.py": "e754dc262b0b210fa8e7576a8810956dafedfaedded110712a7a5f90288cd814",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/vision_boundary_capture.py": "a54486bd7ccaea03b5dc98795626208379e462b42c3ced60d68eeed61193aa3e",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/vla_cache_attention_probe.py": "b1924ad16ad33ca69cdcccb8a2913743fde095dc560a58bda2fe7c283b09f728",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/vla_cache_geometry_join.py": "fc36a3f93612c5e19ab0158523872b53e54ef9e5092547b3fc55dca04ccbe554",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/vla_cache_rollout_geometry.py": "6fe37dfd2c905bc97cd905c09b0cd7170a482748075ce3d076ce585ee7be9b18",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/geometry/projection.py": "e7e36f2d9f146801d34532c99ab72a43b51ff6ef6a4b6bf023865c4b29306de2",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/transport/geometric_plan.py": "6aa1a607d89254c08cad444d940a6bfd31561ba84425285982153ab2fb647d67",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/types.py": "36856ba176549ae3ab8caab641bf5948a1dc63d928b5be8fdf0799c8093e1f31",
+    "/rhome/satyam/projects/georeuse-vla/repo/scripts/run_stage1_cache_slot_diagnostic.sh": "5c349ca261a8253ad29744f99e1c42c174fe57f89f558d8b14c90907048ceb80",
+    "/rhome/satyam/projects/georeuse-vla/repo/scripts/run_stage1_decoder_boundary_diagnostic.sh": "fdf838847ae87fd4713b6d4d9f53cf8463bd310753c06be51ce8b1c8a1fc4049",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/environments/base.py": "16a044bf28cd39623c286d72f8be2f3789d53e215d77bef3b88ca33511c87687",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/binding_utils.py": "f282a5a48dd215363ce3f981ce4126d91639c6e00fa530f0615cd5ab598372a8",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/log_utils.py": "11fc4063dd2b558f0d7d8e268d2b7a0e9fd869867baa5ecfc43d4a0564e551e9",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/observables.py": "439a08b80ae70ecf683206167c341d81704b6abf8a41cae5a30137bc2eb4951c",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/run_libero_eval.py": "b265b241a608138ce09a4426312fe6eb32a6327af2c1b45377677c6723ec1cf8",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py": "0ee61ce0eb79f9a661ec4a99454878d8842cc0d6d62fb00c4b2ba5de4573631c",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/robot_utils.py": "61109d1de8f7ed4cfc4d97a65b8ca5326fefe0d4da4b15c73732f77568d3e34d",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/modeling_prismatic.py": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a"
+  },
+  "loaded_source_pins": {
+    "/rhome/satyam/projects/georeuse-vla/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/__init__.py": "684e686bef4e6b503bbb90afd86b16ec443489603584a5d8a9e2b36968143a8c",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/functional.py": "d6ffe10a874e60b477f8e9b82353fede70457e370e31fe54be37ba9169d8f954",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/activation.py": "4bbd8370c8b2c01a9199f1a4ba80221a3f9bd34d3025a0f2a42e624357e5c0fc",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/linear.py": "86ddc6010e944590eb39eb12bfcda6716be5da834a0f33c44c054e98ffad0c65",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/cache_utils.py": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_renderer_ray_contract.py": "501c2df9d63d9def3a8227fbc3f710fcf6c24b9a45f3ac67a913ecffcacfcdc0",
+    "/rhome/satyam/projects/georeuse-vla/repo/baselines/vla_cache/run_libero_subset_eval.py": "7e9840be720985d64ce2b231d71522158e4ca88735474a514cf1cdccb491cf06",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/decoder_boundary_capture.py": "eaf544f3fc0f720edaf94c3f77a85a1d0fb89182a6e4f1b4074a84c8edb8f7d0",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/isolated_decoder_reference.py": "22524ab2879e547f9d778e2b3143ac331f7b68018da8366825b5de6776bdcf2d",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/joint_capture_device.py": "b1c46bade6b2529a165ad995770ca41a312db30583237fdc1b6bb58222a90d51",
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/libero_correspondence.py": "f17032957d522d1364d027876d7ba4403d43ddd1e72c8bf528267b6a3486ed53",
+    "/rhome/satyam/projects/georeuse-vla/third_party/LIBERO_archive_8f1084e3132a39270c3a13ebe37270a43ece2a01/libero/libero/envs/bddl_base_domain.py": "055836670ac5fcac7e033fc86404718fd53854996e5776b1ff68b646f7bbcc9d",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/environments/base.py": "16a044bf28cd39623c286d72f8be2f3789d53e215d77bef3b88ca33511c87687",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/environments/robot_env.py": "47bc637ca19b044674075b14c32b3e1cdc827703c74bcec865127e2b51d14972",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/macros.py": "cb26e24bbb2caa32ec41bb92ff5651e19c88423f5185fa8fc03ba01214d5a2f9",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/renderers/context/egl_context.py": "0919f2232ac4eccde2a1a2e1986b623a99fea109fa86a318cab04537150def49",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/binding_utils.py": "f282a5a48dd215363ce3f981ce4126d91639c6e00fa530f0615cd5ab598372a8",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/camera_utils.py": "320d1fccc23ea09334d747093c12ec014fdad072b71308026cf1dfe48db98afb",
+    "/rhome/satyam/projects/georeuse-vla/third_party/robosuite_archive_fbee5844ff5632f5b5698e204ec5357ca50be0df/robosuite/utils/observables.py": "439a08b80ae70ecf683206167c341d81704b6abf8a41cae5a30137bc2eb4951c",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/libero_utils.py": "4abbdabe8a91758fa89329a7d0301e34954a48b27b0340f4429b6d764f197b39",
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/libero/run_libero_eval.py": "b265b241a608138ce09a4426312fe6eb32a6327af2c1b45377677c6723ec1cf8"
+  },
+  "local_root": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-decoder-boundary-20261004-host81-gpu1-1710",
+  "mirror": {
+    "cache_slots.jsonl": {
+      "bytes": 40796587,
+      "sha256": "8e0f9e7a787e29f1a23405e633eaab5f3480f1cf8d4bc0ae9ce46222ec0a9a9f"
+    },
+    "cpu_before.txt": {
+      "bytes": 29,
+      "sha256": "9ab873a45747b50fc5dc90c86b1815f7dee644ce0c36dd84aea66a6407b9e44d"
+    },
+    "decoder_boundaries.jsonl": {
+      "bytes": 10758055,
+      "sha256": "9df5bc87aaf5c2c20c622bd918501d915d6c02e72d4d3fe298bbb5a151bd6a37"
+    },
+    "decoder_boundaries_episode_0000_query_0000.pt": {
+      "bytes": 64449446,
+      "sha256": "46d36ad206f403d316ec1e43d640f5b1cb2a429f96732d34d70ba4df8e3cab55"
+    },
+    "decoder_boundaries_episode_0000_query_0001.pt": {
+      "bytes": 73296352,
+      "sha256": "cfcc9a1e9a4c8f4d7dcf75e5f81dc7d40ac1e887292ce755cd81328103d99e17"
+    },
+    "decoder_boundaries_episode_0000_query_0002.pt": {
+      "bytes": 73230688,
+      "sha256": "d405a023ee45a5547fa066c92d0b65646a4f560e458eb34a6802d4c612c079f1"
+    },
+    "decoder_boundaries_episode_0000_query_0003.pt": {
+      "bytes": 73132384,
+      "sha256": "5a59b115acf3b8901cc8e846fa5fcaa505fc0994f20e8e49cddb0a2665b2f6d1"
+    },
+    "decoder_boundaries_episode_0000_query_0004.pt": {
+      "bytes": 73116000,
+      "sha256": "d27e6770bae60179bf38e040f38f2d63248d2e2decc691afff8768d61943a994"
+    },
+    "decoder_boundaries_episode_0000_query_0005.pt": {
+      "bytes": 73312736,
+      "sha256": "92de1db079aa2159c076d7a8716e00e1fd2ca4f5b561db8dee32a46c17a24356"
+    },
+    "decoder_boundaries_episode_0000_query_0006.pt": {
+      "bytes": 73296352,
+      "sha256": "0a10ea0668b87b9180842f8fd0f04cd3f2cdada34f0b042e52b2c2a755587ece"
+    },
+    "decoder_boundaries_episode_0000_query_0007.pt": {
+      "bytes": 73427552,
+      "sha256": "c2c44059677c428c78ff753eb4b304213567943dd9549270e4530af950187016"
+    },
+    "decoder_boundaries_episode_0000_query_0008.pt": {
+      "bytes": 73279968,
+      "sha256": "d5bc1af16a4324813e7470f62c1085478112be2129f4df5a38828c1bdbb704aa"
+    },
+    "decoder_boundaries_episode_0000_query_0009.pt": {
+      "bytes": 73279968,
+      "sha256": "99ec0a1c13acfe86f2908744ec7f69c44e8a4fb1a0e5b2d32eb0931f8a1d17ee"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0000.pt": {
+      "bytes": 44623538,
+      "sha256": "d18c701c93ae0f024f67fd69ea8e837d745a97b30682e9ed42e2a6c8c7b2e393"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0001.pt": {
+      "bytes": 78790746,
+      "sha256": "63f1c590bcba1cc88891ae821ec9f2294db8513ae56a5923bf860cb6cae07be6"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0002.pt": {
+      "bytes": 78757978,
+      "sha256": "febe16b5d20dc197bcf17a00f80e803f57523ea3c5dc3a884a4782766c048fea"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0003.pt": {
+      "bytes": 78708762,
+      "sha256": "2edf52e8a184b32547cd989bb9e3dcf9f2f9ec0fbdc69f05834d9b0adde5c235"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0004.pt": {
+      "bytes": 78700570,
+      "sha256": "449cc1868afb3e290585bfce8636338db6c050b654223725b28178b17f5d6b46"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0005.pt": {
+      "bytes": 78798938,
+      "sha256": "a6e920ae16396584f9625e596928101a9021499d0791d8a0d21b03a7da1b3e74"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0006.pt": {
+      "bytes": 78790746,
+      "sha256": "c5ab51f7f3afc0df2311697175e4ccd1e26a139e8ba727f27ea9125d684a6bbc"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0007.pt": {
+      "bytes": 78856346,
+      "sha256": "f77373d298500a13e84bed89c0d2befbaa46110afbd4de12de373b4f8ba3f761"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0008.pt": {
+      "bytes": 78782554,
+      "sha256": "747b0f193d4a01569c7f18e0f96df40680405e0736e3d35de4f97171874c7fb2"
+    },
+    "decoder_boundaries_replay_episode_0000_query_0009.pt": {
+      "bytes": 78782554,
+      "sha256": "cbb07dd07cb1094553dc1324bd3763636bc9c7e3010651e8d33ee87b0d0468f0"
+    },
+    "decoder_boundaries_replays.jsonl": {
+      "bytes": 18764,
+      "sha256": "d68a01624aca55e63a3f8a97eb117d8f4e9479d147cde49f5e67ea0abc8397f2"
+    },
+    "ended_at.txt": {
+      "bytes": 21,
+      "sha256": "ac72bafa3483712c3c0e8446c4f10231aa0c883b3c15284938001b64a86d3ada"
+    },
+    "exit_code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "frame_coherence.jsonl": {
+      "bytes": 910885,
+      "sha256": "b0a190995ea1f26f889fec829271a5a63926cc1e661a0a531b2da6db8f1f583d"
+    },
+    "frame_coherence_episode_0000_query_0000.npz": {
+      "bytes": 1200540,
+      "sha256": "795969b18b16f5a71fed869b4d902dbff31ca78ff15f83a9f14f1ffe5ad7b0e4"
+    },
+    "frame_coherence_episode_0000_query_0001.npz": {
+      "bytes": 1253275,
+      "sha256": "3e7ba05b20e7e904c1bcd23420d9a3fa6b5fdb663879d5d08246e66429c1ab4b"
+    },
+    "frame_coherence_episode_0000_query_0002.npz": {
+      "bytes": 1036402,
+      "sha256": "4f7380e6b252d1d65a4d0337f6c99b1f3da0a6c12bdd350adaa81c9eb785d7d6"
+    },
+    "frame_coherence_episode_0000_query_0003.npz": {
+      "bytes": 1322109,
+      "sha256": "4d7cc3651a08b804a1ce602adb98e5d2da80e1d2853fa3e35f3740bdba7e61cf"
+    },
+    "frame_coherence_episode_0000_query_0004.npz": {
+      "bytes": 1370112,
+      "sha256": "a7589d5ff3bd9cf773e30a3baf2b350121e91bb241c8a3c88691c2c043ea3ca2"
+    },
+    "frame_coherence_episode_0000_query_0005.npz": {
+      "bytes": 1398364,
+      "sha256": "c88ff01dc9e084a1572c030f89cbc60dc48a24d5ea2373bdc0c1a35939112c9a"
+    },
+    "frame_coherence_episode_0000_query_0006.npz": {
+      "bytes": 1402390,
+      "sha256": "79607ad300211d4c3633cf452e2423abd0b0f70325ef54546ac5ff97ffe8f29c"
+    },
+    "frame_coherence_episode_0000_query_0007.npz": {
+      "bytes": 1398655,
+      "sha256": "f6c39d6b8325aa94c90b66370e1a1446796ea7703facfef6b002431fb180ada4"
+    },
+    "frame_coherence_episode_0000_query_0008.npz": {
+      "bytes": 1299316,
+      "sha256": "a58ba79c319de287e34329c97a47e23f76a5d47e64cd8c5c81e4453215ce18ec"
+    },
+    "frame_coherence_episode_0000_query_0009.npz": {
+      "bytes": 1415962,
+      "sha256": "bef5d21d388112e96bc07ec3cbba764ee6c6ef86308011246738a3579baf127a"
+    },
+    "geometry_correspondence_query_0001_primary.json": {
+      "bytes": 32202,
+      "sha256": "c2de7c5fb5abbfe4189513257a969b0f5dfbe856cb52330db4d2221df89a1ddd"
+    },
+    "geometry_correspondence_query_0001_wrist.json": {
+      "bytes": 30219,
+      "sha256": "0d890d275cbd618e8a2d8fb4cd709604aa31d339e84177f20ac8aa4173b1ed7b"
+    },
+    "geometry_correspondence_query_0002_primary.json": {
+      "bytes": 31439,
+      "sha256": "658739010b51ced0a200e4e9d85a5d41c026f1096c151a9219f6774855c68266"
+    },
+    "geometry_correspondence_query_0002_wrist.json": {
+      "bytes": 22016,
+      "sha256": "6e1c4787f6a79f735d453ff5f0b98508d24dca542da557fbfee78ddc38c703f0"
+    },
+    "geometry_correspondence_query_0003_primary.json": {
+      "bytes": 30517,
+      "sha256": "8a8ab9f04de36817413f5f9698228c58a76deea22a2092cb5d3485e0db583c38"
+    },
+    "geometry_correspondence_query_0003_wrist.json": {
+      "bytes": 20096,
+      "sha256": "4834d23a2f6c9875c978ef2a1cc076e941e3abac353ef93cb94420c68b16c9d1"
+    },
+    "geometry_correspondence_query_0004_primary.json": {
+      "bytes": 32775,
+      "sha256": "ead68a009e8cb41c5526872f89ac3f751bf24ad9ad72e030e84ab5986063ae1b"
+    },
+    "geometry_correspondence_query_0004_wrist.json": {
+      "bytes": 19019,
+      "sha256": "6fd797d89eeb50758de7e24c873ee680ef39833c22e460cfc3c0d5d6a4bb406f"
+    },
+    "geometry_correspondence_query_0005_primary.json": {
+      "bytes": 32613,
+      "sha256": "68e9e6668c2456b7f6de821d5e7b89eca2a71cb99d1366bf965c1a827d9489dd"
+    },
+    "geometry_correspondence_query_0005_wrist.json": {
+      "bytes": 13988,
+      "sha256": "73db960542070f322e543d7aa296ce22df182fe42e7340f46529d7af26bb3b01"
+    },
+    "geometry_correspondence_query_0006_primary.json": {
+      "bytes": 33287,
+      "sha256": "3c131d90876fe44fbe1be737b52d41a7ee2010eb6883bcb883b023c5dfdd4235"
+    },
+    "geometry_correspondence_query_0006_wrist.json": {
+      "bytes": 23784,
+      "sha256": "dc143789f8390bd2c34cf41c3c8ef87547d2ff9f9fa4fe8824765a11c350fc7e"
+    },
+    "geometry_correspondence_query_0007_primary.json": {
+      "bytes": 32193,
+      "sha256": "d441e4cf9d2b1caeac038fdcc5a26f8dc19a2464c5663d4f2ba791c18909f1b9"
+    },
+    "geometry_correspondence_query_0007_wrist.json": {
+      "bytes": 35616,
+      "sha256": "54b2a77645e6eff42484233274870309d752f9d143e516c21dd9229b7ba69941"
+    },
+    "geometry_correspondence_query_0008_primary.json": {
+      "bytes": 30623,
+      "sha256": "4e233471603327f7745a2dc8928b2c32a3d0e1b2ce8aa115448a5c02aec077cd"
+    },
+    "geometry_correspondence_query_0008_wrist.json": {
+      "bytes": 36792,
+      "sha256": "ce3ee11f4183896027a757f0ece71de7b5476e04dadbcc09587e01d675d6053d"
+    },
+    "geometry_correspondence_query_0009_primary.json": {
+      "bytes": 29954,
+      "sha256": "6a22f4f77fbda409a75c652965b05e618059e5fca1695fe800be06d466c701b1"
+    },
+    "geometry_correspondence_query_0009_wrist.json": {
+      "bytes": 15897,
+      "sha256": "f47235a7ea8927c301bf5e87a1e5bdbf819370a828d7a9c6c7af228d19289663"
+    },
+    "gpu.txt": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "gpu_before.csv": {
+      "bytes": 344,
+      "sha256": "1c3be1e670da53f3046530c1e45b626446b4954b7caad11a7e054f352387c8b6"
+    },
+    "host.txt": {
+      "bytes": 28,
+      "sha256": "44860f63c16597c3d2c749892b6fa5960b853945cb9488182835e282a33d8301"
+    },
+    "logs/EVAL-libero_spatial-openvla-2026_10_04-17_07_48--decoder-boundary-numerical-shadow-subset-summary.json": {
+      "bytes": 39897,
+      "sha256": "64e0e22ac1de22c61414aaccbc53cb51e724f51ebbf4aaf5f5f6e13447ef8a22"
+    },
+    "logs/EVAL-libero_spatial-openvla-2026_10_04-17_07_48--decoder-boundary-numerical-shadow.txt": {
+      "bytes": 467,
+      "sha256": "89d103ec93297a1829072a9d47ec3c676ee3282aa2f2163adfe9c971c2b37adf"
+    },
+    "logs/joint_renderer_device.json": {
+      "bytes": 1020,
+      "sha256": "f075db3654ba91692d37b50592fc33af4eac13d64124fa5f2e39633f8780bfa1"
+    },
+    "processes_before.csv": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "query_timing.jsonl": {
+      "bytes": 1155,
+      "sha256": "3d2a55513dc30b68e705e9a7202b48666efc3d6075791c080b331ed98c6b8b06"
+    },
+    "query_timing.manifest.json": {
+      "bytes": 1341,
+      "sha256": "ae0748af984c0cedad7c8d9080538190589ae142ffccbfc5acededbba31f04d1"
+    },
+    "query_timing.memory.json": {
+      "bytes": 303,
+      "sha256": "11870953f222150cf6a04c74a8c48a70546e5cbe5ec0e6d41a630f44254b73ad"
+    },
+    "runner.pid": {
+      "bytes": 8,
+      "sha256": "4c482130faf81b25b296bcb40706c48897df9d7f9b0b18e8d2edff42f4c74b83"
+    },
+    "selection.jsonl": {
+      "bytes": 45029,
+      "sha256": "e15a65e6b327818dab11f5f935c0d8b2103935e549040c30c8a3e22e3e7a5616"
+    },
+    "sensor_origins.jsonl": {
+      "bytes": 17702,
+      "sha256": "120a0fd1d99f4036e55a8d5edacac20e17f9b06e4b064e172e5f34a1c6d1de4f"
+    },
+    "source_sha256.txt": {
+      "bytes": 6580,
+      "sha256": "5c4035fdc19fe5bfb1c5e63abc00d929a1c241449c707a35c572fd945079046d"
+    },
+    "started_at.txt": {
+      "bytes": 21,
+      "sha256": "ee3d81ca51d9cd1b9d37c579e2b0ebeb87851ce9761f6ea0eb0582e71852c63b"
+    },
+    "stdout.log": {
+      "bytes": 49058,
+      "sha256": "07959029ff283bf5fc6a848b35d429c887540d8c27a619adb8e48e54f4c0132d"
+    },
+    "temporal_frames.jsonl": {
+      "bytes": 38928,
+      "sha256": "682e7b335660d960681607671f7283e0f9348488440f9021d906723051648cf5"
+    },
+    "vision_boundaries.jsonl": {
+      "bytes": 15521,
+      "sha256": "0254e1edc80b4584818e25073d46e1acb1c2a1b355621fc1582942e5826778bd"
+    },
+    "vision_boundaries_episode_0000_query_0000.pt": {
+      "bytes": 7628372,
+      "sha256": "b6f4a1b67378128a064c98d52f40d473db0f9db6c6f08a527bbb4bc110c08eb8"
+    },
+    "vision_boundaries_episode_0000_query_0001.pt": {
+      "bytes": 7628372,
+      "sha256": "ac5a2186e3c36113689f116f040f10ea6c763359be0b447a23fbee496311fd6f"
+    },
+    "vision_boundaries_episode_0000_query_0002.pt": {
+      "bytes": 7628372,
+      "sha256": "f868383009f6939134cc2fae115d0aa3165a3a32b58314561380d92fb004aa0e"
+    },
+    "vision_boundaries_episode_0000_query_0003.pt": {
+      "bytes": 7628372,
+      "sha256": "6bde8185f0e1459916af5f43a1770f0026e96983253ef70e3d1b1de311d05357"
+    },
+    "vision_boundaries_episode_0000_query_0004.pt": {
+      "bytes": 7628372,
+      "sha256": "b45ba4fa193cafda8e1be3618d437489a30cde876b6d52985ae2ddd2ebd42be4"
+    },
+    "vision_boundaries_episode_0000_query_0005.pt": {
+      "bytes": 7628372,
+      "sha256": "54d8143f7e8394a66f2434c55e5dd370f856f8f9d2f47df84edfee7dcb65ee3d"
+    },
+    "vision_boundaries_episode_0000_query_0006.pt": {
+      "bytes": 7628372,
+      "sha256": "66e0af5c514b873a992d2c2facd4d9f5f86c1c1ec5f099f513a240334d44edf5"
+    },
+    "vision_boundaries_episode_0000_query_0007.pt": {
+      "bytes": 7628372,
+      "sha256": "8354905bf36f8cd56a4769ca9336d6094bcc91d30b03c35c2289d3e715891fe6"
+    },
+    "vision_boundaries_episode_0000_query_0008.pt": {
+      "bytes": 7628372,
+      "sha256": "154ff8937d41284569dd5cfb5ea9b6437acd983a06193dae466e1ea3b1f00e6a"
+    },
+    "vision_boundaries_episode_0000_query_0009.pt": {
+      "bytes": 7628372,
+      "sha256": "6fbadd8f7270b67c1626479d1d306f43d0ed78855daf1287272bcab7066904e3"
+    },
+    "vla_cache_same_frame_geometry_trace.jsonl": {
+      "bytes": 61231,
+      "sha256": "ef145a08d3dcf0bb3cd6e8692bf5ff51d4eb306877686bd0090b2db5591ad20c"
+    }
+  },
+  "mirror_bytes": 1620061031,
+  "mirror_files": 84,
+  "remote_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-decoder-boundary-20261004-host81-gpu1-1710",
+  "verification_scope": "Current remote files match recorded hashes; read-only SSH"
+}

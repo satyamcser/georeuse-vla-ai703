@@ -1,0 +1,121 @@
+{
+  "finding": {
+    "interpretation": "For task 9, the dynamic wrist-risk gate falls back on the wrist stream, so correspondence capture and model/runtime variance dominate over JSON trace output.",
+    "next_step": "Profile a mixed task subset that includes actual KV transports, then optimize geometry capture/correspondence cost before final latency claims.",
+    "summary": "Trace-off task9 profiling preserved 3/3 success but did not improve measured step time."
+  },
+  "implementation": {
+    "cached_geometry_join_per_query_stream": true,
+    "geometry_trace_detail": "none",
+    "kv_trace_detail": "summary",
+    "selection_trace_detail": "none",
+    "server_validation": {
+      "py_compile": "passed",
+      "pytest": "17 passed",
+      "ruff": "passed"
+    }
+  },
+  "profile": {
+    "aggregate": {
+      "episodes": 3,
+      "mean_control_hz": 34.223333333333336,
+      "mean_primary_reuse_pct": 30.64,
+      "mean_step_ms": 240.3975,
+      "mean_wrist_reuse_pct": 34.18,
+      "std_step_ms": 37.72197408867498,
+      "success_rate": 1.0,
+      "successes": 3
+    },
+    "episodes": [
+      {
+        "average_step_ms": 264.3323,
+        "control_frequency_hz": 30.26,
+        "reported_primary_reuse_pct": 30.64,
+        "reported_wrist_reuse_pct": 34.18,
+        "seed": 7,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 269.7189,
+        "control_frequency_hz": 29.66,
+        "reported_primary_reuse_pct": 30.64,
+        "reported_wrist_reuse_pct": 34.18,
+        "seed": 11,
+        "success": true,
+        "task_id": 9
+      },
+      {
+        "average_step_ms": 187.1413,
+        "control_frequency_hz": 42.75,
+        "reported_primary_reuse_pct": 30.64,
+        "reported_wrist_reuse_pct": 34.18,
+        "seed": 13,
+        "success": true,
+        "task_id": 9
+      }
+    ],
+    "summary_trace_fields": [
+      {
+        "geometry_trace": null,
+        "geometry_trace_detail": "none",
+        "seed": 11,
+        "selection_trace": null,
+        "selection_trace_detail": "none"
+      },
+      {
+        "geometry_trace": null,
+        "geometry_trace_detail": "none",
+        "seed": 13,
+        "selection_trace": null,
+        "selection_trace_detail": "none"
+      },
+      {
+        "geometry_trace": null,
+        "geometry_trace_detail": "none",
+        "seed": 7,
+        "selection_trace": null,
+        "selection_trace_detail": "none"
+      }
+    ],
+    "trace_counts": {
+      "correspondence_json_files": 0,
+      "geometry_trace_files": 0,
+      "kv_trace_files": 0,
+      "selection_trace_files": 0
+    }
+  },
+  "references": {
+    "kv_dynamic_full_suite": {
+      "episodes": 30,
+      "mean_step_ms": 187.54981,
+      "successes": 30
+    },
+    "kv_dynamic_full_suite_task9": {
+      "episodes": 3,
+      "mean_step_ms": 196.1796,
+      "successes": 3
+    },
+    "kv_dynamic_task9_full_trace": {
+      "episodes": 3,
+      "mean_step_ms": 220.49383333333333,
+      "successes": 3
+    }
+  },
+  "scope": {
+    "date": "2026-10-01",
+    "gpu_training_launched": false,
+    "local_root": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-kv-dynamic-wrist-risk-profile-task9",
+    "mode": "kv-transport-inline-filter-dynamic-wrist-risk",
+    "remote_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-kv-dynamic-wrist-risk-profile-task9",
+    "seeds": [
+      7,
+      11,
+      13
+    ],
+    "suite": "LIBERO-Spatial",
+    "task_ids": [
+      9
+    ]
+  }
+}

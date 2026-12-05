@@ -1,0 +1,111 @@
+# GeoReuse VLA expanded evaluation
+
+Speaker notes for the final exam presentation
+
+## 1. Geometry-aware KV reuse
+
+- Open with the question. Can geometry guide cache reuse while preserving the decisions that drive a robot policy?
+- The final local run exercises saved inputs. The cover shows a real historical frame from the simulator.
+
+**Evidence**
+
+- `artifacts/remote/stage1-joint-frame-feature-20261004-host81-gpu1-1528`
+- `runs/georeuse-local-2080ti-20261202T122126Z/result.json`
+
+## 2. Copy speed improves with decoder depth
+
+- Start with the hypothesis. Batching removes per-layer launch overhead, so its advantage should grow with decoder depth.
+- The 18 decisions come from a saved geometry replay. The 26 scaling rows use profile-matched synthetic caches, with 64 paired timings per row.
+- The speedup describes one copy configuration. The saved-query fidelity check asks a separate question about the contents that were moved.
+
+**Evidence**
+
+- `runs/georeuse-local-2080ti-20261202T122126Z/result.json`
+- `runs/georeuse-local-2080ti-scaling-20261202T124007Z/result.json`
+- `runs/georeuse-local-2080ti-scaling-20261202T124007Z/wrist-value-shadow.json`
+
+## 3. How geometry guides reuse
+
+- Advance through capture, projection and selection. Explain why a moving camera cannot give a reliable same-pixel correspondence by itself.
+- The forced refresh preserves verified geometry lineage. If capture or visibility cannot support reuse, keep the established fallback.
+- Deferral changes when correspondence is computed. Frame capture and retention still happen at the original query boundary.
+
+**Evidence**
+
+- `analysis/georeuse_geometry_handoff_20261201.md`
+- `runs/georeuse-local-2080ti-20261202T122126Z/result.json`
+
+## 4. Two cameras observe the same task
+
+- Play the embedded eight-second replay. Point out that the views are 256-by-256 geometry captures and each saved query appears once in order.
+- The equal hold times are for presentation. They do not imply the simulator or robot moved at the playback cadence.
+
+**Evidence**
+
+- `artifacts/remote/stage1-joint-frame-feature-20261004-host81-gpu1-1528`
+
+## 5. Two kernels preserve the copy snapshot
+
+- Reveal gather before scatter. A separate scratch snapshot preserves sources in cycles and repeated-source moves.
+- The captured-cache parity check counts all six key and value tensors. Integer word transport preserves BF16 bits on Turing.
+
+**Evidence**
+
+- `runs/georeuse-local-2080ti-20261202T122126Z/result.json`
+- `analysis/kv_batched_copy_probe.py`
+
+## 6. The one-layer check showed no median gain
+
+- The left and right panels use different units and scales. Do not sum them into an end-to-end latency estimate.
+- Read the paired deltas as candidate minus reference. The shared-GPU copy p95 was 1.7932 ms for PyTorch and 0.0900 ms for the candidate, equal to the maximum with 12 samples.
+- Peak PyTorch GPU allocation was 57.1 MiB and peak reservation was 62.0 MiB across the smoke run.
+
+**Evidence**
+
+- `runs/georeuse-local-2080ti-20261202T122126Z/result.json`
+
+## 7. The copy advantage grows with active layers
+
+- The figure isolates 27 moves and contiguous BF16. Timing includes staging, scratch allocation, both copies and GPU synchronization.
+- At 30 layers the paired median delta was −0.354 ms/op. The descriptive block-bootstrap interval was −0.356 to −0.350 ms/op.
+- Across all 26 cells, every byte matched. That includes repeated sources, cycles, BF16, FP32, both layouts, and two untouched layers.
+- The full sweep tested 1 to 128 moves. GPU allocator peaks across the sweep were 1,368 MiB allocated and 1,470 MiB reserved.
+
+**Evidence**
+
+- `runs/georeuse-local-2080ti-scaling-20261202T124007Z/result.json`
+- `analysis/georeuse_local_2080_scaling.py`
+
+## 8. Moving wrist values helps some slots
+
+- The comparison uses the same saved fresh V vector for both errors. Compare the previous value at the target slot with the previous value at the geometry-selected source.
+- Negative bars favor transport. The mean paired change was −0.0437, but p95 error changed from 1.232 to 1.237. The largest paired increase was source slot 348 to target 299.
+- The selected slots share one query. This measures V-vector fidelity and cannot establish action agreement, physical correctness, or success rates.
+
+**Evidence**
+
+- `runs/georeuse-local-2080ti-scaling-20261202T124007Z/wrist-value-shadow.json`
+- `analysis/georeuse_wrist_value_shadow_20261202.md`
+
+## 9. The trace left little room for copy savings
+
+- The trace contained 234 queries without staged moves, six with 24 moves, six with 32, and 12 with 36. A staged move count does not guarantee a copy was applied.
+- Weight the local median of the paired time savings at each positive move count by its historical frequency. The resulting 0.031 ms/query is a cross-run scenario.
+- The gap divided by 24/258 gives 25.72 ms of savings required per positive query. Capture and correspondence join are timing targets for a matched follow-up.
+
+**Evidence**
+
+- `runs/georeuse-local-2080ti-scaling-20261202T124007Z/result.json`
+- `analysis/stage1_paired_overhead_breakdown_20261003.md`
+- `analysis/stage1_paired_cache_epoch_production_20261003_report.md`
+
+## 10. The historical policy gap remains open
+
+- Historical policy evidence and local component evidence answer different questions. The historical study used the cache-epoch protocol and recorded 252 and 258 warmed queries.
+- The three planned policy conditions are full inference, faithful official VLA-Cache, and optimized GeoReuse.
+- Five of eight engineering gates have passed. The live observer control, resource duration, and frozen matched protocol still need verification before that benchmark.
+
+**Evidence**
+
+- `analysis/stage1_paired_cache_epoch_production_20261003_report.md`
+- `analysis/stage1_gate_ledger_20261201T1225Z.json`

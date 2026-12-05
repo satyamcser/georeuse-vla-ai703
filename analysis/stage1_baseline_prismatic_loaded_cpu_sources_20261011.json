@@ -1,0 +1,164 @@
+{
+  "scope": "tiny hybrid CPU fixture actual loaded source files, not full-VLA reference authority",
+  "files": {
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/layers/mlp.py": {
+      "sha256": "daf34147a30be416d2d70ae5784baa99567ba511af3da659c27dab58f055f8bb",
+      "bytes": 8457,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/00_mlp.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/layers/patch_embed.py": {
+      "sha256": "83f7355d1b139e2bfdc16dc36b46fd0311badbfeaf0ca9969a0d11a560b90ae7",
+      "bytes": 9598,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/01_patch_embed.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/timm/models/vision_transformer.py": {
+      "sha256": "2e9e77a1092c65b7d6f09d38af69b5fbe5ac72e6d9072ef7eedb03b90945b977",
+      "bytes": 116863,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/02_vision_transformer.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/autograd/grad_mode.py": {
+      "sha256": "53c3c7ec7ecd3434c13cc96a5aa008346f29c19fcbe9f98eec569ba3b728c52f",
+      "bytes": 12959,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/03_grad_mode.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/activation.py": {
+      "sha256": "4bbd8370c8b2c01a9199f1a4ba80221a3f9bd34d3025a0f2a42e624357e5c0fc",
+      "bytes": 55839,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/04_activation.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/container.py": {
+      "sha256": "8e2a1829811af9845cb8bf9200ce66ebcac91efc7d6ba5d78b21cc70b34540f6",
+      "bytes": 34400,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/05_container.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/conv.py": {
+      "sha256": "2deae689a64b98de2750401fabd12da279c1dd9bbc96ed9aec3c439469d04fa8",
+      "bytes": 72637,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/06_conv.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/dropout.py": {
+      "sha256": "da4f9c79d7289384fbaabd3c5be16dbe9950835705a11cd97119df292f9f63bd",
+      "bytes": 11127,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/07_dropout.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/linear.py": {
+      "sha256": "86ddc6010e944590eb39eb12bfcda6716be5da834a0f33c44c054e98ffad0c65",
+      "bytes": 10528,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/08_linear.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/module.py": {
+      "sha256": "41e667d7e848b3f83e9e5a44d360d03ad129c1ff09f8f7c603d7c3ba59ce5f2a",
+      "bytes": 111402,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/09_module.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/normalization.py": {
+      "sha256": "91bc65019c5e2020d5a82d2d44e330d23ae84a48b9841a30518f7edcb4f02dbb",
+      "bytes": 11374,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/10_normalization.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/nn/modules/sparse.py": {
+      "sha256": "fea1b6dccb46df03799473142518f930cbd0bca97f137bdb40eea8ad1a60b425",
+      "bytes": 23391,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/11_sparse.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/torch/utils/_contextlib.py": {
+      "sha256": "7e96d18a2ba0cff0edfb440ef90699358cb0633cf58f06013a7be3cf0087539e",
+      "bytes": 5933,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/12__contextlib.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/cache_utils.py": {
+      "sha256": "c0954c7675ca8d9e4f52a5a7f2bf81e28c52985d47490418cdf481b4a056e422",
+      "bytes": 103072,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/13_cache_utils.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/configuration_utils.py": {
+      "sha256": "98058b565aa4cf1505ecea5a25fcf3e815d9dd432ad0d387158edf0413bb5318",
+      "bytes": 57153,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/14_configuration_utils.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/generation/utils.py": {
+      "sha256": "e651b104d1cfbacf3b0af4d19e3d89c8d0c3d004aa5ed3e19c363d685ba929c3",
+      "bytes": 255743,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/15_utils.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/integrations/peft.py": {
+      "sha256": "3de0c71f0f48f5d597c76b3e7db1cf56c67f66ac6e276eaab2ac671478af7afb",
+      "bytes": 25028,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/16_peft.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/modeling_utils.py": {
+      "sha256": "69b79e56cce5493cd8f474c4a0a5c27a7d1b650a554b4abd48a3e5cf72db0b86",
+      "bytes": 279774,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/17_modeling_utils.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/configuration_llama.py": {
+      "sha256": "61154d95e6be71d68279e60450a0e56a748f96dcc6efe39e7295db5f07d43832",
+      "bytes": 11723,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/18_configuration_llama.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/modeling_llama.py": {
+      "sha256": "34b00dd58c9887780a7947329cb96468a7fe1427e8fa49dc773ce2c1afc627d4",
+      "bytes": 76899,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/19_modeling_llama.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/deprecation.py": {
+      "sha256": "d571c42c4134b2a424ac1fc586d05cc008c793911370b542b0479a9196bc25dc",
+      "bytes": 7614,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/20_deprecation.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/hub.py": {
+      "sha256": "1947c45ed7451ba155008b304e0a8130d89455a4f208560950173d3cf1b6ba7f",
+      "bytes": 58153,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/21_hub.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": {
+      "sha256": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+      "bytes": 9843,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/22_stage1_baseline_input_audit.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_prismatic_cpu_probe.py": {
+      "sha256": "f36ae5eb310f1c7635e6572214beefd51312bbc6e86c2b5e5f98d5796219d188",
+      "bytes": 7967,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/23_stage1_baseline_prismatic_cpu_probe.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_prismatic_runtime.py": {
+      "sha256": "8b7e2c9e228410903493217ced64855297e11bfb33e5edb3d1df9ccc52239da6",
+      "bytes": 21480,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/24_baseline_prismatic_runtime.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_capture.py": {
+      "sha256": "5cd319d52463b3bb39a31d854a1ced33e26930c251366e3629b455c81783580e",
+      "bytes": 11249,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/25_baseline_runtime_capture.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_runtime_graph.py": {
+      "sha256": "bfeafbe6b137cd225a3ba02f2807bf46fc08f14b256d3bc3a0c46f1071d083b0",
+      "bytes": 11816,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/26_baseline_runtime_graph.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/repo/tests/test_baseline_prismatic_runtime.py": {
+      "sha256": "43ed6f9f86144e3d7953df7a9fde26f340ad97940e4c759918b4da9fc9424142",
+      "bytes": 17982,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/27_test_baseline_prismatic_runtime.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/extern/hf/modeling_prismatic.py": {
+      "sha256": "58011d78a27a1b44a8729052b5fd8e06c4dec79fe531e3c91ef91538ccdc1e3a",
+      "bytes": 49212,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/28_modeling_prismatic.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/action_heads.py": {
+      "sha256": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+      "bytes": 9053,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/29_action_heads.py"
+    },
+    "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/prismatic/models/projectors.py": {
+      "sha256": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+      "bytes": 1873,
+      "archive": "artifacts/remote/baseline_prismatic_loaded_cpu_sources_20261011/30_projectors.py"
+    }
+  },
+  "count": 31,
+  "bytes": 1500142,
+  "gpu_launches": 0,
+  "actual_vla_provider_validated": false
+}

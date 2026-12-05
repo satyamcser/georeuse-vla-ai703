@@ -1,0 +1,13 @@
+{
+  "local_tests": {
+    "returncode": 1,
+    "tests": 117,
+    "seconds": 0.440,
+    "failures": ["test_content_mutation_during_hash_rejected: same-size fixture did not produce a detected stat change"],
+    "resolution": "Use deterministic changed-length mutation; retain independent same-content inode-replacement control. Stat checks are not a concurrent-writer sandbox."
+  },
+  "local_ruff_check": {"returncode": 127, "error": "ruff command not found"},
+  "local_ruff_format": {"returncode": 127, "error": "ruff command not found"},
+  "gpu_launches": 0,
+  "all_passed": false
+}

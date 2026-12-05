@@ -1,0 +1,41 @@
+{
+  "diagnostic": {
+    "same_reuse": true,
+    "summary_minus_full_step_ms": 257.2355
+  },
+  "full_trace": {
+    "kv_transport_trace": {
+      "has_full_move_lists": true,
+      "layer_count": 32.0,
+      "mean_applied_move_count": 29.666666666666668,
+      "mean_requested_move_count": 29.666666666666668,
+      "record_count": 9.0,
+      "sequence_length": 605.0
+    },
+    "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-kv-transport-inline-filter/with-georeuse-kv-transport-inline-filter-tasks-0-trials-1-seed-7-20260930",
+    "stdout_metrics": {
+      "average_step_ms": 402.6521,
+      "control_frequency_hz": 19.87,
+      "reported_primary_reuse_pct": 29.96,
+      "reported_wrist_reuse_pct": 11.21
+    }
+  },
+  "method_note": "Compares inline KV transport with full per-move JSON tracing against inline KV transport with summary-only KV tracing. This isolates whether move-list serialization is a dominant overhead.",
+  "summary_trace": {
+    "kv_transport_trace": {
+      "has_full_move_lists": false,
+      "layer_count": 32.0,
+      "mean_applied_move_count": 29.666666666666668,
+      "mean_requested_move_count": 29.666666666666668,
+      "record_count": 9.0,
+      "sequence_length": 605.0
+    },
+    "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-kv-transport-inline-summary-trace/with-georeuse-kv-transport-inline-summary-trace-tasks-0-trials-1-seed-7-20260930",
+    "stdout_metrics": {
+      "average_step_ms": 659.8876,
+      "control_frequency_hz": 12.12,
+      "reported_primary_reuse_pct": 29.96,
+      "reported_wrist_reuse_pct": 11.21
+    }
+  }
+}

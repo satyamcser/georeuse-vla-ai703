@@ -1,0 +1,27 @@
+{
+  "local_tests": {
+    "exit_code": 0,
+    "output": "test_authorized_path_mapping (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_authorized_path_mapping) ... ok\ntest_config_mismatch (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_config_mismatch) ... ok\ntest_duplicate_or_missing_raw_outcome (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_duplicate_or_missing_raw_outcome) ... ok\ntest_duplicate_tasks_or_zero_trials (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_duplicate_tasks_or_zero_trials) ... ok\ntest_input_not_modified (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_input_not_modified) ... ok\ntest_mismatch_fail_closed (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_mismatch_fail_closed) ... ok\ntest_paths_outside_project_rejected (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_paths_outside_project_rejected) ... ok\ntest_raw_failure_preserved_and_protocol_unknown (test_baseline_acceptance_audit.BaselineAcceptanceTests.test_raw_failure_preserved_and_protocol_unknown) ... ok\ntest_distinct_initial_states_not_seed_inflation (test_baseline_completion_protocol.BaselineCompletionProtocolTests.test_distinct_initial_states_not_seed_inflation) ... ok\ntest_exact_mode_seed_matrix_and_balanced_order (test_baseline_completion_protocol.BaselineCompletionProtocolTests.test_exact_mode_seed_matrix_and_balanced_order) ... ok\ntest_failure_accounting_and_timing_scope (test_baseline_completion_protocol.BaselineCompletionProtocolTests.test_failure_accounting_and_timing_scope) ... ok\ntest_faithful_baselines_no_georeuse_intervention (test_baseline_completion_protocol.BaselineCompletionProtocolTests.test_faithful_baselines_no_georeuse_intervention) ... ok\ntest_not_launch_authorization_or_stage1_pass (test_baseline_completion_protocol.BaselineCompletionProtocolTests.test_not_launch_authorization_or_stage1_pass) ... ok\ntest_returned_plans_do_not_share_mutable_state (test_baseline_completion_protocol.BaselineCompletionProtocolTests.test_returned_plans_do_not_share_mutable_state) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.001s\n\nOK\n"
+  },
+  "remote_tests": {
+    "exit_code": 0,
+    "output": "test_authorized_path_mapping (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_config_mismatch (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_duplicate_or_missing_raw_outcome (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_duplicate_tasks_or_zero_trials (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_input_not_modified (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_mismatch_fail_closed (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_paths_outside_project_rejected (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_raw_failure_preserved_and_protocol_unknown (test_baseline_acceptance_audit.BaselineAcceptanceTests) ... ok\ntest_distinct_initial_states_not_seed_inflation (test_baseline_completion_protocol.BaselineCompletionProtocolTests) ... ok\ntest_exact_mode_seed_matrix_and_balanced_order (test_baseline_completion_protocol.BaselineCompletionProtocolTests) ... ok\ntest_failure_accounting_and_timing_scope (test_baseline_completion_protocol.BaselineCompletionProtocolTests) ... ok\ntest_faithful_baselines_no_georeuse_intervention (test_baseline_completion_protocol.BaselineCompletionProtocolTests) ... ok\ntest_not_launch_authorization_or_stage1_pass (test_baseline_completion_protocol.BaselineCompletionProtocolTests) ... ok\ntest_returned_plans_do_not_share_mutable_state (test_baseline_completion_protocol.BaselineCompletionProtocolTests) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 0.004s\n\nOK\n"
+  },
+  "analysis/stage1_baseline_completion_protocol.py check": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "analysis/stage1_baseline_completion_protocol.py format --check": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "tests/test_baseline_completion_protocol.py check": {
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "tests/test_baseline_completion_protocol.py format --check": {
+    "exit_code": 0,
+    "output": ""
+  },
+  "all_passed": true
+}

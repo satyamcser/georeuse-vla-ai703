@@ -1,0 +1,31 @@
+{
+  "initial_lint": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (106 > 100)\n  --> tests/test_baseline_tokenizer_state.py:57:101\n   |\n55 |         value = reference()\n56 |         saved = copy.deepcopy(value)\n57 |         self.assertEqual(state_digest(json.dumps(value)), state_digest(json.dumps(value, sort_keys=True)))\n   |                                                                                                     ^^^^^^\n58 |         self.assertEqual(value, saved)\n   |\n\nFound 1 error.\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n  --> georeuse/experiments/baseline_tokenizer_state.py:80:77\n   |\n79 |             if type(backend) is not self._class or (\n   -                 type.__getattribute__(self._class, \"__dict__\").get(\"to_str\")\n   -                 is not self._descriptor\n80 +                 type.__getattribute__(self._class, \"__dict__\").get(\"to_str\") is not self._descriptor\n81 |             ):\n   |\n\nunformatted: File would be reformatted\n  --> tests/test_baseline_tokenizer_state.py:57:26\n   |\n56 |         saved = copy.deepcopy(value)\n   -         self.assertEqual(state_digest(json.dumps(value)), state_digest(json.dumps(value, sort_keys=True)))\n57 +         self.assertEqual(\n58 +             state_digest(json.dumps(value)), state_digest(json.dumps(value, sort_keys=True))\n59 +         )\n60 |         self.assertEqual(value, saved)\n--------------------------------------------------------------------------------\n67 |                 state_digest(json.dumps(value))\n   -         for raw in ('{\"x\":1,\"x\":2}', '{\"x\":NaN}', '[0]', None):\n68 +         for raw in ('{\"x\":1,\"x\":2}', '{\"x\":NaN}', \"[0]\", None):\n69 |             with self.subTest(raw=raw), self.assertRaises(ValueError):\n   |\n\n2 files would be reformatted\n",
+    "stderr": ""
+  },
+  "import_sort": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format_apply": {
+    "returncode": 0,
+    "stdout": "2 files reformatted\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "hashes": {
+    "georeuse/experiments/baseline_tokenizer_state.py": "5604e15576ca621a6e943437251ebcb22ff47783143a2c7afdaa4e33ffd51ecd",
+    "tests/test_baseline_tokenizer_state.py": "b504b08151b0c86712a43b5331b03ca43736e5eb8b9913f98acdc6b8862fd00a"
+  }
+}

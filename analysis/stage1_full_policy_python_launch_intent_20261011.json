@@ -1,0 +1,16 @@
+{
+  "scope": "one DISTINCT original config-class generated-code negative CPU diagnostic, no constructors/policy/GPU",
+  "declared_at_utc": "2026-10-11T03:12:42.101757+00:00",
+  "host": "143.248.201.81",
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-python-20261011-host81-cpu-031242",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-python-parent-20261011-host81-cpu-031242",
+  "planned_config_constructions": 0,
+  "planned_negative_controls": 1,
+  "planned_encoding_forward_calls": 0,
+  "source_book_sha256": "9075860f1f5784149085d162d49ec1c6a0f2a3570c161cfb28256086db01bbce",
+  "planning_estimate_seconds": 120,
+  "timeout_seconds": 300,
+  "gpu_launches": 0,
+  "private_weight_staging": false,
+  "expected_latest_exit_utc": "2026-10-11T03:18:12.101776+00:00"
+}

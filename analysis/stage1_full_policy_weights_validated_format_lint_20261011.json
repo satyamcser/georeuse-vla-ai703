@@ -1,0 +1,33 @@
+{
+  "initial_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 0,
+    "stdout": "4 files already formatted\n",
+    "stderr": ""
+  },
+  "import_sort": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "format_apply": {
+    "returncode": 0,
+    "stdout": "4 files left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "hashes": {
+    "georeuse/experiments/baseline_installed_weights.py": "7eb6ee371b8c339c39812cefb8fb9c9148fb08a1d45e1686f4e78a9acbc50630",
+    "analysis/stage1_baseline_model_references.py": "6149401f9a3458e0a6c3a77ba5a90d086ff1616c42c8b2bc9c29660bc81b7fb2",
+    "tests/test_baseline_installed_weights.py": "b4386feb73ed8e792fdcda5bbb30512663aec75b734ad7867bb084d178e49fa3",
+    "tests/test_baseline_model_references.py": "dd5f74e4fe42cb9a053879b5c342291bf7b0e8c8b7f62c8681e09f2fc7bf69f4"
+  }
+}

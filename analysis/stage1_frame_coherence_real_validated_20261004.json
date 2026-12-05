@@ -1,0 +1,544 @@
+{
+  "all_array_files_and_content_hashes_verified": true,
+  "analyzer_sha256": "6fd6830e36a30280c5a919eb7d0af48439f1427e142c604a998c35e68b574f5f",
+  "camera_samples": 20,
+  "depth_equal_samples": 0,
+  "equal_passive_simulation_states": 10,
+  "equal_simulation_times": 10,
+  "known_source_associations": 10,
+  "limitations": [
+    "Same passive simulation state does not date cached sensor RGB/depth observations.",
+    "RGB inequality does not alone prove why sensor values differ or their exact age.",
+    "Vertical flip comparison is image evidence, not a calibrated ray-map proof.",
+    "No registered neural error, quality parity, FLOPs or production latency claim.",
+    "Upstream checkpoint initialization retains config/backup writes; observer adds none."
+  ],
+  "observations": [
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 1135,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 5.3840705749097495e-05,
+        "mean_absolute": 1.0086605805499581e-07
+      },
+      "query": 0,
+      "rgb": {
+        "different_elements": 94,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 23.0,
+        "mean_absolute": 0.0012563069661458333
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194781,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 189.0,
+        "mean_absolute": 55.68704732259115
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 58598,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.008189664155908605,
+        "mean_absolute": 2.4588174054312245e-06
+      },
+      "query": 0,
+      "rgb": {
+        "different_elements": 3184,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 46.0,
+        "mean_absolute": 0.030064900716145832
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 192350,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 207.0,
+        "mean_absolute": 71.78400166829427
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 3613,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 1.9840558505216244,
+        "mean_absolute": 0.0008566238270993846
+      },
+      "query": 1,
+      "rgb": {
+        "different_elements": 6108,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 74.0,
+        "mean_absolute": 0.18680318196614584
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194781,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 195.0,
+        "mean_absolute": 55.25689188639323
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65141,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.09165636139529981,
+        "mean_absolute": 0.0003712833004924458
+      },
+      "query": 1,
+      "rgb": {
+        "different_elements": 76948,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 119.0,
+        "mean_absolute": 2.2478535970052085
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 191399,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 208.0,
+        "mean_absolute": 70.81656901041667
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 5372,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.2116743052369547,
+        "mean_absolute": 0.0022290156717337784
+      },
+      "query": 2,
+      "rgb": {
+        "different_elements": 10759,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 98.0,
+        "mean_absolute": 0.4274851481119792
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194736,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 192.0,
+        "mean_absolute": 55.49844868977865
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65384,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.05134673640888193,
+        "mean_absolute": 0.0004534922556456026
+      },
+      "query": 2,
+      "rgb": {
+        "different_elements": 87352,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 141.0,
+        "mean_absolute": 2.567657470703125
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 191294,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 199.0,
+        "mean_absolute": 65.92762247721355
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 7969,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.301390766777831,
+        "mean_absolute": 0.00440971304777075
+      },
+      "query": 3,
+      "rgb": {
+        "different_elements": 18051,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 179.0,
+        "mean_absolute": 1.0452677408854167
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194546,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 183.0,
+        "mean_absolute": 57.50133260091146
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65273,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.052971622549750574,
+        "mean_absolute": 0.0014767901025642613
+      },
+      "query": 3,
+      "rgb": {
+        "different_elements": 79611,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 129.0,
+        "mean_absolute": 2.007451375325521
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 186263,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 189.0,
+        "mean_absolute": 56.56725565592448
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 7761,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.3114137758067654,
+        "mean_absolute": 0.002602905038914952
+      },
+      "query": 4,
+      "rgb": {
+        "different_elements": 16685,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 141.0,
+        "mean_absolute": 0.694549560546875
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194712,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 211.0,
+        "mean_absolute": 59.70704142252604
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65196,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.05393520067730989,
+        "mean_absolute": 0.0017676249552152938
+      },
+      "query": 4,
+      "rgb": {
+        "different_elements": 110059,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 177.0,
+        "mean_absolute": 4.076202392578125
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 185387,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 191.0,
+        "mean_absolute": 60.8890380859375
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 7314,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.074617985766861,
+        "mean_absolute": 0.0019862659863488404
+      },
+      "query": 5,
+      "rgb": {
+        "different_elements": 15292,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 101.0,
+        "mean_absolute": 0.5587514241536459
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194685,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 180.0,
+        "mean_absolute": 58.54033915201823
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 55696,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.05449746294249276,
+        "mean_absolute": 0.001911161558353031
+      },
+      "query": 5,
+      "rgb": {
+        "different_elements": 119317,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 155.0,
+        "mean_absolute": 8.950693766276041
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 189204,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 209.0,
+        "mean_absolute": 75.89969889322917
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 7327,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.0729356907746315,
+        "mean_absolute": 0.0007576271206952689
+      },
+      "query": 6,
+      "rgb": {
+        "different_elements": 12406,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 135.0,
+        "mean_absolute": 0.3417154947916667
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194555,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 180.0,
+        "mean_absolute": 58.178792317708336
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65536,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.060306892194379264,
+        "mean_absolute": 0.00048377683815771
+      },
+      "query": 6,
+      "rgb": {
+        "different_elements": 78745,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 178.0,
+        "mean_absolute": 2.6850128173828125
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 188221,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 208.0,
+        "mean_absolute": 67.16760762532552
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 7540,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.1317986014470476,
+        "mean_absolute": 0.0036347855437105325
+      },
+      "query": 7,
+      "rgb": {
+        "different_elements": 18569,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 127.0,
+        "mean_absolute": 0.9217376708984375
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194778,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 190.0,
+        "mean_absolute": 59.0816396077474
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65510,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.06996169872561624,
+        "mean_absolute": 0.0017280816317341832
+      },
+      "query": 7,
+      "rgb": {
+        "different_elements": 109353,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 188.0,
+        "mean_absolute": 6.7442474365234375
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 190026,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 203.0,
+        "mean_absolute": 70.09693908691406
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 8458,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.3354081378154476,
+        "mean_absolute": 0.002923164097763941
+      },
+      "query": 8,
+      "rgb": {
+        "different_elements": 17574,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 136.0,
+        "mean_absolute": 0.771209716796875
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194689,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 206.0,
+        "mean_absolute": 60.290252685546875
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65526,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.14246941214527442,
+        "mean_absolute": 0.0011221148387752758
+      },
+      "query": 8,
+      "rgb": {
+        "different_elements": 98050,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 183.0,
+        "mean_absolute": 5.0830078125
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 187212,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 203.0,
+        "mean_absolute": 70.7545878092448
+      }
+    },
+    {
+      "camera": "primary",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 10370,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 2.287932956155462,
+        "mean_absolute": 0.008111812013158828
+      },
+      "query": 9,
+      "rgb": {
+        "different_elements": 27540,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 192.0,
+        "mean_absolute": 2.3614349365234375
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 194769,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 207.0,
+        "mean_absolute": 59.40216573079427
+      }
+    },
+    {
+      "camera": "wrist",
+      "convention": "opengl",
+      "depth_m": {
+        "different_elements": 65396,
+        "elements": 65536,
+        "exact_equal": false,
+        "max_absolute": 0.018245979726804196,
+        "mean_absolute": 0.002387090102269647
+      },
+      "query": 9,
+      "rgb": {
+        "different_elements": 93145,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 173.0,
+        "mean_absolute": 2.5902201334635415
+      },
+      "rgb_vertical_flip_comparison": {
+        "different_elements": 187253,
+        "elements": 196608,
+        "exact_equal": false,
+        "max_absolute": 208.0,
+        "mean_absolute": 71.37734985351562
+      }
+    }
+  ],
+  "physical_registration_validated": false,
+  "queries": 10,
+  "reference_action_hash_equal": 10,
+  "reference_model_rgb_hash_equal": 10,
+  "rgb_equal_samples": 0,
+  "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-frame-coherence-20261004-host81-gpu1-0455"
+}

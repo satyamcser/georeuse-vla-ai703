@@ -1,0 +1,26 @@
+{
+  "schema": "stage1-actual-policy-gpu-initialization-prelaunch-block-v1",
+  "attempted_at_utc": "2026-10-14T06:54:03Z",
+  "selected_host": "143.248.201.81",
+  "selected_hostname": "user-System-Product-Name-81",
+  "selected_physical_gpu": 0,
+  "selected_gpu_uuid": "GPU-0e46d149-8a00-bc4c-26a6-2a0dae28eb68",
+  "reference_sha256": "e365613bea4daec3665810747c29845ac617c871eed9a03c6c516d65cd94cbf6",
+  "launcher_pid": 913164,
+  "result": "blocked_before_run_root_and_before_runner",
+  "raised_type": "ValueError",
+  "raised_message": "Selected physical GPU has compute occupants",
+  "post_block_observed_at_utc": "2026-10-14T06:54:36Z",
+  "foreign_compute_process": {
+    "pid": 904106,
+    "process_name": "/mnt/nfs/data/processed_dataset/moogeun/bigmodel_prep_1013/venv_cosmos3/bin/python",
+    "used_memory_mib": 11612
+  },
+  "run_root": "/rhome/satyam/projects/georeuse-vla/runs/stage1-actual-policy-gpu-init-20261014T0654Z",
+  "run_root_exists": false,
+  "gpu_work_started": false,
+  "initialize_calls": 0,
+  "get_action_calls": 0,
+  "inference_calls": 0,
+  "stage1_exit_certified": false
+}

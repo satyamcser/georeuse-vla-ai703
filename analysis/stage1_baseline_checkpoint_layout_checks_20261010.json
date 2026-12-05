@@ -1,0 +1,23 @@
+{
+  "remote_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 107 tests in 2.609s\n\nOK\n"
+  },
+  "ruff": {
+    "returncode": 1,
+    "stdout": "I001 [*] Import block is un-sorted or un-formatted\n  --> projects/georeuse-vla/repo/tests/test_baseline_checkpoint_layout.py:1:1\n   |\n 1 | / import ast\n 2 | | import contextlib\n 3 | | import copy\n 4 | | import hashlib\n 5 | | import io\n 6 | | import json\n 7 | | import os\n 8 | | import shutil\n 9 | | import tempfile\n10 | | import unittest\n11 | | from pathlib import Path\n12 | | from types import SimpleNamespace\n13 | | from unittest import mock\n14 | |\n15 | | from georeuse.experiments.baseline_checkpoint_layout import (\n16 | |     checkpoint_plan,\n17 | |     materialize_checkpoint,\n18 | |     setup_effect_report,\n19 | | )\n20 | |\n21 | | from analysis.stage1_baseline_input_audit import file_pin, tree_pins\n   | |____________________________________________________________________^\n22 |\n23 |   REPO = Path(__file__).resolve().parents[1]\n   |\nhelp: Organize imports\n   |\n14 |\n15 + from analysis.stage1_baseline_input_audit import file_pin, tree_pins\n16 | from georeuse.experiments.baseline_checkpoint_layout import (\n--------------------------------------------------------------------------------\n20 | )\n   -\n   - from analysis.stage1_baseline_input_audit import file_pin, tree_pins\n21 |\n   |\n\nFound 1 error.\n[*] 1 fixable with the `--fix` option.\n",
+    "stderr": ""
+  },
+  "format": {
+    "returncode": 0,
+    "stdout": "2 files already formatted\n",
+    "stderr": ""
+  },
+  "local_tests": {
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "----------------------------------------------------------------------\nRan 107 tests in 0.374s\n\nOK\n"
+  },
+  "all_passed": false
+}

@@ -1,0 +1,60 @@
+{
+  "equivalence_configurations": 458,
+  "accepted": 224,
+  "numpy": "2.3.5",
+  "samples_us": {
+    "numpy_reference": [
+      19.61615,
+      18.4425,
+      18.56466,
+      19.46166,
+      21.19273,
+      18.217830000000003,
+      18.53461,
+      21.22632,
+      18.242810000000002,
+      18.43627,
+      19.57638,
+      18.70072,
+      18.21548,
+      18.31985,
+      17.65765,
+      18.226830000000003,
+      17.77598,
+      17.92773,
+      18.00159,
+      18.751849999999997,
+      18.175729999999998
+    ],
+    "finite_reference": [
+      6.5134799999999995,
+      6.52919,
+      6.57898,
+      6.5444700000000005,
+      6.527699999999999,
+      8.45368,
+      6.56536,
+      6.46848,
+      6.47355,
+      6.85682,
+      6.49737,
+      7.2162,
+      6.42306,
+      6.93205,
+      6.2478,
+      6.15937,
+      6.27101,
+      6.29526,
+      6.46934,
+      6.26234,
+      6.5313
+    ]
+  },
+  "median_us": {
+    "numpy_reference": 18.43627,
+    "finite_reference": 6.5134799999999995
+  },
+  "runtime_sha256": "2697a29baa54fb90e2f8bd08f6bcc1644b572173844a9911dd624f1f44ff0faa",
+  "benchmark_sha256": "cbe9771fbb467d5d9025d279cdba3ff377c415e3d9eb659eb28e7569cad6c548",
+  "limitation": "Synthetic SE3 constructor only; no runtime integration or full-query benefit. Tolerances match pinned NumPy1.26.4 finite-reference comparison with atol=rtol=1e-5."
+}

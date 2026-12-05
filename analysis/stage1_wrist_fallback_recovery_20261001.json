@@ -1,0 +1,724 @@
+{
+  "baseline_full_suite": {
+    "georeuse-kv-pruning-layer": {
+      "episodes": 30,
+      "label": "GeoReuse KV pruning-aware",
+      "mean_primary_reuse_pct": 30.896,
+      "mean_step_ms": 213.60036666666667,
+      "mean_wrist_reuse_pct": 13.403,
+      "success_rate": 0.9,
+      "successes": 27,
+      "task9_episodes": 3,
+      "task9_successes": 0
+    },
+    "georeuse-transport-target": {
+      "episodes": 30,
+      "label": "GeoReuse transport-target mask",
+      "mean_primary_reuse_pct": 31.09,
+      "mean_step_ms": 204.57044,
+      "mean_wrist_reuse_pct": 13.529,
+      "success_rate": 0.9,
+      "successes": 27,
+      "task9_episodes": 3,
+      "task9_successes": 0
+    },
+    "official-vla-cache": {
+      "episodes": 30,
+      "label": "Official VLA-Cache",
+      "mean_primary_reuse_pct": 32.588,
+      "mean_step_ms": 207.43731666666667,
+      "mean_wrist_reuse_pct": 33.789,
+      "success_rate": 1.0,
+      "successes": 30,
+      "task9_episodes": 3,
+      "task9_successes": 3
+    }
+  },
+  "diagnosis": {
+    "evidence": [
+      "Original GeoReuse transport-target and KV-pruning full-suite runs both reached 27/30 and failed only task 9.",
+      "Same-token-only task-9 ablation still failed 0/3, so moved-token transport was not sufficient to explain the failure.",
+      "Preserving the official VLA-Cache wrist path while applying GeoReuse filtering to the primary stream recovered task 9 at 3/3.",
+      "The same wrist-fallback mode recovered the full LIBERO-Spatial suite to 30/30."
+    ],
+    "finding": "Task-9 failure is caused by wrist-stream over-filtering/reuse-policy risk, not by explicit KV transport.",
+    "next_step": "Replace the static wrist fallback with a dynamic per-query wrist-risk policy based on geometry and interaction signals."
+  },
+  "full_suite_recovery": {
+    "transport-target-filter-wrist-fallback": {
+      "aggregate": {
+        "episodes": 30,
+        "mean_control_hz": 40.46033333333333,
+        "mean_primary_reuse_pct": 30.84,
+        "mean_step_ms": 200.52947666666668,
+        "mean_wrist_reuse_pct": 33.834,
+        "std_step_ms": 24.433839642262306,
+        "success_rate": 1.0,
+        "successes": 30
+      },
+      "by_task": {
+        "0": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 30.2,
+          "mean_step_ms": 241.13843333333332,
+          "mean_wrist_reuse_pct": 33.09,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl between plate and ramekin -> plate"
+        },
+        "1": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 31.75,
+          "mean_step_ms": 188.03523333333334,
+          "mean_wrist_reuse_pct": 33.82,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl next to ramekin -> plate"
+        },
+        "2": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 30.02,
+          "mean_step_ms": 182.71533333333335,
+          "mean_wrist_reuse_pct": 32.66,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl from table center -> plate"
+        },
+        "3": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 30.33,
+          "mean_step_ms": 204.73793333333333,
+          "mean_wrist_reuse_pct": 33.84,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl on cookie box -> plate"
+        },
+        "4": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 30.18,
+          "mean_step_ms": 198.13396666666668,
+          "mean_wrist_reuse_pct": 32.47,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl in top drawer -> plate"
+        },
+        "5": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 32.06,
+          "mean_step_ms": 205.08283333333333,
+          "mean_wrist_reuse_pct": 35.29,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl on ramekin -> plate"
+        },
+        "6": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 31.81,
+          "mean_step_ms": 215.4172,
+          "mean_wrist_reuse_pct": 35.04,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl next to cookie box -> plate"
+        },
+        "7": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 31.22,
+          "mean_step_ms": 189.4483,
+          "mean_wrist_reuse_pct": 33.07,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl on stove -> plate"
+        },
+        "8": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 30.19,
+          "mean_step_ms": 199.47393333333335,
+          "mean_wrist_reuse_pct": 34.88,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl next to plate -> plate"
+        },
+        "9": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 30.64,
+          "mean_step_ms": 181.1116,
+          "mean_wrist_reuse_pct": 34.18,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        }
+      },
+      "episodes": [
+        {
+          "average_step_ms": 234.6843,
+          "control_frequency_hz": 34.09,
+          "reported_primary_reuse_pct": 30.2,
+          "reported_wrist_reuse_pct": 33.09,
+          "seed": 7,
+          "success": true,
+          "task_id": 0,
+          "task_name": "black bowl between plate and ramekin -> plate"
+        },
+        {
+          "average_step_ms": 204.4808,
+          "control_frequency_hz": 39.12,
+          "reported_primary_reuse_pct": 31.75,
+          "reported_wrist_reuse_pct": 33.82,
+          "seed": 7,
+          "success": true,
+          "task_id": 1,
+          "task_name": "black bowl next to ramekin -> plate"
+        },
+        {
+          "average_step_ms": 173.5592,
+          "control_frequency_hz": 46.09,
+          "reported_primary_reuse_pct": 30.02,
+          "reported_wrist_reuse_pct": 32.66,
+          "seed": 7,
+          "success": true,
+          "task_id": 2,
+          "task_name": "black bowl from table center -> plate"
+        },
+        {
+          "average_step_ms": 228.5226,
+          "control_frequency_hz": 35.01,
+          "reported_primary_reuse_pct": 30.33,
+          "reported_wrist_reuse_pct": 33.84,
+          "seed": 7,
+          "success": true,
+          "task_id": 3,
+          "task_name": "black bowl on cookie box -> plate"
+        },
+        {
+          "average_step_ms": 195.4887,
+          "control_frequency_hz": 40.92,
+          "reported_primary_reuse_pct": 30.18,
+          "reported_wrist_reuse_pct": 32.47,
+          "seed": 7,
+          "success": true,
+          "task_id": 4,
+          "task_name": "black bowl in top drawer -> plate"
+        },
+        {
+          "average_step_ms": 177.3321,
+          "control_frequency_hz": 45.11,
+          "reported_primary_reuse_pct": 32.06,
+          "reported_wrist_reuse_pct": 35.29,
+          "seed": 7,
+          "success": true,
+          "task_id": 5,
+          "task_name": "black bowl on ramekin -> plate"
+        },
+        {
+          "average_step_ms": 169.4894,
+          "control_frequency_hz": 47.2,
+          "reported_primary_reuse_pct": 31.81,
+          "reported_wrist_reuse_pct": 35.04,
+          "seed": 7,
+          "success": true,
+          "task_id": 6,
+          "task_name": "black bowl next to cookie box -> plate"
+        },
+        {
+          "average_step_ms": 169.7174,
+          "control_frequency_hz": 47.14,
+          "reported_primary_reuse_pct": 31.22,
+          "reported_wrist_reuse_pct": 33.07,
+          "seed": 7,
+          "success": true,
+          "task_id": 7,
+          "task_name": "black bowl on stove -> plate"
+        },
+        {
+          "average_step_ms": 211.2185,
+          "control_frequency_hz": 37.88,
+          "reported_primary_reuse_pct": 30.19,
+          "reported_wrist_reuse_pct": 34.88,
+          "seed": 7,
+          "success": true,
+          "task_id": 8,
+          "task_name": "black bowl next to plate -> plate"
+        },
+        {
+          "average_step_ms": 177.725,
+          "control_frequency_hz": 45.01,
+          "reported_primary_reuse_pct": 30.64,
+          "reported_wrist_reuse_pct": 34.18,
+          "seed": 7,
+          "success": true,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        },
+        {
+          "average_step_ms": 251.2095,
+          "control_frequency_hz": 31.85,
+          "reported_primary_reuse_pct": 30.2,
+          "reported_wrist_reuse_pct": 33.09,
+          "seed": 11,
+          "success": true,
+          "task_id": 0,
+          "task_name": "black bowl between plate and ramekin -> plate"
+        },
+        {
+          "average_step_ms": 192.6266,
+          "control_frequency_hz": 41.53,
+          "reported_primary_reuse_pct": 31.75,
+          "reported_wrist_reuse_pct": 33.82,
+          "seed": 11,
+          "success": true,
+          "task_id": 1,
+          "task_name": "black bowl next to ramekin -> plate"
+        },
+        {
+          "average_step_ms": 190.4006,
+          "control_frequency_hz": 42.02,
+          "reported_primary_reuse_pct": 30.02,
+          "reported_wrist_reuse_pct": 32.66,
+          "seed": 11,
+          "success": true,
+          "task_id": 2,
+          "task_name": "black bowl from table center -> plate"
+        },
+        {
+          "average_step_ms": 172.7098,
+          "control_frequency_hz": 46.32,
+          "reported_primary_reuse_pct": 30.33,
+          "reported_wrist_reuse_pct": 33.84,
+          "seed": 11,
+          "success": true,
+          "task_id": 3,
+          "task_name": "black bowl on cookie box -> plate"
+        },
+        {
+          "average_step_ms": 201.8068,
+          "control_frequency_hz": 39.64,
+          "reported_primary_reuse_pct": 30.18,
+          "reported_wrist_reuse_pct": 32.47,
+          "seed": 11,
+          "success": true,
+          "task_id": 4,
+          "task_name": "black bowl in top drawer -> plate"
+        },
+        {
+          "average_step_ms": 235.1475,
+          "control_frequency_hz": 34.02,
+          "reported_primary_reuse_pct": 32.06,
+          "reported_wrist_reuse_pct": 35.29,
+          "seed": 11,
+          "success": true,
+          "task_id": 5,
+          "task_name": "black bowl on ramekin -> plate"
+        },
+        {
+          "average_step_ms": 222.5737,
+          "control_frequency_hz": 35.94,
+          "reported_primary_reuse_pct": 31.81,
+          "reported_wrist_reuse_pct": 35.04,
+          "seed": 11,
+          "success": true,
+          "task_id": 6,
+          "task_name": "black bowl next to cookie box -> plate"
+        },
+        {
+          "average_step_ms": 188.5489,
+          "control_frequency_hz": 42.43,
+          "reported_primary_reuse_pct": 31.22,
+          "reported_wrist_reuse_pct": 33.07,
+          "seed": 11,
+          "success": true,
+          "task_id": 7,
+          "task_name": "black bowl on stove -> plate"
+        },
+        {
+          "average_step_ms": 201.2374,
+          "control_frequency_hz": 39.75,
+          "reported_primary_reuse_pct": 30.19,
+          "reported_wrist_reuse_pct": 34.88,
+          "seed": 11,
+          "success": true,
+          "task_id": 8,
+          "task_name": "black bowl next to plate -> plate"
+        },
+        {
+          "average_step_ms": 179.1648,
+          "control_frequency_hz": 44.65,
+          "reported_primary_reuse_pct": 30.64,
+          "reported_wrist_reuse_pct": 34.18,
+          "seed": 11,
+          "success": true,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        },
+        {
+          "average_step_ms": 237.5215,
+          "control_frequency_hz": 33.68,
+          "reported_primary_reuse_pct": 30.2,
+          "reported_wrist_reuse_pct": 33.09,
+          "seed": 13,
+          "success": true,
+          "task_id": 0,
+          "task_name": "black bowl between plate and ramekin -> plate"
+        },
+        {
+          "average_step_ms": 166.9983,
+          "control_frequency_hz": 47.9,
+          "reported_primary_reuse_pct": 31.75,
+          "reported_wrist_reuse_pct": 33.82,
+          "seed": 13,
+          "success": true,
+          "task_id": 1,
+          "task_name": "black bowl next to ramekin -> plate"
+        },
+        {
+          "average_step_ms": 184.1862,
+          "control_frequency_hz": 43.43,
+          "reported_primary_reuse_pct": 30.02,
+          "reported_wrist_reuse_pct": 32.66,
+          "seed": 13,
+          "success": true,
+          "task_id": 2,
+          "task_name": "black bowl from table center -> plate"
+        },
+        {
+          "average_step_ms": 212.9814,
+          "control_frequency_hz": 37.56,
+          "reported_primary_reuse_pct": 30.33,
+          "reported_wrist_reuse_pct": 33.84,
+          "seed": 13,
+          "success": true,
+          "task_id": 3,
+          "task_name": "black bowl on cookie box -> plate"
+        },
+        {
+          "average_step_ms": 197.1064,
+          "control_frequency_hz": 40.59,
+          "reported_primary_reuse_pct": 30.18,
+          "reported_wrist_reuse_pct": 32.47,
+          "seed": 13,
+          "success": true,
+          "task_id": 4,
+          "task_name": "black bowl in top drawer -> plate"
+        },
+        {
+          "average_step_ms": 202.7689,
+          "control_frequency_hz": 39.45,
+          "reported_primary_reuse_pct": 32.06,
+          "reported_wrist_reuse_pct": 35.29,
+          "seed": 13,
+          "success": true,
+          "task_id": 5,
+          "task_name": "black bowl on ramekin -> plate"
+        },
+        {
+          "average_step_ms": 254.1885,
+          "control_frequency_hz": 31.47,
+          "reported_primary_reuse_pct": 31.81,
+          "reported_wrist_reuse_pct": 35.04,
+          "seed": 13,
+          "success": true,
+          "task_id": 6,
+          "task_name": "black bowl next to cookie box -> plate"
+        },
+        {
+          "average_step_ms": 210.0786,
+          "control_frequency_hz": 38.08,
+          "reported_primary_reuse_pct": 31.22,
+          "reported_wrist_reuse_pct": 33.07,
+          "seed": 13,
+          "success": true,
+          "task_id": 7,
+          "task_name": "black bowl on stove -> plate"
+        },
+        {
+          "average_step_ms": 185.9659,
+          "control_frequency_hz": 43.02,
+          "reported_primary_reuse_pct": 30.19,
+          "reported_wrist_reuse_pct": 34.88,
+          "seed": 13,
+          "success": true,
+          "task_id": 8,
+          "task_name": "black bowl next to plate -> plate"
+        },
+        {
+          "average_step_ms": 186.445,
+          "control_frequency_hz": 42.91,
+          "reported_primary_reuse_pct": 30.64,
+          "reported_wrist_reuse_pct": 34.18,
+          "seed": 13,
+          "success": true,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        }
+      ],
+      "mode": "transport-target-filter-wrist-fallback",
+      "runs": [
+        {
+          "episodes": 10,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-wrist-fallback-fullsuite/transport-target-filter-wrist-fallback/tasks-0+1+2+3+4+5+6+7+8+9-seed-7-trials-1-20261001",
+          "seed": 7,
+          "success_rate": 1.0,
+          "successes": 10
+        },
+        {
+          "episodes": 10,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-wrist-fallback-fullsuite/transport-target-filter-wrist-fallback/tasks-0+1+2+3+4+5+6+7+8+9-seed-11-trials-1-20261001",
+          "seed": 11,
+          "success_rate": 1.0,
+          "successes": 10
+        },
+        {
+          "episodes": 10,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-georeuse-wrist-fallback-fullsuite/transport-target-filter-wrist-fallback/tasks-0+1+2+3+4+5+6+7+8+9-seed-13-trials-1-20261001",
+          "seed": 13,
+          "success_rate": 1.0,
+          "successes": 10
+        }
+      ]
+    }
+  },
+  "geometry": {
+    "same-token-filter-task9": {
+      "primary": {
+        "mean_post_attention_candidates": 87.22222222222223,
+        "mean_recompute_count": 2.8518518518518516,
+        "mean_reuse_rate": 0.9674663269109981,
+        "mean_same_token_reuse_count": 84.37037037037037,
+        "mean_transport_count": 0.0,
+        "mean_transport_rate": 0.0,
+        "record_count": 81.0
+      },
+      "wrist": {
+        "mean_post_attention_candidates": 93.11111111111111,
+        "mean_recompute_count": 31.77777777777778,
+        "mean_reuse_rate": 0.6543411969894211,
+        "mean_same_token_reuse_count": 12.296296296296296,
+        "mean_transport_count": 49.03703703703704,
+        "mean_transport_rate": 0.5276771991420813,
+        "record_count": 81.0
+      }
+    },
+    "wrist-fallback-full-suite": {
+      "primary": {
+        "mean_post_attention_candidates": 89.096,
+        "mean_recompute_count": 3.808,
+        "mean_reuse_rate": 0.9577333339419344,
+        "mean_same_token_reuse_count": 85.288,
+        "mean_transport_count": 0.0,
+        "mean_transport_rate": 0.0,
+        "record_count": 375.0
+      },
+      "wrist": {
+        "mean_post_attention_candidates": 93.512,
+        "mean_recompute_count": 42.88,
+        "mean_reuse_rate": 0.5402498723212196,
+        "mean_same_token_reuse_count": 4.352,
+        "mean_transport_count": 46.28,
+        "mean_transport_rate": 0.4970986483794193,
+        "record_count": 375.0
+      }
+    },
+    "wrist-fallback-task9": {
+      "primary": {
+        "mean_post_attention_candidates": 88.53333333333333,
+        "mean_recompute_count": 4.866666666666666,
+        "mean_reuse_rate": 0.9465878205655026,
+        "mean_same_token_reuse_count": 83.66666666666667,
+        "mean_transport_count": 0.0,
+        "mean_transport_rate": 0.0,
+        "record_count": 45.0
+      },
+      "wrist": {
+        "mean_post_attention_candidates": 93.33333333333333,
+        "mean_recompute_count": 42.4,
+        "mean_reuse_rate": 0.5508102193141085,
+        "mean_same_token_reuse_count": 2.533333333333333,
+        "mean_transport_count": 48.4,
+        "mean_transport_rate": 0.5246125281164172,
+        "record_count": 45.0
+      }
+    }
+  },
+  "scope": {
+    "date": "2026-10-01",
+    "gpu_training_launched": false,
+    "long_training_permission_required": true,
+    "seeds": [
+      7,
+      11,
+      13
+    ],
+    "suite": "LIBERO-Spatial",
+    "task_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "task9_ablations": {
+    "same-token-filter": {
+      "aggregate": {
+        "episodes": 3,
+        "mean_control_hz": 30.363333333333333,
+        "mean_primary_reuse_pct": 31.78,
+        "mean_step_ms": 263.97676666666666,
+        "mean_wrist_reuse_pct": 4.63,
+        "std_step_ms": 11.310120242606724,
+        "success_rate": 0.0,
+        "successes": 0
+      },
+      "by_task": {
+        "9": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 31.78,
+          "mean_step_ms": 263.97676666666666,
+          "mean_wrist_reuse_pct": 4.63,
+          "success_rate": 0.0,
+          "successes": 0,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        }
+      },
+      "episodes": [
+        {
+          "average_step_ms": 272.9639,
+          "control_frequency_hz": 29.31,
+          "reported_primary_reuse_pct": 31.78,
+          "reported_wrist_reuse_pct": 4.63,
+          "seed": 7,
+          "success": false,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        },
+        {
+          "average_step_ms": 270.9419,
+          "control_frequency_hz": 29.53,
+          "reported_primary_reuse_pct": 31.78,
+          "reported_wrist_reuse_pct": 4.63,
+          "seed": 11,
+          "success": false,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        },
+        {
+          "average_step_ms": 248.0245,
+          "control_frequency_hz": 32.25,
+          "reported_primary_reuse_pct": 31.78,
+          "reported_wrist_reuse_pct": 4.63,
+          "seed": 13,
+          "success": false,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        }
+      ],
+      "mode": "same-token-filter",
+      "runs": [
+        {
+          "episodes": 1,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-task9-ablation/same-token-filter/tasks-9-seed-7-trials-1-20261001",
+          "seed": 7,
+          "success_rate": 0.0,
+          "successes": 0
+        },
+        {
+          "episodes": 1,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-task9-ablation/same-token-filter/tasks-9-seed-11-trials-1-20261001",
+          "seed": 11,
+          "success_rate": 0.0,
+          "successes": 0
+        },
+        {
+          "episodes": 1,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-task9-ablation/same-token-filter/tasks-9-seed-13-trials-1-20261001",
+          "seed": 13,
+          "success_rate": 0.0,
+          "successes": 0
+        }
+      ]
+    },
+    "transport-target-filter-wrist-fallback": {
+      "aggregate": {
+        "episodes": 3,
+        "mean_control_hz": 40.596666666666664,
+        "mean_primary_reuse_pct": 30.64,
+        "mean_step_ms": 199.01673333333332,
+        "mean_wrist_reuse_pct": 34.18,
+        "std_step_ms": 18.965753971888972,
+        "success_rate": 1.0,
+        "successes": 3
+      },
+      "by_task": {
+        "9": {
+          "episodes": 3,
+          "mean_primary_reuse_pct": 30.64,
+          "mean_step_ms": 199.01673333333332,
+          "mean_wrist_reuse_pct": 34.18,
+          "success_rate": 1.0,
+          "successes": 3,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        }
+      },
+      "episodes": [
+        {
+          "average_step_ms": 172.2009,
+          "control_frequency_hz": 46.46,
+          "reported_primary_reuse_pct": 30.64,
+          "reported_wrist_reuse_pct": 34.18,
+          "seed": 7,
+          "success": true,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        },
+        {
+          "average_step_ms": 211.9419,
+          "control_frequency_hz": 37.75,
+          "reported_primary_reuse_pct": 30.64,
+          "reported_wrist_reuse_pct": 34.18,
+          "seed": 11,
+          "success": true,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        },
+        {
+          "average_step_ms": 212.9074,
+          "control_frequency_hz": 37.58,
+          "reported_primary_reuse_pct": 30.64,
+          "reported_wrist_reuse_pct": 34.18,
+          "seed": 13,
+          "success": true,
+          "task_id": 9,
+          "task_name": "black bowl on wooden cabinet -> plate"
+        }
+      ],
+      "mode": "transport-target-filter-wrist-fallback",
+      "runs": [
+        {
+          "episodes": 1,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-task9-ablation/transport-target-filter-wrist-fallback/tasks-9-seed-7-trials-1-20261001",
+          "seed": 7,
+          "success_rate": 1.0,
+          "successes": 1
+        },
+        {
+          "episodes": 1,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-task9-ablation/transport-target-filter-wrist-fallback/tasks-9-seed-11-trials-1-20261001",
+          "seed": 11,
+          "success_rate": 1.0,
+          "successes": 1
+        },
+        {
+          "episodes": 1,
+          "run_dir": "/home/satyam/Documents/AI.703/artifacts/remote/stage1-task9-ablation/transport-target-filter-wrist-fallback/tasks-9-seed-13-trials-1-20261001",
+          "seed": 13,
+          "success_rate": 1.0,
+          "successes": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+test_cached_sparse_controls (tests.test_decoder_control_report.DecoderControlTests.test_cached_sparse_controls) ... ok
+test_cached_unpruned_prefix_control_failure (tests.test_decoder_control_report.DecoderControlTests.test_cached_unpruned_prefix_control_failure) ... ok
+test_dtype_mismatch_is_failure (tests.test_decoder_control_report.DecoderControlTests.test_dtype_mismatch_is_failure) ... ok
+test_initial_conditioned_reference_rejected (tests.test_decoder_control_report.DecoderControlTests.test_initial_conditioned_reference_rejected) ... ok
+test_initial_exact_controls (tests.test_decoder_control_report.DecoderControlTests.test_initial_exact_controls) ... ok
+test_input_values_unchanged (tests.test_decoder_control_report.DecoderControlTests.test_input_values_unchanged) ... ok
+test_invalid_positions_fail (tests.test_decoder_control_report.DecoderControlTests.test_invalid_positions_fail) ... ok
+test_kv_failure_is_retained (tests.test_decoder_control_report.DecoderControlTests.test_kv_failure_is_retained) ... ok
+test_mask_fail_closed (tests.test_decoder_control_report.DecoderControlTests.test_mask_fail_closed) ... ok
+test_missing_old_cache_rejected (tests.test_decoder_control_report.DecoderControlTests.test_missing_old_cache_rejected) ... ok
+test_outside_evidence_path_rejected (tests.test_decoder_control_report.DecoderControlTests.test_outside_evidence_path_rejected) ... ok
+test_prefix_provenance_and_common_evidence_fields (tests.test_decoder_control_report.DecoderControlTests.test_prefix_provenance_and_common_evidence_fields) ... ok
+test_shape_mismatch_is_failure (tests.test_decoder_control_report.DecoderControlTests.test_shape_mismatch_is_failure) ... ok
+test_small_bf16_error_fails_without_tolerance (tests.test_decoder_control_report.DecoderControlTests.test_small_bf16_error_fails_without_tolerance) ... ok
+test_tensor_hash_layout_and_nonfinite_rejected (tests.test_decoder_control_report.DecoderControlTests.test_tensor_hash_layout_and_nonfinite_rejected) ... ok
+test_collision_across_different_source_epochs (tests.test_decoder_shadow_report.DecoderShadowTests.test_collision_across_different_source_epochs) ... ok
+test_failed_control_blocks_interpretation (tests.test_decoder_shadow_report.DecoderShadowTests.test_failed_control_blocks_interpretation) ... ok
+test_original_source_epoch_not_previous_query (tests.test_decoder_shadow_report.DecoderShadowTests.test_original_source_epoch_not_previous_query) ... ok
+test_undefined_metrics_and_tail_denominators (tests.test_decoder_shadow_report.DecoderShadowTests.test_undefined_metrics_and_tail_denominators) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.016s
+
+OK

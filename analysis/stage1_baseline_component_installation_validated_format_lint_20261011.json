@@ -1,0 +1,26 @@
+{
+  "initial_lint": {
+    "returncode": 1,
+    "stdout": "E501 Line too long (110 > 100)\n   --> analysis/stage1_baseline_component_installation.py:142:101\n    |\n140 |         raise ValueError(\"Previously completed component references changed\")\n141 |     references = json.loads(reference_path.read_text())\n142 |     layout_path = ROOT / \"analysis/stage1_baseline_prismatic_provider_source_corrected_contract_20261011.json\"\n    |                                                                                                     ^^^^^^^^^^\n143 |     layout_bytes = layout_path.read_bytes()\n144 |     if hashlib.sha256(layout_bytes).hexdigest() != delivery[\"hashes\"][str(layout_path.relative_to(ROOT))][\"sha256\"]:\n    |\n\nE501 Line too long (116 > 100)\n   --> analysis/stage1_baseline_component_installation.py:144:101\n    |\n142 |     layout_path = ROOT / \"analysis/stage1_baseline_prismatic_provider_source_corrected_contract_20261011.json\"\n143 |     layout_bytes = layout_path.read_bytes()\n144 |     if hashlib.sha256(layout_bytes).hexdigest() != delivery[\"hashes\"][str(layout_path.relative_to(ROOT))][\"sha256\"]:\n    |                                                                                                     ^^^^^^^^^^^^^^^^\n145 |         raise ValueError(\"Independent source-derived component dimensions changed\")\n146 |     fields = json.loads(layout_bytes)[\"contracts\"][\"full_inference\"][\"fields\"]\n    |\n\nE501 Line too long (106 > 100)\n   --> analysis/stage1_baseline_component_installation.py:211:101\n    |\n209 |         for name in COMPONENTS:\n210 |             module = (\n211 |                 heads.L1RegressionActionHead(input_dim=llm_dim, hidden_dim=llm_dim, action_dim=action_dim)\n    |                                                                                                     ^^^^^^\n212 |                 if name.startswith(\"action\")\n213 |                 else proprio.ProprioProjector(llm_dim=llm_dim, proprio_dim=proprio_dim)\n    |\n\nE501 Line too long (109 > 100)\n   --> analysis/stage1_baseline_component_installation.py:227:101\n    |\n225 |     return {\n226 |         \"scope\": \"pinned class AST and actual Torch CPU component installation only\",\n227 |         \"constructor_dimensions\": {\"llm_dim\": llm_dim, \"action_dim\": action_dim, \"proprio_dim\": proprio_dim},\n    |                                                                                                     ^^^^^^^^^\n228 |         \"components\": records,\n229 |         \"source_pins\": sources,\n    |\n\nFound 4 errors.\n",
+    "stderr": ""
+  },
+  "initial_format": {
+    "returncode": 1,
+    "stdout": "unformatted: File would be reformatted\n   --> analysis/stage1_baseline_component_installation.py:142:19\n    |\n141 |     references = json.loads(reference_path.read_text())\n    -     layout_path = ROOT / \"analysis/stage1_baseline_prismatic_provider_source_corrected_contract_20261011.json\"\n142 +     layout_path = (\n143 +         ROOT / \"analysis/stage1_baseline_prismatic_provider_source_corrected_contract_20261011.json\"\n144 +     )\n145 |     layout_bytes = layout_path.read_bytes()\n    -     if hashlib.sha256(layout_bytes).hexdigest() != delivery[\"hashes\"][str(layout_path.relative_to(ROOT))][\"sha256\"]:\n146 +     if (\n147 +         hashlib.sha256(layout_bytes).hexdigest()\n148 +         != delivery[\"hashes\"][str(layout_path.relative_to(ROOT))][\"sha256\"]\n149 +     ):\n150 |         raise ValueError(\"Independent source-derived component dimensions changed\")\n--------------------------------------------------------------------------------\n215 |             module = (\n    -                 heads.L1RegressionActionHead(input_dim=llm_dim, hidden_dim=llm_dim, action_dim=action_dim)\n216 +                 heads.L1RegressionActionHead(\n217 +                     input_dim=llm_dim, hidden_dim=llm_dim, action_dim=action_dim\n218 +                 )\n219 |                 if name.startswith(\"action\")\n--------------------------------------------------------------------------------\n233 |         \"scope\": \"pinned class AST and actual Torch CPU component installation only\",\n    -         \"constructor_dimensions\": {\"llm_dim\": llm_dim, \"action_dim\": action_dim, \"proprio_dim\": proprio_dim},\n234 +         \"constructor_dimensions\": {\n235 +             \"llm_dim\": llm_dim,\n236 +             \"action_dim\": action_dim,\n237 +             \"proprio_dim\": proprio_dim,\n238 +         },\n239 |         \"components\": records,\n    |\n\n1 file would be reformatted, 1 file already formatted\n",
+    "stderr": ""
+  },
+  "format_apply": {
+    "returncode": 0,
+    "stdout": "1 file reformatted, 1 file left unchanged\n",
+    "stderr": ""
+  },
+  "final_lint": {
+    "returncode": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  },
+  "hashes": {
+    "analysis/stage1_baseline_component_installation.py": "76f24229897c7afc7a6ae887fa2cdbf56b5b6af58dbd96f0407171b263908e51",
+    "tests/test_baseline_component_installation.py": "46afcd81183791025cc45756a8e405df9c42b2269eedb8b549e6458c10452906"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "host": "user-System-Product-Name-81",
+  "own_runner_pid": 2473837,
+  "runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-20261011-host81-cpu-024740",
+  "parent_runroot": "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-parent-20261011-host81-cpu-024740",
+  "started_utc": "2026-10-11T02:47:40.800838+00:00",
+  "gpu_launches": 0,
+  "timeout_seconds": 300,
+  "returncode": 0,
+  "seconds": 75.54677445700509,
+  "own_runner_exited": true,
+  "finished_utc": "2026-10-11T02:48:56.346857+00:00",
+  "stdout": "Using LIBERO constants:\n  NUM_ACTIONS_CHUNK = 8\n  ACTION_DIM = 7\n  PROPRIO_DIM = 8\n  ACTION_PROPRIO_NORMALIZATION_TYPE = bounds_q99\nIf needed, manually set the correct constants in `prismatic/vla/constants.py`!\n10/11 [11:48:48] INFO     | >> Failed to extract font       font_manager.py:1107\n                          properties from                                       \n                          /usr/share/fonts/truetype/noto/No                     \n                          toColorEmoji.ttf: Can not load                        \n                          face (unknown file format; error                      \n                          code 0x2)                                             \n                 INFO     | >> generated new fontManager    font_manager.py:1639\n",
+  "stderr": "2026-10-11 11:47:42.411185: I tensorflow/core/util/port.cc:113] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.\n2026-10-11 11:47:42.441373: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered\n2026-10-11 11:47:42.441405: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered\n2026-10-11 11:47:42.442470: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered\n2026-10-11 11:47:42.447649: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.\nTo enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.\n2026-10-11 11:47:45.584180: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT\n/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/utils/hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.\n  warnings.warn(\n2026-10-11 11:48:10.721260: E external/local_xla/xla/stream_executor/cuda/cuda_driver.cc:274] failed call to cuInit: CUDA_ERROR_NO_DEVICE: no CUDA-capable device is detected\n2026-10-11 11:48:10.721338: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:129] retrieving CUDA diagnostic information for host: user-System-Product-Name-81\n2026-10-11 11:48:10.721345: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:136] hostname: user-System-Product-Name-81\n2026-10-11 11:48:10.721513: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:159] libcuda reported version is: 570.133.7\n2026-10-11 11:48:10.721540: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:163] kernel reported version is: 570.133.7\n2026-10-11 11:48:10.721545: I external/local_xla/xla/stream_executor/cuda/cuda_diagnostics.cc:241] kernel version seems to match DSO: 570.133.7\n",
+  "processor_status": {
+    "scope": "original get_processor/AutoProcessor CPU checkpoint connection only",
+    "passed": true,
+    "own_runner_exited": false,
+    "actual_original_get_processor_calls": 1,
+    "processor_setup_seconds": 0.4595318439824041,
+    "image_fields_exact": true,
+    "tokenizer_fields_exact": true,
+    "tokenizer_state": {
+      "scope": "complete serialized native BPE state and export/image association only",
+      "valid": true,
+      "closed": true,
+      "reads": 2,
+      "tokenizer_state_verified": true,
+      "canonical_state_sha256": "86e98572e47a63103f458c65fe89d11b6b6dfba0eac13559d37ea021ad36fec9",
+      "native": {
+        "scope": "loaded extension exports and defining-image identity only",
+        "roles": {
+          "tokenizer": {
+            "owner": "tokenizers",
+            "attribute": "Tokenizer",
+            "image_module": "tokenizers.tokenizers",
+            "image_export_path": [
+              "Tokenizer"
+            ],
+            "callable": {
+              "kind": "extension_export_class",
+              "name": "Tokenizer",
+              "module": "tokenizers"
+            },
+            "image_file": {
+              "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so",
+              "bytes": 9086856,
+              "sha256": "900d9f22a3606b6c47a090215dfc2ab096508569d6362a47a22d24670b79c8ff"
+            },
+            "owner_file": {
+              "path": "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py",
+              "bytes": 2615,
+              "sha256": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84"
+            }
+          }
+        },
+        "source_pins": {
+          "/rhome/satyam/projects/georeuse-vla/repo/georeuse/experiments/baseline_native_bindings.py": "3c72cc6590a4f80cb28eb9b45fb1e65bfd1874d9f64e608be7f8042a5392d6d3",
+          "/rhome/satyam/projects/georeuse-vla/repo/analysis/stage1_baseline_input_audit.py": "ebe15c822fa69c2cd6482126fbfe7a283e2dc13e86fac560c4678082b7a8ffec",
+          "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/tokenizers.abi3.so": "900d9f22a3606b6c47a090215dfc2ab096508569d6362a47a22d24670b79c8ff",
+          "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/tokenizers/__init__.py": "644e596a052fa1b05272b1c141d1286e1c78c2a3346ecabd17d68b62404d8d84"
+        },
+        "transitive_native_dependencies_verified": false,
+        "loaded_weight_state_verified": false,
+        "full_backend_verified": false,
+        "stage1_exit_certified": false,
+        "closed": true,
+        "valid": true,
+        "errors": []
+      },
+      "tokenizer_encoding_calls": 0,
+      "full_policy_initialized": false,
+      "checkpoint_consumption_verified": false,
+      "transitive_native_dependencies_verified": false,
+      "gpu_launch_authorized": false,
+      "stage1_exit_certified": false
+    },
+    "class_sources": {
+      "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/llama/tokenization_llama_fast.py": "52ec7e10a051e5bb9b7f39af2ebca5c7e7f5e138043b458eba5633fc7f34ec1e"
+    },
+    "original_api_sources": {
+      "/rhome/satyam/projects/georeuse-vla/third_party/vla-cache_a4909880573868dee2769343d52e793c0341678b/src/openvla-oft/experiments/robot/openvla_utils.py": "0ee61ce0eb79f9a661ec4a99454878d8842cc0d6d62fb00c4b2ba5de4573631c",
+      "/rhome/satyam/projects/georeuse-vla/envs/micromamba/envs/openvla-oft-vla-cache/lib/python3.10/site-packages/transformers/models/auto/processing_auto.py": "67f728935888241f73f202c92604edbcd574206801a6d6039f1cb7765f8548b2"
+    },
+    "generated_sources": {
+      "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/transformers_modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "/rhome/satyam/projects/georeuse-vla/runs/stage1-full-policy-processor-20261011-host81-cpu-024740/hf/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e"
+    },
+    "source_pins_unchanged": true,
+    "original_checkpoint_stat_membership_unchanged": true,
+    "full_checkpoint_content_rehash_performed": false,
+    "rng_unchanged_during_observation": true,
+    "planned_reads": 2,
+    "forward_calls": 0,
+    "encoding_calls": 0,
+    "policy_initialized": false,
+    "gpu_initialized": false,
+    "gpu_launch_authorized": false,
+    "native_reference_is_prior_scoped_CPU_record_not_launch_authority": true,
+    "complete_policy_source_book_available": false,
+    "stage1_exit_certified": false,
+    "elapsed_seconds": 73.23802169799455
+  }
+}

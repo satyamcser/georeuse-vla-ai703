@@ -1,0 +1,14 @@
+{
+  "future_run_local_paths": [
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2240Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/configuration_prismatic.py",
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2240Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/modeling_prismatic.py",
+    "/rhome/satyam/projects/georeuse-vla/runs/stage1-comparison-draft-20261201T2240Z-full-inference/cache/huggingface/modules/transformers_modules/openvla-7b-oft-finetuned-libero-spatial/processing_prismatic.py"
+  ],
+  "hash_differences": {},
+  "matched": 211,
+  "missing": [],
+  "overlay_matches": 16,
+  "read_only": true,
+  "reviewed_pins": 211,
+  "total_bytes_read": 19859053
+}

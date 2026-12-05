@@ -1,0 +1,5 @@
+workspace_root: /rhome/satyam/projects/georeuse-vla/repo
+data_root: /rhome/satyam/projects/georeuse-vla/data
+checkpoint_root: /rhome/satyam/projects/georeuse-vla/checkpoints
+run_root: /rhome/satyam/projects/georeuse-vla/runs
+artifact_root: /rhome/satyam/projects/georeuse-vla/artifacts
