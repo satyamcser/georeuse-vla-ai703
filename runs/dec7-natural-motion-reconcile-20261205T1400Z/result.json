@@ -1,0 +1,46 @@
+{
+  "label": "Natural-motion primary unsafe share: 4.4% (30 Sep) vs 0% (5 Dec control)",
+  "inputs": {
+    "artifacts/remote/stage1-same-frame-geometry-trace/with-cache-tasks-0-trials-1-seed-7-20260930Tsameframe/vla_cache_same_frame_geometry_trace.jsonl": "0794ac1095464e20d7a05d91a91ad1bc22a63d6eae4b4810fe8f274338518178",
+    "artifacts/remote/shift-capture-62gpu7-20261205T081859Z/case-00-official-shift-0.0/geometry.jsonl": "4d3017e9797f3537465714ec58e28a511938fb6d7c7e01a82fbcecd5bcb4703c",
+    "artifacts/remote/shift-capture-62gpu7-20261205T081859Z/case-00-official-shift-0.0/logs/EVAL-libero_spatial-openvla-2026_12_05-17_41_42--case-00-official-shift-0.0-subset-summary.json": "a9aa7ce3ebeabc4de99286606f73397a73f57191da1e1fca1b0e628b5dcde3c7"
+  },
+  "sep30_trace": {
+    "queries": 10,
+    "post_attention_candidates": 893,
+    "unsafe": 39,
+    "unsafe_share": 0.043673012318029114,
+    "invalid_correspondence_patches": 157,
+    "moved_patches": 0,
+    "candidate_share_of_patches": 0.348828125,
+    "unsafe_over_invalid_patches": 0.2484076433121019,
+    "static_attention_overlap_mean": 60.7,
+    "orientation_notes": [
+      "VLA patch ids were rotated 180 degrees into raw robosuite camera patch coordinates before geometry joining."
+    ]
+  },
+  "dec5_control": {
+    "queries": 48,
+    "post_attention_candidates": 5343,
+    "unsafe": 0,
+    "unsafe_share": 0.0,
+    "invalid_correspondence_patches": 695,
+    "moved_patches": 0,
+    "candidate_share_of_patches": 0.434814453125,
+    "unsafe_over_invalid_patches": 0.0,
+    "static_attention_overlap_mean": 38.6875,
+    "orientation_notes": [
+      "VLA patch ids were rotated 180 degrees into raw robosuite camera patch coordinates before geometry joining."
+    ]
+  },
+  "dec5_temporal_frame_protocol": "cache-epoch",
+  "sep30_temporal_frame_protocol": "pinned upstream (option did not exist; config has no field)",
+  "first_query_same_frame_check": {
+    "sep30_q1_valid": 244,
+    "dec5_task0_q1_valid": 244,
+    "sep30_q1_overlap": 67,
+    "dec5_task0_q1_overlap": 36,
+    "sep30_q1_candidates": 83,
+    "dec5_task0_q1_candidates": 114
+  }
+}

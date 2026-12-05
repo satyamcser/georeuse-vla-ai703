@@ -34,7 +34,7 @@ Cache snapshots came from the original trajectory. Alternate selections never fe
 
 **Conclusion.** On LIBERO-Spatial neither speed nor success shows geometry-aware reuse paying off. GeoReuse was 12.6 ms per query slower than VLA-Cache, and VLA-Cache saved only 3.3 ms over full inference. Every arm succeeded in every episode, including under camera shifts that made about two thirds of VLA-Cache's primary reuse geometry-unsafe. The next step is a harder setting where stale reuse could actually hurt success.
 
-**Open.** On unshifted queries the primary unsafe share was 0% in the shift capture but 4.4% in the 30 September trace. The two are not yet reconciled.
+**Reconciled: 4.4% vs 0%.** On unshifted queries the primary unsafe share was 0% (0/5,343) in the shift capture but 4.4% (39/893) in the 30 September trace. The 30 September run used the pinned upstream rollout, which passes the current frame as VLA-Cache's previous frame, so its pixel static test compared each frame with itself and could not see motion: 39 of 157 moved patches were reused. The 5 December runs use cache-epoch frames, and VLA-Cache rejected all 695 moved patches. Static ids were not logged in either run, so this rests on source code and counts. [Reconciliation](../../runs/dec7-natural-motion-reconcile-20261205T1400Z/README.md)
 
 - [Kill-test audit](../../runs/dec7-stage0-kill-test-audit-20261205T080001Z/README.md)
 - [Static-camera replay](../../runs/dec7-static-camera-replay-20261205T075819Z/README.md)

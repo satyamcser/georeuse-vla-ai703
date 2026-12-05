@@ -128,12 +128,14 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - VLA-Cache's final reuse set is what survives its own attention filter. We joined those exact token ids with geometry captured at the same query.
 - Primary camera: 39 of 893 reused tokens (4.4%) were unsafe at the same position. That is close to the roughly 5% kill threshold in the plan.
 - Wrist camera: 900 of 918 (98.0%) were unsafe, 455 needing transport and 445 recomputation.
+- Why 4.4% and not 0% (footnote ¹): this trace ran the pinned upstream rollout, which passes the current frame as `prev_images`. VLA-Cache's pixel static test then compares each frame with itself and cannot see motion. Under the corrected cache-epoch protocol used in all 5 December runs, the share was 0 of 5,343 and 0 of 695 moved patches were reused. The 4.4% is a bookkeeping artifact, not VLA-Cache's design.
 - Those same historical VLA-Cache episodes succeeded 24 of 24. Geometry-unsafe does not yet mean harmful. The camera-shift capture on the next slide tests that directly: success held.
 
 **Evidence**
 
 - `artifacts/remote/stage1-same-frame-geometry-trace/with-cache-tasks-0-trials-1-seed-7-20260930Tsameframe`
 - `runs/dec7-stage0-kill-test-audit-20261205T080001Z/result.json`
+- `runs/dec7-natural-motion-reconcile-20261205T1400Z/README.md`
 
 ## 13. Shift made most reuse geometry-unsafe, yet success held
 
@@ -141,7 +143,7 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - Primary camera: 272 of 436 final reused tokens (62.4%) were geometry-unsafe at 3 cm, 280 of 430 (65.1%) at 5 cm, and 0 of 412 with no shift. The GeoReuse arm logged the same counts for the VLA-Cache selection it starts from.
 - Wrist camera: 406 of 406 unsafe in every case, including the no-shift control. That is the arm's own motion, not the shift.
 - Success held: full inference, VLA-Cache and GeoReuse each succeeded 4 of 4 at both shifts, and the control 4 of 4. Geometry-unsafe reuse did not cost success here.
-- Unreconciled: on natural-motion (unshifted) queries the primary unsafe share was 0% in this run, but 4.4% in the 30 September trace on slide 12.
+- Unshifted queries: 0% here vs 4.4% on slide 12. Reconciled: the 30 September trace used upstream frame bookkeeping (current frame as previous), so VLA-Cache could not see motion. With cache-epoch frames it rejected all 695 naturally moved primary patches across 48 queries.
 - Scope: LIBERO-Spatial tasks 0, 1, 2 and 9, seed 7, one shift per episode, four episodes per case. Engineering run, not certification.
 
 **Evidence**
@@ -149,6 +151,7 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - `runs/dec7-shift-capture-62-20261205T085159Z/result.md`
 - `runs/dec7-shift-capture-62-20261205T085159Z/result.json`
 - `analysis/dec7_shift_capture_chart.py`
+- `runs/dec7-natural-motion-reconcile-20261205T1400Z/README.md`
 
 ## 14. Capture and join dominate the overhead
 
