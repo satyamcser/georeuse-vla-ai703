@@ -58,6 +58,8 @@ def main() -> int:
     parser.add_argument("--camera-name", default="agentview")
     parser.add_argument("--yaw-deg", type=float, default=0.0)
     parser.add_argument("--query-timing-path", type=Path, default=None)
+    parser.add_argument("--frames-dir", type=Path, default=None,
+                        help="Save rollout frames as compressed .npz here instead of upstream's MP4 writer")
     args, rest = parser.parse_known_args()
     if "--vla-cache-geometry-trace" not in rest:
         parser.error("The capture needs --vla-cache-geometry-trace so environments are tracked")
@@ -118,6 +120,17 @@ def main() -> int:
             return result
 
         upstream.get_action = shifted_get_action
+        if args.frames_dir is not None:
+            import numpy as np
+
+            def save_frames(rollout_images, idx, success, task_description, log_file=None, view="primary"):
+                args.frames_dir.mkdir(parents=True, exist_ok=True)
+                out = args.frames_dir / f"{view}--episode={idx}--success={success}.npz"
+                np.savez_compressed(out, frames=np.stack([np.asarray(i) for i in rollout_images]))
+                print(f"Saved rollout frames at path {out}")
+                return str(out)
+
+            upstream.save_rollout_video = save_frames
         if timing_sink is not None:
             import torch
 
