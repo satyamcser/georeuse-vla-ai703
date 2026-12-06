@@ -1,6 +1,6 @@
 # GeoReuse VLA, final Dec 7 deck: script and Q&A
 
-10-minute talk, 13 main slides, about 1301 spoken words (~130 words per minute). Slides after "Backup" are for questions only.
+10-minute talk, 13 main slides, about 1289 spoken words (~130 words per minute). Slides after "Backup" are for questions only.
 
 ## 1. Geometry-aware KV reuse
 
@@ -23,22 +23,22 @@ First, the problem. A vision-language-action model like OpenVLA-OFT encodes two 
 
 ## 4. GeoReuse architecture, per query
 
-[1:25, cumulative 3:40]
-This is the GeoReuse pipeline, per query. Step one, capture RGB, depth, intrinsics and camera pose, and bind them to the query and to the cache epoch, so geometry and cache always refer to the same frame. Then we back-project each pixel to 3D, re-project it into the cached frame's camera, and map it onto the 16 by 16 token grid. Next, a validity check. Depth must agree within 3 centimetres, and two sources may not land on one target. Each token then gets a decision. Reuse it in place, transport its keys and values from where the surface used to be, or recompute. A wrist-risk guard falls back to plain VLA-Cache when the wrist view changes too much. Finally, the GPU gathers and scatters the moved keys and values, and the decoder runs on the merged cache. Note the colours. Blue runs on the host CPU, green on the GPU. Almost all the overhead is on the CPU side: 3.85 milliseconds for capture and 2.04 for the join. Remember those two numbers. They come back when we talk about cost.
+[1:20, cumulative 3:35]
+This is the GeoReuse pipeline, per query. Step one, capture RGB, depth, intrinsics and camera pose, and bind them to the query and to the cache epoch, so geometry and cache always refer to the same frame. Then we back-project each pixel to 3D, re-project it into the cached frame's camera, and map it onto the 16 by 16 token grid. Next, a validity check. Depth must agree within 3 centimetres, and two sources may not land on one target. Each token then gets a decision. Reuse it in place, transport its keys and values from where the surface used to be, or recompute. A wrist-risk guard falls back to plain VLA-Cache when the wrist view changes too much. Finally, the GPU gathers and scatters the moved keys and values, and the decoder runs on the merged cache. Note the colours. Blue runs on the host CPU, green on the GPU. Almost all the overhead is on the CPU side: 3.85 milliseconds for capture and 2.04 for the join.
 
 ## 5. What is new, and what is not
 
-[0:55, cumulative 4:35]
+[0:55, cumulative 4:30]
 What is new, stated modestly. First, validity is decided per token by depth and pose, not by pixel similarity. Second, cached keys and values can be moved to the token where their surface now appears. Third, a frame contract that ties geometry to the cache epoch. It exposed that upstream VLA-Cache compares each frame with itself. And fourth, a freshness ranking inside VLA-Cache's own budget. What is not new: VLA token caching, depth-aware VLA acceleration, position-independent KV reuse, and geometry-aware policies. Our claim is a measured systems study, not a new policy. We wanted to know where geometry-addressed reuse helps a VLA, and where it does not. That question has a useful answer even when the result is negative.
 
 ## 6. Four questions
 
-[0:25, cumulative 5:00]
+[0:25, cumulative 4:55]
 The rest of the talk answers four questions. One, can geometry tell which cached tokens are still valid? Two, can we reuse better at the same budget? Three, is it cheap enough? And four, does it change task outcomes? The short answers are on the slide: yes, yes for fidelity, no, and no.
 
 ## 7. Shift made most reuse geometry-unsafe, yet success held
 
-[0:45, cumulative 5:45]
+[0:45, cumulative 5:40]
 Question one. We moved the head camera once, after the second query, and logged exactly which tokens VLA-Cache reused next. At 3 centimetres, 62 percent of its reused primary tokens were geometry-unsafe. At 5 centimetres, 65 percent. With no shift, zero. The wrist was 100 percent unsafe in every case, because it moves with the arm. These are not projections. They are VLA-Cache's real final reuse sets, joined with geometry captured at the same query. So geometry clearly detects stale reuse. And yet, all three arms still succeeded in every episode. Detecting staleness is not the same as preventing failure.
 
 Sources
@@ -49,12 +49,12 @@ runs/dec7-natural-motion-reconcile-20261205T1400Z/README.md
 
 ## 8. What geometry sees as the robot moves
 
-[0:45, cumulative 6:30]
+[0:45, cumulative 6:25]
 This replay shows why the no-shift number is zero. Green squares are tokens VLA-Cache reused, and geometry agrees they are still valid. Watch the arm move. The reused tokens stay on the background and never sit on the arm. With correct frame bookkeeping, VLA-Cache's own pixel test already avoids moving parts. An earlier trace showed 4.4 percent unsafe only because upstream code compared each frame with itself. On the right is the wrist camera. Each line shows where a surface moved between two queries. Almost nothing stays in place, which is why the wrist needs transport or recomputation.
 
 ## 9. Fresher cache wins at the same reuse budget
 
-[0:45, cumulative 7:15]
+[0:45, cumulative 7:10]
 Question two: can we reuse better at the same budget? We kept VLA-Cache's exact number of reused slots and only changed which ones, preferring recently computed entries. Mean value error fell 30 percent, from 0.51 to 0.36, and key error fell 31 percent. Geometry and age-only ranking chose the same slots, so the gain comes from freshness. In eight of nine queries the error went down, and the first query tied. The caveat: one episode, offline, and fidelity, not success. So this is a promising signal, not a result we can generalise yet.
 
 Sources
@@ -63,7 +63,7 @@ https://arxiv.org/abs/2502.02175
 
 ## 10. Live 3-arm run: GeoReuse is slower under load
 
-[0:55, cumulative 8:10]
+[0:55, cumulative 8:05]
 Question three: is it cheap enough? No. We ran all three arms live on one A6000: four tasks, three seeds, two repeats, in rotated order. Everything succeeded. But GeoReuse was 12.6 milliseconds per query slower than VLA-Cache, and VLA-Cache was only 3.3 milliseconds faster than full inference. The host was heavily loaded, and our geometry runs on the CPU, so load likely hurts us most. On an idle host in October the gap was 2.39 milliseconds. Either way, the room to win is only a few milliseconds. And our verified optimisations, such as the batched copy kernel at 2.82 times faster, add up to only about 0.07 milliseconds per query. Micro-optimisation cannot close this gap. Only a cheaper capture path could.
 
 Sources
@@ -72,7 +72,7 @@ runs/dec7-taskc-matched3-20261205T084057Z/result.json
 
 ## 11. Even 20 cm shifts and a 10° yaw did not cost success
 
-[0:50, cumulative 9:00]
+[0:50, cumulative 8:55]
 Question four: does any of this change task outcomes? Overnight we swept the camera change: 3, 5, 10 and 20 centimetres, and a 10-degree yaw. At 10 centimetres and beyond, every token VLA-Cache reused on the head camera was geometry-unsafe. Still, every arm succeeded in every episode. One honest caveat. Our three seeds replay identical rollouts, so each cell is four distinct episodes. Pooled, that is 72 of 72, with a Wilson interval of 95 to 100 percent. The camera change did alter behaviour: episode lengths changed with the shift. It just never changed the outcome. So on this benchmark, stale reuse does not hurt, and geometry has nothing to protect.
 
 Sources
@@ -83,12 +83,12 @@ analysis/shift_sweep_report.py
 
 ## 12. What we achieved, and what is left
 
-[0:40, cumulative 9:40]
+[0:40, cumulative 9:35]
 What we achieved: an exact batched KV copy, geometry validity and transport running inside a live OpenVLA-OFT loop, a measured shift test and a six-condition sweep, the 4.4 versus 0 explanation, and reproducible scripts with hashes. What is left: more initial states and harder suites such as LIBERO-Long, a faster capture path, re-rotating moved keys for RoPE, a learned staleness predictor, and timing on an idle host. The most important item is the first one. We need a benchmark where VLA-Cache actually fails.
 
 ## 13. On LIBERO-Spatial, geometry-aware reuse did not pay off
 
-[0:25, cumulative 10:05]
+[0:25, cumulative 10:00]
 To conclude. Geometry does detect stale reuse very well. But on LIBERO-Spatial, stale reuse never cost success, and there were only milliseconds to save. The next step is a setting where stale reuse actually hurts, and where the vision part dominates latency. Only there can geometry earn its overhead. Thank you, I'm happy to take questions.
 
 Q&A PREP

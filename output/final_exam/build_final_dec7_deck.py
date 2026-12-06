@@ -175,7 +175,7 @@ SCRIPT = [
     "Each token then gets a decision. Reuse it in place, transport its keys and values from where the surface used to be, or recompute. "
     "A wrist-risk guard falls back to plain VLA-Cache when the wrist view changes too much. "
     "Finally, the GPU gathers and scatters the moved keys and values, and the decoder runs on the merged cache. "
-    "Note the colours. Blue runs on the host CPU, green on the GPU. Almost all the overhead is on the CPU side: 3.85 milliseconds for capture and 2.04 for the join. Remember those two numbers. They come back when we talk about cost.",
+    "Note the colours. Blue runs on the host CPU, green on the GPU. Almost all the overhead is on the CPU side: 3.85 milliseconds for capture and 2.04 for the join.",
     # 5 novelty
     "What is new, stated modestly. "
     "First, validity is decided per token by depth and pose, not by pixel similarity. "
