@@ -2,7 +2,7 @@
 """Build the tightened Dec 7 main deck from the 17-slide Dec 7 comparator deck.
 
 Main: title, bottom line, method, evidence, live runs, closing. Backup: copy-kernel
-details (old slides 5-7) and wrist value transport (old 8). Old slide 15 (historical
+details (old slides 5-7) and wrist value transport (old 8). Old slide 16 (historical
 policy gap) is merged into the live 3-arm slide. The 17-slide source is not modified.
 
 Usage: python3 build_dec7_main_deck.py   (run from the repository root)
@@ -24,7 +24,7 @@ OUT_NOTES = Path("output/final_exam/GeoReuse_VLA_Presentation_Dec7_Main_Speaker_
 
 # Final order, as 1-based slide numbers of the source deck; "BL" = bottom-line slide,
 # "BK" = backup divider.
-ORDER = [1, "BL", 3, 4, 2, 9, 10, 11, 14, 12, 13, 16, 17, "BK", 5, 6, 7, 8]
+ORDER = [1, "BL", 3, 4, 2, 9, 10, 11, 15, 12, 13, 14, 17, 18, "BK", 5, 6, 7, 8]
 
 
 def shape(slide, name):
@@ -57,8 +57,8 @@ def clone_autoshape_slide(prs, src):
 def main() -> int:
     prs = Presentation(SRC)
     src = list(prs.slides)
-    assert len(src) == 17
-    closing = src[16]
+    assert len(src) == 18
+    closing = src[17]
 
     # Bottom-line slide, cloned from the closing slide.
     bl = clone_autoshape_slide(prs, closing)
@@ -66,7 +66,7 @@ def main() -> int:
     set_text(shape(bl, "Subtitle"), "LIBERO-Spatial, OpenVLA-OFT, live runs on 5 December 2026")
     set_text(shape(bl, "Demand label"), "GeoReuse vs VLA-Cache, per query (loaded host)")
     set_text(shape(bl, "Scenario label"), "VLA-Cache vs full inference: all the room there was")
-    set_text(shape(bl, "Break-even label"), "Success in every arm, including camera shifts")
+    set_text(shape(bl, "Break-even label"), "Success in every arm, up to 20 cm and 10° yaw")
     set_text(shape(bl, "Budget context"),
              "The components work in isolation. End to end, this benchmark left nothing to win.")
     bl.notes_slide.notes_text_frame.text = (
@@ -74,7 +74,7 @@ def main() -> int:
         "reuse paid off neither in speed nor in success.\nSpeed: in the live 3-arm run GeoReuse was "
         "12.6 ms per query slower than VLA-Cache, and VLA-Cache itself was only 3.3 ms faster than full "
         "inference. Engineering run on a loaded host (87 on 64 cores), not certification.\nSuccess: every "
-        "arm succeeded in every episode, including 3 and 5 cm camera shifts that made about two thirds of "
+        "arm succeeded in every episode, even under 20 cm shifts and a 10-degree yaw that made all of "
         "VLA-Cache's primary reuse geometry-unsafe.\nThe rest of the talk: what geometry does, what the "
         "components achieved, and why that did not add up end to end.\n\nSources\n"
         "runs/dec7-taskc-matched3-20261205T084057Z/result.json\n"
@@ -95,7 +95,7 @@ def main() -> int:
         "Notes\nBackup slides for questions about the batched copy kernel and wrist value transport.")
 
     # Merge old slide 15 (historical gap) into the live 3-arm slide.
-    live = src[15]
+    live = src[16]
     set_text(shape(live, "Scaling qualification"),
              "Idle-host history: +2.39 ms (208.36 vs 205.97 ms, 24/24 each). Load likely inflates CPU geometry.")
     n = live.notes_slide.notes_text_frame.text
@@ -118,9 +118,9 @@ def main() -> int:
     # Reorder and drop old slide 15.
     id_lst = prs.slides._sldIdLst
     ids = list(id_lst)
-    by_key = {i + 1: ids[i] for i in range(17)}
-    by_key["BL"], by_key["BK"] = ids[17], ids[18]
-    drop = ids[14]
+    by_key = {i + 1: ids[i] for i in range(18)}
+    by_key["BL"], by_key["BK"] = ids[18], ids[19]
+    drop = ids[15]
     for el in ids:
         id_lst.remove(el)
     for key in ORDER:
@@ -142,22 +142,22 @@ def build_notes() -> None:
               "- Start with the answer. On LIBERO-Spatial, geometry-aware reuse paid off neither in speed "
               "nor in success.\n- Speed: GeoReuse +12.6 ms per query vs VLA-Cache in the live 3-arm run; "
               "VLA-Cache only −3.3 ms vs full inference. Engineering run, host load 87/64, not certification.\n"
-              "- Success: every arm succeeded in every episode, including 3 and 5 cm camera shifts that made "
-              "about two thirds of VLA-Cache's primary reuse geometry-unsafe.\n- The rest of the talk: what "
+              "- Success: every arm succeeded in every episode, even under 20 cm shifts and a 10° yaw that "
+              "made all of VLA-Cache's primary reuse geometry-unsafe.\n- The rest of the talk: what "
               "geometry does, what the components achieved, and why it did not add up end to end.\n\n"
               "**Evidence**\n\n- `runs/dec7-taskc-matched3-20261205T084057Z/result.json`\n"
               "- `runs/dec7-shift-capture-62-20261205T085159Z/result.json`\n",
         "BK": "## {n}. Backup\n\n- Backup slides for questions about the batched copy kernel and wrist "
               "value transport.\n",
     }
-    s16 = sections[16]
+    s16 = sections[17]
     s16 = s16.replace(
         "\n\n**Evidence**",
         "\n- History, formerly its own slide: in the 3 October paired cache-epoch profile on an idle host, "
         "official VLA-Cache took 205.97 ms and GeoReuse 208.36 ms per warmed query (+2.39 ms), with 24 of "
         "24 successes each. Under today's load the gap grew to +12.6 ms.\n\n**Evidence**", 1)
     s16 = s16.rstrip("\n") + "\n- `analysis/stage1_paired_cache_epoch_production_20261003_report.md`\n"
-    sections[16] = s16
+    sections[17] = s16
     sections[13] = sections[13].replace("on slide 12", "on the previous slide")
     out = ["# GeoReuse VLA, Dec 7 main deck\n\nSpeaker notes for the tightened 7 December 2026 "
            "presentation. Slides after \"Backup\" are for questions only.\n"]

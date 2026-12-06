@@ -16,7 +16,7 @@ Speaker notes for the tightened 7 December 2026 presentation. Slides after "Back
 
 - Start with the answer. On LIBERO-Spatial, geometry-aware reuse paid off neither in speed nor in success.
 - Speed: GeoReuse +12.6 ms per query vs VLA-Cache in the live 3-arm run; VLA-Cache only −3.3 ms vs full inference. Engineering run, host load 87/64, not certification.
-- Success: every arm succeeded in every episode, including 3 and 5 cm camera shifts that made about two thirds of VLA-Cache's primary reuse geometry-unsafe.
+- Success: every arm succeeded in every episode, even under 20 cm shifts and a 10° yaw that made all of VLA-Cache's primary reuse geometry-unsafe.
 - The rest of the talk: what geometry does, what the components achieved, and why it did not add up end to end.
 
 **Evidence**
@@ -134,11 +134,26 @@ Speaker notes for the tightened 7 December 2026 presentation. Slides after "Back
 - `analysis/dec7_shift_capture_chart.py`
 - `runs/dec7-natural-motion-reconcile-20261205T1400Z/README.md`
 
-## 12. Live 3-arm run: GeoReuse is slower under load
+## 12. Even 20 cm shifts and a 10° yaw did not cost success
+
+- The overnight sweep asks whether larger camera changes finally cost success. After query 1 the agentview camera moved along world x by 3, 5, 10 or 20 cm, or yawed 10°, and stayed there. Full inference, VLA-Cache and GeoReuse ran on tasks 0, 1, 2 and 9.
+- Right panel: VLA-Cache's final reused primary tokens geometry-unsafe at the first shifted query: 62% at 3 cm (816/1,308), 65% at 5 cm (840/1,290), 100% at 10 cm, 20 cm and the 10° yaw (1,149, 1,158, 939 tokens); 0% with no shift.
+- Left panel: every episode succeeded in every arm and condition. Seeds 7, 11 and 13 replayed byte-identical rollouts (deterministic policy, same LIBERO initial state), so each cell has 4 distinct episodes (Wilson 51–100%). Pooled: 72/72 distinct episodes (95–100%), 60/60 under a shift (94–100%).
+- Even fully stale primary reuse did not cost success here. The shift does change behaviour (full-inference episode lengths changed), just not the outcome.
+- Latency showed no consistent arm ordering: means of condition means 173.4 ms full, 176.8 ms VLA-Cache, 174.4 ms GeoReuse, with per-condition pairs swinging about ±10 ms. Geometry tracing was on in all arms and the host load was 87/64, so this does not replace the Task C timing. Engineering run, not certification.
+
+**Evidence**
+
+- `runs/dec7-shift-sweep-62-20261206/result.md`
+- `runs/dec7-shift-sweep-62-20261206/result.json`
+- `artifacts/remote/shift-sweep-62gpu7-20261205T1400Z`
+- `analysis/shift_sweep_report.py`
+
+## 13. Live 3-arm run: GeoReuse is slower under load
 
 - Label it first: engineering run, host load 87/64, not certification. The 75% load admission rule and gates 4, 6 and 8 were waived for this deadline.
 - Full inference, official VLA-Cache and GeoReuse ran on one RTX A6000: LIBERO-Spatial tasks 0, 1, 2 and 9, seeds 7, 11 and 13, two repeats, with arm order rotated per seed block and reversed in the second repeat.
-- Quality held: every arm succeeded 24 of 24.
+- Quality held: every arm succeeded 24 of 24. Seeds replayed identical rollouts (same episode lengths per arm), so that is 4 distinct episodes per arm repeated six times; the repeats are timing repeats.
 - Speed did not. Paired over six blocks, GeoReuse was 12.6 ms per warmed query slower than VLA-Cache (5 of 6 blocks slower) and 9.3 ms slower than full inference in every block. VLA-Cache saved only 3.3 ms over full inference.
 - GeoReuse's geometry runs on the CPU, so the overloaded host likely penalizes it most. The historical idle gap was +2.39 ms.
 - History, formerly its own slide: in the 3 October paired cache-epoch profile on an idle host, official VLA-Cache took 205.97 ms and GeoReuse 208.36 ms per warmed query (+2.39 ms), with 24 of 24 successes each. Under today's load the gap grew to +12.6 ms.
@@ -149,23 +164,24 @@ Speaker notes for the tightened 7 December 2026 presentation. Slides after "Back
 - `runs/dec7-taskc-matched3-20261205T084057Z/result.json`
 - `analysis/stage1_paired_cache_epoch_production_20261003_report.md`
 
-## 13. On LIBERO-Spatial, geometry-aware reuse did not pay off
+## 14. On LIBERO-Spatial, geometry-aware reuse did not pay off
 
 - The honest conclusion. On LIBERO-Spatial, neither speed nor success shows geometry-aware reuse paying off.
 - Speed: GeoReuse was +12.6 ms per query against VLA-Cache, and VLA-Cache itself was only 3.3 ms faster than full inference. Even a free geometry check could win back only a few milliseconds here.
-- Success: every arm succeeded in every episode, 72 of 72 in the matched run and 28 of 28 in the shift capture, including shifts that made about two thirds of VLA-Cache's primary reuse geometry-unsafe. With success at the ceiling, geometry has nothing to protect.
+- Success: every arm succeeded in every episode, including the overnight sweep up to 20 cm shifts and a 10° yaw, where all of VLA-Cache's primary reuse was geometry-unsafe. Seeds replay identical rollouts, so that is 4 distinct episodes per arm and condition, 72/72 pooled (Wilson 95–100%). With success at the ceiling, geometry has nothing to protect.
 - Next step: harder settings where stale reuse could actually hurt success. Only there can geometry-aware reuse earn its overhead.
 
 **Evidence**
 
 - `runs/dec7-taskc-matched3-20261205T084057Z/result.json`
 - `runs/dec7-shift-capture-62-20261205T085159Z/result.json`
+- `runs/dec7-shift-sweep-62-20261206/result.json`
 
-## 14. Backup
+## 15. Backup
 
 - Backup slides for questions about the batched copy kernel and wrist value transport.
 
-## 15. Two kernels preserve the copy snapshot
+## 16. Two kernels preserve the copy snapshot
 
 - Reveal gather before scatter. A separate scratch snapshot preserves sources in cycles and repeated-source moves.
 - The captured-cache parity check counts all six key and value tensors. Integer word transport preserves BF16 bits on Turing.
@@ -175,7 +191,7 @@ Speaker notes for the tightened 7 December 2026 presentation. Slides after "Back
 - `runs/georeuse-local-2080ti-20261202T122126Z/result.json`
 - `analysis/kv_batched_copy_probe.py`
 
-## 16. The one-layer check showed no median gain
+## 17. The one-layer check showed no median gain
 
 - The left and right panels use different units and scales. Do not sum them into an end-to-end latency estimate.
 - Read the paired deltas as candidate minus reference. The shared-GPU copy p95 was 1.7932 ms for PyTorch and 0.0900 ms for the candidate, equal to the maximum with 12 samples.
@@ -185,7 +201,7 @@ Speaker notes for the tightened 7 December 2026 presentation. Slides after "Back
 
 - `runs/georeuse-local-2080ti-20261202T122126Z/result.json`
 
-## 17. The copy advantage grows with active layers
+## 18. The copy advantage grows with active layers
 
 - The figure isolates 27 moves and contiguous BF16. Timing includes staging, scratch allocation, both copies and GPU synchronization.
 - At 30 layers the paired median delta was −0.354 ms/op. The descriptive block-bootstrap interval was −0.356 to −0.350 ms/op.
@@ -197,7 +213,7 @@ Speaker notes for the tightened 7 December 2026 presentation. Slides after "Back
 - `runs/georeuse-local-2080ti-scaling-20261202T124007Z/result.json`
 - `analysis/georeuse_local_2080_scaling.py`
 
-## 18. Moving wrist values helps some slots
+## 19. Moving wrist values helps some slots
 
 - The comparison uses the same saved fresh V vector for both errors. Compare the previous value at the target slot with the previous value at the geometry-selected source.
 - Negative bars favor transport. The mean paired change was −0.0437, but p95 error changed from 1.232 to 1.237. The largest paired increase was source slot 348 to target 299.

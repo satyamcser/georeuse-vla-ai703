@@ -153,7 +153,22 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - `analysis/dec7_shift_capture_chart.py`
 - `runs/dec7-natural-motion-reconcile-20261205T1400Z/README.md`
 
-## 14. Capture and join dominate the overhead
+## 14. Even 20 cm shifts and a 10° yaw did not cost success
+
+- The overnight sweep asks whether larger camera changes finally cost success. After query 1 the agentview camera moved along world x by 3, 5, 10 or 20 cm, or yawed 10°, and stayed there. Full inference, VLA-Cache and GeoReuse ran on tasks 0, 1, 2 and 9.
+- Right panel: VLA-Cache's final reused primary tokens geometry-unsafe at the first shifted query: 62% at 3 cm (816/1,308), 65% at 5 cm (840/1,290), 100% at 10 cm, 20 cm and the 10° yaw (1,149, 1,158, 939 tokens); 0% with no shift.
+- Left panel: every episode succeeded in every arm and condition. Seeds 7, 11 and 13 replayed byte-identical rollouts (deterministic policy, same LIBERO initial state), so each cell has 4 distinct episodes (Wilson 51–100%). Pooled: 72/72 distinct episodes (95–100%), 60/60 under a shift (94–100%).
+- Even fully stale primary reuse did not cost success here. The shift does change behaviour (full-inference episode lengths changed), just not the outcome.
+- Latency showed no consistent arm ordering: means of condition means 173.4 ms full, 176.8 ms VLA-Cache, 174.4 ms GeoReuse, with per-condition pairs swinging about ±10 ms. Geometry tracing was on in all arms and the host load was 87/64, so this does not replace the Task C timing. Engineering run, not certification.
+
+**Evidence**
+
+- `runs/dec7-shift-sweep-62-20261206/result.md`
+- `runs/dec7-shift-sweep-62-20261206/result.json`
+- `artifacts/remote/shift-sweep-62gpu7-20261205T1400Z`
+- `analysis/shift_sweep_report.py`
+
+## 15. Capture and join dominate the overhead
 
 - Left: historical instrumented buckets from 258 warmed queries. Buckets overlap and do not add up to the gap.
 - Right: every verified optimization so far, about 0.07 ms per query together, about 3% of the +2.39 ms gap.
@@ -165,7 +180,7 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - `analysis/stage1_paired_overhead_breakdown_20261003.md`
 - `runs/dec7-static-camera-replay-20261205T075819Z/result.json`
 
-## 15. The historical policy gap remains open
+## 16. The historical policy gap remains open
 
 - Historical policy evidence and local component evidence answer different questions. The historical study used the cache-epoch protocol and recorded 252 and 258 warmed queries.
 - The three planned policy conditions are full inference, faithful official VLA-Cache, and optimized GeoReuse.
@@ -176,11 +191,11 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - `analysis/stage1_paired_cache_epoch_production_20261003_report.md`
 - `analysis/stage1_gate_ledger_20261201T1225Z.json`
 
-## 16. Live 3-arm run: GeoReuse is slower under load
+## 17. Live 3-arm run: GeoReuse is slower under load
 
 - Label it first: engineering run, host load 87/64, not certification. The 75% load admission rule and gates 4, 6 and 8 were waived for this deadline.
 - Full inference, official VLA-Cache and GeoReuse ran on one RTX A6000: LIBERO-Spatial tasks 0, 1, 2 and 9, seeds 7, 11 and 13, two repeats, with arm order rotated per seed block and reversed in the second repeat.
-- Quality held: every arm succeeded 24 of 24.
+- Quality held: every arm succeeded 24 of 24. Seeds replayed identical rollouts (same episode lengths per arm), so that is 4 distinct episodes per arm repeated six times; the repeats are timing repeats.
 - Speed did not. Paired over six blocks, GeoReuse was 12.6 ms per warmed query slower than VLA-Cache (5 of 6 blocks slower) and 9.3 ms slower than full inference in every block. VLA-Cache saved only 3.3 ms over full inference.
 - GeoReuse's geometry runs on the CPU, so the overloaded host likely penalizes it most. The historical idle gap was +2.39 ms.
 
@@ -189,14 +204,15 @@ Speaker notes for the final exam presentation, 7 December 2026 version
 - `artifacts/remote/taskc-matched3-62gpu7-20261205T080931Z`
 - `runs/dec7-taskc-matched3-20261205T084057Z/result.json`
 
-## 17. On LIBERO-Spatial, geometry-aware reuse did not pay off
+## 18. On LIBERO-Spatial, geometry-aware reuse did not pay off
 
 - The honest conclusion. On LIBERO-Spatial, neither speed nor success shows geometry-aware reuse paying off.
 - Speed: GeoReuse was +12.6 ms per query against VLA-Cache, and VLA-Cache itself was only 3.3 ms faster than full inference. Even a free geometry check could win back only a few milliseconds here.
-- Success: every arm succeeded in every episode, 72 of 72 in the matched run and 28 of 28 in the shift capture, including shifts that made about two thirds of VLA-Cache's primary reuse geometry-unsafe. With success at the ceiling, geometry has nothing to protect.
+- Success: every arm succeeded in every episode, including the overnight sweep up to 20 cm shifts and a 10° yaw, where all of VLA-Cache's primary reuse was geometry-unsafe. Seeds replay identical rollouts, so that is 4 distinct episodes per arm and condition, 72/72 pooled (Wilson 95–100%). With success at the ceiling, geometry has nothing to protect.
 - Next step: harder settings where stale reuse could actually hurt success. Only there can geometry-aware reuse earn its overhead.
 
 **Evidence**
 
 - `runs/dec7-taskc-matched3-20261205T084057Z/result.json`
 - `runs/dec7-shift-capture-62-20261205T085159Z/result.json`
+- `runs/dec7-shift-sweep-62-20261206/result.json`

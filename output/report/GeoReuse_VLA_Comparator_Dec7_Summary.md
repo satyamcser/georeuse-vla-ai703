@@ -32,7 +32,16 @@ Cache snapshots came from the original trajectory. Alternate selections never fe
 | Camera-shift capture, VLA-Cache's final reused ids at the first query after one agentview shift, tasks 0/1/2/9, seed 7 | Primary unsafe 272/436 (62.4%) at 3 cm and 280/430 (65.1%) at 5 cm, 0/412 with no shift. Wrist 406/406 in every case, including the no-shift control. Success 4/4 for full, VLA-Cache and GeoReuse at both shifts. | Measured, engineering run, not certification. |
 | Task C live 3-arm run, one RTX A6000, tasks 0/1/2/9 × seeds 7/11/13 × 2 repeats | All arms 24/24. Paired means: GeoReuse − VLA-Cache +12.6 ms (5 of 6 blocks slower), VLA-Cache − full −3.3 ms, GeoReuse − full +9.3 ms. | Engineering run, host load 87/64, not certification. |
 
-**Conclusion.** On LIBERO-Spatial neither speed nor success shows geometry-aware reuse paying off. GeoReuse was 12.6 ms per query slower than VLA-Cache, and VLA-Cache saved only 3.3 ms over full inference. Every arm succeeded in every episode, including under camera shifts that made about two thirds of VLA-Cache's primary reuse geometry-unsafe. The next step is a harder setting where stale reuse could actually hurt success.
+**Overnight camera-shift size sweep (6 Dec run).** Full inference, VLA-Cache and GeoReuse were run with the agentview translated by 0, 3, 5, 10 or 20 cm, or yawed 10°, once after query 1. Tasks 0/1/2/9, seeds 7/11/13, one RTX A6000, host load 87/64, engineering run, not certification.
+
+- **Geometry-unsafe share:** VLA-Cache's final primary reuse at the first shifted query was 62.4% unsafe at 3 cm and 65.1% at 5 cm. It was 100% at 10 cm, 20 cm and the 10° yaw, and 0% with no shift.
+- **Success:** every episode succeeded in every arm and condition.
+- **Seeds:** seeds 7/11/13 replayed byte-identical rollouts, so each arm and condition has 4 distinct episodes (Wilson 51–100%). Pooled: 72/72 distinct episodes (95–100%), and 60/60 under a shift (94–100%). Task C's 24/24 per arm is likewise 4 distinct episodes repeated for timing.
+- **Latency:** no consistent arm ordering.
+
+[Sweep results](../../runs/dec7-shift-sweep-62-20261206/result.md)
+
+**Conclusion.** On LIBERO-Spatial neither speed nor success shows geometry-aware reuse paying off. GeoReuse was 12.6 ms per query slower than VLA-Cache, and VLA-Cache saved only 3.3 ms over full inference. Every arm succeeded in every episode, even under 20 cm shifts and a 10° yaw that made all of VLA-Cache's primary reuse geometry-unsafe. The next step is a harder setting where stale reuse could actually hurt success.
 
 **Reconciled: 4.4% vs 0%.** On unshifted queries the primary unsafe share was 0% (0/5,343) in the shift capture but 4.4% (39/893) in the 30 September trace. The 30 September run used the pinned upstream rollout, which passes the current frame as VLA-Cache's previous frame, so its pixel static test compared each frame with itself and could not see motion: 39 of 157 moved patches were reused. The 5 December runs use cache-epoch frames, and VLA-Cache rejected all 695 moved patches. Static ids were not logged in either run, so this rests on source code and counts. [Reconciliation](../../runs/dec7-natural-motion-reconcile-20261205T1400Z/README.md)
 

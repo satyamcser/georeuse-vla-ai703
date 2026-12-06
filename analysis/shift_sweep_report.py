@@ -12,6 +12,7 @@ Usage: shift_sweep_report.py <mirrored_run_root> <out_dir> [--chart]
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import re
@@ -69,6 +70,12 @@ def case_summary(d: Path) -> dict:
     t = d / "query_timing.jsonl"
     rows = [json.loads(x) for x in t.read_text().splitlines() if x.strip()] if t.exists() else []
     warmed = [r["elapsed_ms"] for r in rows if not r["excluded_warmup"]]
+    # Rollout fingerprint: geometry trace bytes when present, else per-episode query counts
+    # and success. Identical fingerprints across seeds mean the seed did not change the rollout.
+    fp = hashlib.sha256(geo.read_bytes()).hexdigest() if geo.exists() else json.dumps(
+        [sorted({(r["env_index"], sum(1 for q in rows if q["env_index"] == r["env_index"]))
+                 for r in rows}), successes])
+    out["rollout_fingerprint"] = fp
     out["warmed_queries"] = len(warmed)
     out["warmed_mean_ms"] = mean(warmed) if warmed else None
     return out
@@ -93,10 +100,17 @@ def main() -> int:
             if not cs:
                 continue
             k, n = sum(c["successes"] for c in cs), sum(c["episodes"] for c in cs)
-            lo, hi = wilson(k, n)
+            distinct = {}
+            for c in cs:
+                distinct.setdefault(c["rollout_fingerprint"], c)
+            kd = sum(c["successes"] for c in distinct.values())
+            nd = sum(c["episodes"] for c in distinct.values())
+            lo, hi = wilson(kd, nd)
             row = {"condition": cond, "arm": arm, "cases": len(cs),
                    "failed_cases": sum(c["exit_code"] != 0 for c in cs),
-                   "successes": k, "episodes": n, "success_rate": k / n if n else None,
+                   "successes": k, "episodes": n,
+                   "distinct_rollouts": len(distinct), "distinct_successes": kd,
+                   "distinct_episodes": nd, "success_rate": kd / nd if nd else None,
                    "wilson95": [lo, hi]}
             for stream in ("primary", "wrist"):
                 u = sum(c["first_shifted_query_join"][stream]["unsafe"] for c in cs)
@@ -117,24 +131,46 @@ def main() -> int:
             if deltas:
                 paired[f"{cond}: {x} - {y}"] = {"seeds": len(deltas), "mean_ms": mean(deltas),
                                                 "median_ms": median(deltas), "deltas_ms": deltas}
+    pooled = {}
+    for arm in (*ARMS, "all"):
+        rows = [r for r in table if arm in ("all", r["arm"])]
+        shifted = [r for r in rows if r["condition"] != "no shift"]
+        for label, rs in (("all conditions", rows), ("shifted only", shifted)):
+            kd = sum(r["distinct_successes"] for r in rs)
+            nd = sum(r["distinct_episodes"] for r in rs)
+            ms = [r["warmed_mean_ms_of_cases"] for r in rs if r["warmed_mean_ms_of_cases"] is not None]
+            pooled[f"{arm}, {label}"] = {"distinct_successes": kd, "distinct_episodes": nd,
+                                         "wilson95": list(wilson(kd, nd)),
+                                         "mean_of_condition_means_ms": mean(ms) if ms else None}
     a.out_dir.mkdir(parents=True, exist_ok=True)
     payload = {"label": "Camera-shift size sweep, engineering run, not certification",
-               "run_root": str(a.run_root), "summary": table, "paired_latency": paired, "cases": cases}
+               "run_root": str(a.run_root), "summary": table, "pooled": pooled, "paired_latency": paired, "cases": cases}
     (a.out_dir / "result.json").write_text(json.dumps(payload, indent=2) + "\n")
     lines = ["# Camera-shift size sweep", "",
              "**Engineering run, not certification.** One shift per episode after query 1, persisting. "
              "Tasks 0/1/2/9, seeds 7/11/13.", "",
-             "| Condition | Arm | Success | 95% Wilson | Primary unsafe at first shifted query | "
-             "Wrist unsafe | Warmed mean ms |", "|---|---|---:|---:|---:|---:|---:|"]
+             "Success and Wilson intervals count distinct rollouts: seeds that reproduced a "
+             "byte-identical rollout are counted once.", "",
+             "| Condition | Arm | Success (all runs) | Distinct episodes | 95% Wilson (distinct) | Primary unsafe at first shifted query | "
+             "Wrist unsafe | Warmed mean ms |", "|---|---|---:|---:|---:|---:|---:|---:|"]
 
     def fmt(v):
         return "-" if not v[1] else f"{v[0]}/{v[1]} ({100 * v[2]:.1f}%)"
     for r in table:
         ms = "-" if r["warmed_mean_ms_of_cases"] is None else f"{r['warmed_mean_ms_of_cases']:.1f}"
         lines.append(f"| {r['condition']} | {ARM_LABEL[r['arm']]} | {r['successes']}/{r['episodes']} | "
+                     f"{r['distinct_successes']}/{r['distinct_episodes']} | "
                      f"{100 * r['wilson95'][0]:.0f}–{100 * r['wilson95'][1]:.0f}% | "
                      f"{fmt(r['primary_unsafe_first_shifted'])} | {fmt(r['wrist_unsafe_first_shifted'])} | {ms} |")
-    lines += ["", "| Paired by seed | Seeds | Mean ms | Median ms |", "|---|---:|---:|---:|"]
+    lines += ["", "| Pooled | Distinct success | 95% Wilson | Mean of condition means (ms) |",
+              "|---|---:|---:|---:|"]
+    for k, v in pooled.items():
+        ms = "-" if v["mean_of_condition_means_ms"] is None else f"{v['mean_of_condition_means_ms']:.1f}"
+        lines.append(f"| {k} | {v['distinct_successes']}/{v['distinct_episodes']} | "
+                     f"{100 * v['wilson95'][0]:.0f}–{100 * v['wilson95'][1]:.0f}% | {ms} |")
+    lines += ["", "Latency pairs below are timing repeats of identical rollouts (one per seed), "
+              "on a host at 1-minute load about 87 on 64 cores.", "",
+              "| Paired by seed | Seeds | Mean ms | Median ms |", "|---|---:|---:|---:|"]
     for k, v in paired.items():
         lines.append(f"| {k} | {v['seeds']} | {v['mean_ms']:+.2f} | {v['median_ms']:+.2f} |")
     failed = [c["case"] for c in cases if c["exit_code"] != 0]
@@ -169,16 +205,16 @@ def chart(table, conds, path):
                 continue
             xs.append(i + (j - 1) * w)
             ys.append(100 * r["success_rate"])
-            lo.append(100 * (r["success_rate"] - r["wilson95"][0]))
-            hi.append(100 * (r["wilson95"][1] - r["success_rate"]))
+            lo.append(max(0.0, 100 * (r["success_rate"] - r["wilson95"][0])))
+            hi.append(max(0.0, 100 * (r["wilson95"][1] - r["success_rate"])))
         ax1.errorbar(xs, ys, yerr=[lo, hi], fmt="o", color=colors[arm], ms=5, capsize=2, lw=1.2,
                      label=ARM_LABEL[arm])
-    ax1.set_title("Task success (95% Wilson interval)", fontsize=9, fontweight="bold")
+    ax1.set_title("Task success, distinct episodes (95% Wilson)", fontsize=9, fontweight="bold")
     ax1.set_ylim(0, 105)
     ax1.set_ylabel("Success (%)")
     for i, cond in enumerate(conds):
-        ns = [r["episodes"] for r in table if r["condition"] == cond]
-        ax1.text(i, 2, f"n={ns[0] if ns else 0}", ha="center", fontsize=7, color="#6B7885")
+        ns = [r["distinct_episodes"] for r in table if r["condition"] == cond]
+        ax1.text(i, 2, f"n={ns[0] if ns else 0} per arm", ha="center", fontsize=7, color="#6B7885")
     ax2.set_title("VLA-Cache primary reuse geometry-unsafe\nat first shifted query", fontsize=9,
                   fontweight="bold")
     vals = []
