@@ -24,6 +24,8 @@ OUT = Path("output/final_exam/GeoReuse_VLA_Final_Dec7.pptx")
 OUT_NOTES = Path("output/final_exam/GeoReuse_VLA_Final_Dec7_Speaker_Notes.md")
 VIDEO = Path("output/final_exam/media/reuse_overlay_task0_seed7.mp4")
 POSTER = Path("output/final_exam/media/reuse_overlay_poster.png")
+VIDEO2 = Path("output/final_exam/media/wrist_correspondence_task0_seed7.mp4")
+POSTER2 = Path("output/final_exam/media/wrist_correspondence_poster.png")
 
 INK, MUTED, TEAL, SLATE = "10283B", "425769", "007A70", "3F6587"
 BAND, CPU_FILL, GPU_FILL, RULE = "E4F4F2", "EAF0F6", "E4F4F2", "75A6A1"
@@ -154,7 +156,7 @@ SCRIPT = [
     "On success, every arm completed every episode. That held even when we moved the camera by 20 centimetres "
     "and every reused primary token was geometry-unsafe. "
     "So the components work in isolation, but end to end this benchmark left nothing to win. "
-    "These are engineering runs on a loaded host, not certification. But the direction matched our earlier idle-host measurements. So please read the rest of the talk as the evidence behind these three numbers.",
+    "These are engineering runs on a loaded host, not certification. But the direction matched our earlier idle-host measurements.",
     # 3 problem
     "First, the problem. A vision-language-action model like OpenVLA-OFT encodes two camera images "
     "into 512 visual tokens every query, then runs a 7-billion-parameter decoder over them. "
@@ -200,7 +202,7 @@ SCRIPT = [
     "Green squares are tokens VLA-Cache reused, and geometry agrees they are still valid. "
     "Watch the arm move. The reused tokens stay on the background and never sit on the arm. "
     "With correct frame bookkeeping, VLA-Cache's own pixel test already avoids moving parts. "
-    "An earlier trace showed 4.4 percent unsafe only because upstream code compared each frame with itself.",
+    "An earlier trace showed 4.4 percent unsafe only because upstream code compared each frame with itself. On the right is the wrist camera. Each line shows where a surface moved between two queries. Almost nothing stays in place, which is why the wrist needs transport or recomputation.",
     # 9 Q2
     "Question two: can we reuse better at the same budget? "
     "We kept VLA-Cache's exact number of reused slots and only changed which ones, preferring recently computed entries. "
@@ -426,12 +428,17 @@ def main() -> int:
     # --- 8 Q1 video
     vd = blank(prs)
     tag(vd, "Q1 · Validity")
-    header(vd, "Natural motion: VLA-Cache reuses only safe tokens",
-           "Each reused head-camera token checked against the previous query by depth and pose: 603 of 603 safe",
+    header(vd, "What geometry sees as the robot moves",
+           "Left: VLA-Cache's reused tokens, 603 of 603 safe.  Right: wrist surfaces move every query.",
            "Simulation replay, LIBERO-Spatial task 0, seed 7, 4 Oct 2026 capture (VLA-Cache on, GeoReuse off, cache-epoch frames). Playback cadence illustrative.")
-    vw, vh = 6400000, 4000000
-    vd.shapes.add_movie(str(VIDEO), Emu((W - vw) // 2), Emu(1600000), Emu(vw), Emu(vh),
+    vw, vh = 5400000, 3375000
+    vd.shapes.add_movie(str(VIDEO), Emu(609600), Emu(1700000), Emu(vw), Emu(vh),
                         poster_frame_image=str(POSTER), mime_type="video/mp4")
+    vd.shapes.add_movie(str(VIDEO2), Emu(W - 609600 - vw), Emu(1700000), Emu(vw), Emu(vh),
+                        poster_frame_image=str(POSTER2), mime_type="video/mp4")
+    text(vd, 609600, 5200000, 10953750, 700000,
+         [("Under natural motion the head camera's reuse is safe; the wrist view needs transport or recomputation.",
+           17, False, MUTED)], name="Video caption")
 
     # --- 12 achieved vs left
     al = blank(prs)
