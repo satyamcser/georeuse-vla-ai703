@@ -88,6 +88,13 @@ def deck(src: Path, dst: Path) -> None:
 def report(src: Path, dst: Path) -> None:
     import docx
     d = docx.Document(src)
+    # The public copy drops the internal commit list (its subjects mention decks and notes).
+    for t in list(d.tables):
+        if t.cell(0, 0).text.strip() == "Commit":
+            t._tbl.getparent().remove(t._tbl)
+    for para in list(d.paragraphs):
+        if para.text.startswith("Table 6. Commits"):
+            para._p.getparent().remove(para._p)
     paras = list(d.paragraphs)
     for t in d.tables:
         for r in t.rows:
