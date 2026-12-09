@@ -113,7 +113,7 @@ claims = [("Per-token validity from depth and pose", "ok", "Demonstrated",
            f"−{100 * (1 - fa['query_mean_value'] / fo['query_mean_value']):.1f}% value error; one episode, offline"),
           ("Faster than VLA-Cache", "no", "Not shown", f"{P['georeuse_minus_official']['mean_ms']:+.1f} ms per query on a loaded host"),
           ("Higher success under camera motion", "no", "Not shown", "Every arm succeeded; nothing to protect")]
-claim_rows = [(e(a), f'<span class="tag {c}">{s}</span>', e(ev)) for a, c, s, ev in claims]
+claim_rows = [(e(a), e(ev)) for a, c, s, ev in claims]
 
 BIB = [
     ("kim2025openvlaoft", "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success", "Kim and others", "2025", "arXiv:2502.19645", False),
@@ -188,7 +188,7 @@ body = f"""
 <a href="#demos">Demos</a><a href="#claims">Claims</a><a href="#limits">Limitations</a><a href="#refs">References</a></div></nav>
 <main id="top">
 <h1>GeoReuse-VLA: geometry-addressed KV-cache reuse for vision-language-action inference</h1>
-<p class="by">Satyam Mishra · AI.703 · December 2026</p>
+<p class="by">Satyam Mishra · Instructor: Dr. Sehoon Kim (김세훈), KAIST · Course: AI.703, Fall 2026</p>
 <p class="lede">Geometry detects stale cache reuse precisely, but on LIBERO-Spatial stale reuse never cost
 success and there were only milliseconds to save, so geometry-aware reuse did not pay off.</p>
 <div class="btns"><a href="assets/pdf/GeoReuse_VLA_Report.pdf">Technical report (PDF)</a>
@@ -280,7 +280,7 @@ rollouts, so each cell is 4 distinct episodes.</p>
 <p class="by">All videos are simulation replays or rollouts (LIBERO-Spatial task 0, seed 7); playback speed is illustrative.</p>
 
 <h2 id="claims">Contributions: claimed versus achieved</h2>
-{table(("Claimed contribution", "Status", "Evidence"), claim_rows)}
+{table(("Claimed contribution", "Evidence"), claim_rows)}
 
 <h2 id="limits">Limitations</h2>
 <ul>

@@ -45,7 +45,7 @@ a{color:var(--ac)}
 <a href="#demos">Demos</a><a href="#claims">Claims</a><a href="#limits">Limitations</a><a href="#refs">References</a></div></nav>
 <main id="top">
 <h1>GeoReuse-VLA: geometry-addressed KV-cache reuse for vision-language-action inference</h1>
-<p class="by">Satyam Mishra · AI.703 · December 2026</p>
+<p class="by">Satyam Mishra · Instructor: Dr. Sehoon Kim (김세훈), KAIST · Course: AI.703, Fall 2026</p>
 <p class="lede">Geometry detects stale cache reuse precisely, but on LIBERO-Spatial stale reuse never cost
 success and there were only milliseconds to save, so geometry-aware reuse did not pay off.</p>
 <div class="btns"><a href="assets/pdf/GeoReuse_VLA_Report.pdf">Technical report (PDF)</a>
@@ -131,7 +131,7 @@ rollouts, so each cell is 4 distinct episodes.</p>
 <p class="by">All videos are simulation replays or rollouts (LIBERO-Spatial task 0, seed 7); playback speed is illustrative.</p>
 
 <h2 id="claims">Contributions: claimed versus achieved</h2>
-<div class="tw"><table class=""><thead><tr><th>Claimed contribution</th><th>Status</th><th>Evidence</th></tr></thead><tbody><tr><td>Per-token validity from depth and pose</td><td><span class="tag ok">Demonstrated</span></td><td>Live in the OpenVLA-OFT loop; flags 62–100% of reuse after a shift</td></tr><tr><td>KV transport to new token positions</td><td><span class="tag part">Partly</span></td><td>Byte-exact two-kernel copy, 2.82× at 30 layers; moved keys not yet re-rotated for RoPE</td></tr><tr><td>Cache-epoch frame contract</td><td><span class="tag ok">Demonstrated</span></td><td>Explains 4.4% vs 0%: 0 of 695 moved patches reused with correct frames</td></tr><tr><td>Freshness ranking at equal budget</td><td><span class="tag part">Partly</span></td><td>−30.2% value error; one episode, offline</td></tr><tr><td>Faster than VLA-Cache</td><td><span class="tag no">Not shown</span></td><td>+12.6 ms per query on a loaded host</td></tr><tr><td>Higher success under camera motion</td><td><span class="tag no">Not shown</span></td><td>Every arm succeeded; nothing to protect</td></tr></tbody></table></div>
+<div class="tw"><table class=""><thead><tr><th>Claimed contribution</th><th>Evidence</th></tr></thead><tbody><tr><td>Per-token validity from depth and pose</td><td>Live in the OpenVLA-OFT loop; flags 62–100% of reuse after a shift</td></tr><tr><td>KV transport to new token positions</td><td>Byte-exact two-kernel copy, 2.82× at 30 layers; moved keys not yet re-rotated for RoPE</td></tr><tr><td>Cache-epoch frame contract</td><td>Explains 4.4% vs 0%: 0 of 695 moved patches reused with correct frames</td></tr><tr><td>Freshness ranking at equal budget</td><td>−30.2% value error; one episode, offline</td></tr><tr><td>Faster than VLA-Cache</td><td>+12.6 ms per query on a loaded host</td></tr><tr><td>Higher success under camera motion</td><td>Every arm succeeded; nothing to protect</td></tr></tbody></table></div>
 
 <h2 id="limits">Limitations</h2>
 <ul>
