@@ -30,7 +30,7 @@ REPL = [
     (r"\s*\(?private repository satyamcser/georeuse-vla-ai703\)?", ""),
     (r"Mirrored raw run roots .*", "Raw run folders were mirrored from the lab host and verified against its SHA-256 lists; they are not published."),
     (r"Final technical report\s+·\s+Satyam Mishra\s+·\s+AI\.703\s+·\s+December 2026",
-     "Final technical report · Satyam Mishra · Instructor: Dr. Sehoon Kim (김세훈), KAIST · Course: AI.703, Fall 2026"),
+     "Final technical report · Satyam Mishra · Instructor: Prof. Dr. Sehoon Kim (김세훈) · Course: AI.70300 Systems and Applications of Artificial Intelligence and Machine Learning, Fall 2026, KAIST"),
     (r"62gpu7", "a6000"),
     (r"shift-capture-62-", "shift-capture-"),
     (r"shift-sweep-62-", "shift-sweep-"),
@@ -64,13 +64,13 @@ def deck(src: Path, dst: Path) -> None:
     author = next(sh for sh in p.slides[0].shapes if sh.name == "Author and date")
     paras = author.text_frame.paragraphs
     assert [x.text for x in paras] == ["Satyam Mishra", "7 December 2026"], [x.text for x in paras]
-    for text in ("Instructor: Dr. Sehoon Kim (김세훈), KAIST", "Course: AI.703, Fall 2026"):
+    for text in ("Instructor: Prof. Dr. Sehoon Kim (김세훈)", "Systems and Applications of AI and ML", "AI.70300, Fall 2026, KAIST"):
         new = copy.deepcopy(paras[1]._p)
         paras[1]._p.addprevious(new)
         new_runs = new.findall("{http://schemas.openxmlformats.org/drawingml/2006/main}r")
         new_runs[0].find("{http://schemas.openxmlformats.org/drawingml/2006/main}t").text = text
-    author.top = Emu(author.top - 500000)
-    author.height = Emu(author.height + 500000)
+    author.top = Emu(author.top - 750000)
+    author.height = Emu(author.height + 750000)
     for s in p.slides:
         for sh in s.shapes:
             frames = [sh.text_frame] if sh.has_text_frame else []
