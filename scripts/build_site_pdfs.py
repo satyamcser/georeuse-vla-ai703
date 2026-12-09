@@ -82,6 +82,9 @@ def deck(src: Path, dst: Path) -> None:
                     fix_runs(para)
         if s.has_notes_slide:
             s.notes_slide.notes_text_frame.text = ""
+    p.core_properties.author = "Satyam Mishra"
+    p.core_properties.title = "GeoReuse-VLA slides"
+    p.core_properties.last_modified_by = "Satyam Mishra"
     p.save(dst)
 
 
@@ -102,6 +105,9 @@ def report(src: Path, dst: Path) -> None:
                 paras += c.paragraphs
     for para in paras:
         fix_runs(para)
+    d.core_properties.author = "Satyam Mishra"
+    d.core_properties.title = "GeoReuse-VLA technical report"
+    d.core_properties.last_modified_by = "Satyam Mishra"
     d.save(dst)
 
 
