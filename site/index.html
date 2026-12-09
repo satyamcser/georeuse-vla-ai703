@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GeoReuse-VLA</title>
+<meta name="description" content="Geometry-addressed KV-cache reuse for vision-language-action inference: results, tables and video demos.">
+<style>
+:root{--bg:#f8fbff;--fg:#10283b;--mu:#425769;--ac:#007a70;--sl:#3f6587;--card:#ffffff;--bd:#d8e0e8;
+--ok:#d8f0e4;--part:#fbebc8;--no:#f8d8d4;--okf:#0b5d3b;--partf:#7a5200;--nof:#8a2018}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1a24;--fg:#e6eef5;--mu:#a9bccb;--ac:#3fc1b0;--sl:#8fb0cf;
+--card:#162433;--bd:#2a3b4c;--ok:#1d3b2e;--part:#3d3218;--no:#3d2020;--okf:#9fe3c0;--partf:#f2cf8a;--nof:#f2a99f}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:0 16px 64px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--bd);z-index:5}
+nav .in{max-width:980px;margin:0 auto;padding:10px 16px;display:flex;gap:16px;overflow-x:auto;white-space:nowrap;font-size:14px}
+nav a{color:var(--mu);text-decoration:none}nav a:hover{color:var(--ac)}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:40px 0 8px}
+h2{font-size:26px;margin:56px 0 8px;padding-top:8px;border-top:1px solid var(--bd)}
+h3{font-size:19px;margin:28px 0 6px;color:var(--sl)}
+p.lede{font-size:19px;color:var(--mu);margin:8px 0 20px}
+.by{color:var(--mu);font-size:14px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.btns a{background:var(--ac);color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px;font-weight:600;font-size:15px}
+.btns a.alt{background:transparent;color:var(--ac);border:1.5px solid var(--ac)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:24px 0}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px 16px}
+.card b{display:block;font-size:30px;color:var(--ac);line-height:1.1}.card span{color:var(--mu);font-size:14px}
+figure{margin:20px 0}figure img,figure video{width:100%;height:auto;border-radius:8px;border:1px solid var(--bd);background:#fff}
+figcaption{font-size:14px;color:var(--mu);margin-top:6px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.tw{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--bd);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--sl);color:#fff;font-weight:600}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:13px;font-weight:600}
+.tag.ok{background:var(--ok);color:var(--okf)}.tag.part{background:var(--part);color:var(--partf)}.tag.no{background:var(--no);color:var(--nof)}
+.q{display:inline-block;background:var(--ac);color:#fff;border-radius:6px;padding:0 8px;margin-right:8px;font-size:15px}
+.note{background:var(--card);border-left:4px solid var(--ac);padding:10px 14px;border-radius:6px;margin:14px 0;color:var(--mu)}
+pre{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:10px 12px;overflow-x:auto;font-size:13px}
+p.flag{color:var(--partf);font-size:13px;margin:14px 0 2px;font-weight:600}
+footer{color:var(--mu);font-size:13px;border-top:1px solid var(--bd);margin-top:56px;padding-top:16px}
+a{color:var(--ac)}
+</style></head><body>
+<nav><div class="in"><a href="#top">GeoReuse-VLA</a><a href="#motivation">Motivation</a><a href="#method">Method</a>
+<a href="#q1">Q1 Validity</a><a href="#q2">Q2 Quality</a><a href="#q3">Q3 Cost</a><a href="#q4">Q4 Outcomes</a>
+<a href="#demos">Demos</a><a href="#claims">Claims</a><a href="#limits">Limitations</a><a href="#refs">References</a></div></nav>
+<main id="top">
+<h1>GeoReuse-VLA: geometry-addressed KV-cache reuse for vision-language-action inference</h1>
+<p class="by">Satyam Mishra · AI.703 · December 2026</p>
+<p class="lede">Geometry detects stale cache reuse precisely, but on LIBERO-Spatial stale reuse never cost
+success and there were only milliseconds to save, so geometry-aware reuse did not pay off.</p>
+<div class="btns"><a href="assets/pdf/GeoReuse_VLA_Report.pdf">Technical report (PDF)</a>
+<a class="alt" href="assets/pdf/GeoReuse_VLA_Deck.pdf">Slides (PDF)</a><a class="alt" href="#demos">Video demos</a></div>
+<figure><video controls preload="none" playsinline poster="assets/img/shift_rollouts_poster.png"><source src="assets/video/shift_rollouts_task0_seed7.mp4" type="video/mp4"></video><figcaption>Three VLA-Cache rollouts recorded 6 Dec 2026 (LIBERO-Spatial task 0, seed 7): no shift, 20 cm camera shift, 10° camera yaw. After the change every reused head-camera token is geometry-unsafe, and all three still finish the task. Simulation; one frame per policy query.</figcaption></figure>
+<div class="cards">
+<div class="card"><b>62–100%</b><span>of VLA-Cache's reused head-camera tokens geometry-unsafe after a 3 cm to 20 cm shift</span></div>
+<div class="card"><b>+12.6 ms</b><span>GeoReuse vs VLA-Cache per query, live (loaded host)</span></div>
+<div class="card"><b>-3.3 ms</b><span>VLA-Cache vs full inference: all the room there was</span></div>
+<div class="card"><b>72/72</b><span>distinct episodes succeeded, every arm, up to 20 cm and 10° yaw</span></div>
+</div>
+
+<h2 id="motivation">Motivation</h2>
+<p>A VLA policy such as OpenVLA-OFT encodes two camera images into 512 visual tokens at every query and runs a
+7-billion-parameter decoder over them; in our live runs a warmed query took 163 ms with full inference.
+The head camera barely changes between queries, so token caching (VLA-Cache) reuses the keys and values of patches that look
+unchanged. But reuse is keyed by <em>pixel position</em>: when a camera moves, the same pixel shows a different surface.
+The wrist camera moves every query.</p>
+<figure><img src="assets/img/motivation_cameras.png" alt="Head and wrist camera frames" loading="lazy"><figcaption>Head and wrist views at queries 0, 4 and 8 of one LIBERO-Spatial episode (saved simulation frames).</figcaption></figure>
+
+<h2 id="method">Method</h2>
+<p>GeoReuse keys reuse by the 3D surface a token shows. Per query it captures RGB, metric depth, intrinsics and pose,
+back-projects to 3D, re-projects into the cached camera and maps onto the 16×16 token grid. A token is reused in place if
+depth agrees within 3 cm, its cached keys and values are <em>transported</em> if its surface moved to another token, and it is
+recomputed otherwise. A wrist guard falls back to plain VLA-Cache when the wrist view changes too much, and geometry is bound to
+the cache epoch so that geometry and cache always describe the same frame.</p>
+<figure><img src="assets/img/fig_architecture.png" alt="Architecture diagram" loading="lazy"><figcaption>GeoReuse pipeline per query. Blue steps run on the host CPU, green on the GPU; capture (3.85 ms) and the join (2.04 ms) dominate the overhead.</figcaption></figure>
+<div class="grid2">
+<figure><img src="assets/img/geometry_decision_wrist.png" alt="Per-token decision" loading="lazy"><figcaption>One wrist query: cached and current RGB, metric depth and the per-token decision (0 reuse in place, 122 transport, 134 recompute).</figcaption></figure>
+<div><h3>What is new, stated modestly</h3><ul>
+<li>Per-token validity from depth and pose, not pixel similarity.</li>
+<li>KV transport: move cached keys and values to the token where the surface now appears (byte-exact gather/scatter; no RoPE re-rotation yet).</li>
+<li>A cache-epoch frame contract binding geometry to the cached frame.</li>
+<li>A freshness ranking inside VLA-Cache's own reuse budget.</li></ul>
+<p class="note">Not new: VLA token caching, depth-aware VLA acceleration and position-independent KV reuse. The contribution is combining
+them with a real VLA KV cache and measuring where this helps and where it does not.</p></div></div>
+
+<h2 id="q1"><span class="q">Q1</span>Can geometry tell which cached tokens are still valid?</h2>
+<p>Yes. We shifted the head camera once during each episode and joined VLA-Cache's <em>final</em> reused token ids at the first
+shifted query with geometry from both queries (tasks 0/1/2/9, seed 7).</p>
+<div class="tw"><table class=""><thead><tr><th>Camera change</th><th>Head-camera reuse unsafe</th><th>Wrist reuse unsafe</th><th>Success (VLA-Cache)</th></tr></thead><tbody><tr><td>No shift</td><td>0/412 (0.0%)</td><td>406/406 (100.0%)</td><td>4/4</td></tr><tr><td>3 cm</td><td>272/436 (62.4%)</td><td>406/406 (100.0%)</td><td>4/4</td></tr><tr><td>5 cm</td><td>280/430 (65.1%)</td><td>406/406 (100.0%)</td><td>4/4</td></tr></tbody></table></div>
+<figure><img src="assets/img/fig_shift_capture.png" alt="Shift capture chart" loading="lazy"><figcaption>Geometry-unsafe share of VLA-Cache's final reused tokens at the first shifted query.</figcaption></figure>
+<div class="note"><b>Why an older trace showed 4.4% under natural motion.</b> The 30 September trace used the upstream rollout, which
+passes the current frame as VLA-Cache's "previous" frame, so its pixel test compared each frame with itself and reused
+39 of 157 moved patches. With cache-epoch frames VLA-Cache reused 0 of
+695 (0/5343 tokens unsafe).</div>
+<h3>Wrist mapping: geometry versus optical flow</h3>
+<div class="tw"><table class=""><thead><tr><th>Method</th><th>Median mapping time</th><th>Mean value error</th><th>Fallback slots</th></tr></thead><tbody><tr><td>Calibrated geometry</td><td>0.920 ms</td><td>0.8627</td><td>1464</td></tr><tr><td>OpenCV DIS-FAST</td><td>1.384 ms</td><td>0.8534</td><td>211</td></tr></tbody></table></div>
+<p>Geometry maps 1.50× faster (288 paired timings, 2,304 destinations per method),
+but DIS-FAST preserves values better.</p>
+
+<h2 id="q2"><span class="q">Q2</span>Can we reuse better at the same budget?</h2>
+<div class="tw"><table class=""><thead><tr><th>Ranking at VLA-Cache&#x27;s exact budget</th><th>Mean value rel. L2</th><th>Mean key rel. L2</th></tr></thead><tbody><tr><td>Observed VLA-Cache</td><td>0.5133</td><td>0.1280</td></tr><tr><td>Freshness (age-only = geometry + age)</td><td>0.3583</td><td>0.0881</td></tr></tbody></table></div>
+<figure><img src="assets/img/fig_freshness.png" alt="Freshness chart" loading="lazy"><figcaption>Per-query value error over 603 retained slots: freshness lowers it by 30.2% (one episode, offline).</figcaption></figure>
+
+<h2 id="q3"><span class="q">Q3</span>Is it cheap enough?</h2>
+<p>No. The batched KV copy is exact in 26/26 configurations and 2.82× faster at 30 layers
+(0.547 → 0.194 ms per operation), but moves were staged in only 24 of 258 historical queries, worth
+0.031 ms per query.</p>
+<figure><img src="assets/img/fig_overhead.png" alt="Overhead chart" loading="lazy"><figcaption>Historical overhead buckets (overlapping) and verified component savings.</figcaption></figure>
+<h3>Live three-arm run (one A6000, shared and heavily loaded host)</h3>
+<div class="tw"><table class=""><thead><tr><th>Arm</th><th>Success</th><th>Mean ms</th><th>p50 ms</th><th>p95 ms</th></tr></thead><tbody><tr><td>Full inference</td><td>24/24</td><td>163.1</td><td>161.9</td><td>174.8</td></tr><tr><td>VLA-Cache</td><td>24/24</td><td>159.8</td><td>154.4</td><td>178.6</td></tr><tr><td>GeoReuse</td><td>24/24</td><td>172.5</td><td>166.4</td><td>191.0</td></tr></tbody></table></div>
+<div class="tw"><table class=""><thead><tr><th>Paired over six seed × repeat blocks</th><th>Mean ms</th><th>Median ms</th></tr></thead><tbody><tr><td>GeoReuse − VLA-Cache</td><td>+12.65</td><td>+11.28</td></tr><tr><td>VLA-Cache − full</td><td>-3.30</td><td>-6.61</td></tr><tr><td>GeoReuse − full</td><td>+9.34</td><td>+7.37</td></tr></tbody></table></div>
+<figure><img src="assets/img/fig_taskc_latency.png" alt="Live latency chart" loading="lazy"><figcaption>Latency per arm and paired differences. Engineering run, not certification.</figcaption></figure>
+
+<h2 id="q4"><span class="q">Q4</span>Does it change task outcomes?</h2>
+<p>No. We swept the camera change after query 1 and kept it for the rest of the episode. Seeds 7, 11 and 13 replay identical
+rollouts, so each cell is 4 distinct episodes.</p>
+<div class="tw"><table class=""><thead><tr><th>Condition</th><th>Distinct successes (full · VLA-Cache · GeoReuse)</th><th>Wilson 95% per arm</th><th>VLA-Cache head reuse unsafe</th></tr></thead><tbody><tr><td>no shift</td><td>4/4 · 4/4 · 4/4</td><td>51–100%</td><td>0/1236 (0%)</td></tr><tr><td>3 cm</td><td>4/4 · 4/4 · 4/4</td><td>51–100%</td><td>816/1308 (62%)</td></tr><tr><td>5 cm</td><td>4/4 · 4/4 · 4/4</td><td>51–100%</td><td>840/1290 (65%)</td></tr><tr><td>10 cm</td><td>4/4 · 4/4 · 4/4</td><td>51–100%</td><td>1149/1149 (100%)</td></tr><tr><td>20 cm</td><td>4/4 · 4/4 · 4/4</td><td>51–100%</td><td>1158/1158 (100%)</td></tr><tr><td>yaw 10°</td><td>4/4 · 4/4 · 4/4</td><td>51–100%</td><td>939/939 (100%)</td></tr></tbody></table></div>
+<p>Pooled: 72/72 distinct episodes (Wilson 95–100%),
+60/60 under a shift (94–100%).</p>
+<figure><img src="assets/img/fig_sweep.png" alt="Sweep chart" loading="lazy"><figcaption>Sweep: success per arm with Wilson intervals, and VLA-Cache's geometry-unsafe head-camera reuse.</figcaption></figure>
+<h3>Recorded rollouts (6 Dec 2026)</h3>
+<div class="tw"><table class=""><thead><tr><th>Case</th><th>Reused head-camera tokens unsafe at query 2</th><th>Task</th></tr></thead><tbody><tr><td>No shift</td><td>0/108</td><td>succeeded</td></tr><tr><td>20 cm shift</td><td>99/99</td><td>succeeded</td></tr><tr><td>10° yaw</td><td>77/77</td><td>succeeded</td></tr></tbody></table></div>
+
+<h2 id="demos">Video demos</h2>
+<div class="grid2">
+<figure><video controls preload="none" playsinline poster="assets/img/shift_rollouts_poster.png"><source src="assets/video/shift_rollouts_task0_seed7.mp4" type="video/mp4"></video><figcaption>Recorded rollouts: no shift, 20 cm shift, 10° yaw.</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="assets/img/reuse_overlay_poster.png"><source src="assets/video/reuse_overlay_task0_seed7.mp4" type="video/mp4"></video><figcaption>VLA-Cache's reused tokens coloured by geometry: 603 of 603 safe, all on the background.</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="assets/img/wrist_correspondence_poster.png"><source src="assets/video/wrist_correspondence_task0_seed7.mp4" type="video/mp4"></video><figcaption>Wrist correspondence: lines show where each surface moved between queries.</figcaption></figure>
+<figure><video controls preload="none" playsinline poster="assets/img/historical_replay_poster.png"><source src="assets/video/historical-query-replay.mp4" type="video/mp4"></video><figcaption>Head and wrist views over ten saved queries of one episode.</figcaption></figure>
+</div>
+<p class="by">All videos are simulation replays or rollouts (LIBERO-Spatial task 0, seed 7); playback speed is illustrative.</p>
+
+<h2 id="claims">Contributions: claimed versus achieved</h2>
+<div class="tw"><table class=""><thead><tr><th>Claimed contribution</th><th>Status</th><th>Evidence</th></tr></thead><tbody><tr><td>Per-token validity from depth and pose</td><td><span class="tag ok">Demonstrated</span></td><td>Live in the OpenVLA-OFT loop; flags 62–100% of reuse after a shift</td></tr><tr><td>KV transport to new token positions</td><td><span class="tag part">Partly</span></td><td>Byte-exact two-kernel copy, 2.82× at 30 layers; moved keys not yet re-rotated for RoPE</td></tr><tr><td>Cache-epoch frame contract</td><td><span class="tag ok">Demonstrated</span></td><td>Explains 4.4% vs 0%: 0 of 695 moved patches reused with correct frames</td></tr><tr><td>Freshness ranking at equal budget</td><td><span class="tag part">Partly</span></td><td>−30.2% value error; one episode, offline</td></tr><tr><td>Faster than VLA-Cache</td><td><span class="tag no">Not shown</span></td><td>+12.6 ms per query on a loaded host</td></tr><tr><td>Higher success under camera motion</td><td><span class="tag no">Not shown</span></td><td>Every arm succeeded; nothing to protect</td></tr></tbody></table></div>
+
+<h2 id="limits">Limitations</h2>
+<ul>
+<li>Seeds replay identical rollouts: 4 distinct episodes per arm and condition (Wilson 51–100% per cell); only the pooled 72/72 is tight, and only for these four tasks.</li>
+<li>Live timings ran on a shared, heavily loaded host, which likely penalises CPU-side geometry most; idle-host certification was not repeated.</li>
+<li>Freshness was measured on one episode, offline.</li>
+<li>The model's centre crop is not corrected in the geometry join; moved keys are not RoPE re-rotated.</li>
+<li>The 4.4% vs 0% explanation rests on upstream source code and counts; static patch ids were not logged.</li>
+<li>Simulation only (LIBERO-Spatial), with privileged depth and pose.</li>
+</ul>
+<p><b>Next:</b> settings where stale reuse can cost success (more initial states, LIBERO-Long, LIBERO-Plus), a cheaper capture
+path, RoPE-correct transport, a learned staleness predictor, idle-host timing.</p>
+
+<h2 id="refs">References</h2>
+<pre>@misc{kim2025openvlaoft,
+  title  = {Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success},
+  author = {Kim and others},
+  year   = {2025},
+  note   = {arXiv:2502.19645}
+}</pre><pre>@misc{xu2025vlacache,
+  title  = {VLA-Cache: Efficient Vision-Language-Action Manipulation via Adaptive Token Caching},
+  author = {Xu and others},
+  year   = {2025},
+  note   = {NeurIPS 2025; arXiv:2502.02175}
+}</pre><pre>@misc{adaptivecache2026,
+  title  = {Learning to Accelerate Vision-Language-Action Models through Adaptive Visual Token Caching},
+  year   = {2026},
+  note   = {arXiv:2602.00686}
+}</pre><p class="flag">Needs verification: title and identifier from our related-work audit, not re-checked against the paper.</p><pre>@misc{specprunevla,
+  title  = {SpecPrune-VLA},
+  year   = {2025},
+  note   = {arXiv:2509.05614}
+}</pre><p class="flag">Needs verification: title and identifier from our related-work audit, not re-checked against the paper.</p><pre>@misc{kvefficientvla,
+  title  = {KV-Efficient VLA},
+  year   = {2025},
+  note   = {arXiv:2509.21354}
+}</pre><p class="flag">Needs verification: title and identifier from our related-work audit, not re-checked against the paper.</p><pre>@misc{depthcache2026,
+  title  = {DepthCache: Depth-Guided Training-Free Visual Token Merging for VLA Model Inference},
+  year   = {2026},
+  note   = {arXiv:2603.10469}
+}</pre><p class="flag">Needs verification: title and identifier from our related-work audit, not re-checked against the paper.</p><pre>@misc{kamera2026,
+  title  = {Kamera: Unified Position-Invariant Multimodal KV Cache for Training-Free Reuse},
+  year   = {2026},
+  note   = {arXiv:2606.23581}
+}</pre><pre>@misc{efficientvla2025,
+  title  = {EfficientVLA: Training-Free Acceleration and Compression for Vision-Language-Action Models},
+  year   = {2025},
+  note   = {NeurIPS 2025}
+}</pre><pre>@misc{liu2023libero,
+  title  = {LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning},
+  author = {Liu and others},
+  year   = {2023},
+  note   = {NeurIPS 2023 Datasets and Benchmarks; arXiv:2306.03310}
+}</pre><pre>@misc{liberoplus,
+  title  = {LIBERO-Plus},
+  year   = {2025},
+  note   = {arXiv:2510.13626}
+}</pre><pre>@misc{kroeger2016dis,
+  title  = {Fast Optical Flow using Dense Inverse Search},
+  author = {Kroeger and others},
+  year   = {2016},
+  note   = {ECCV 2016; arXiv:1603.03590}
+}</pre><pre>@misc{su2021roformer,
+  title  = {RoFormer: Enhanced Transformer with Rotary Position Embedding},
+  author = {Su and others},
+  year   = {2021},
+  note   = {arXiv:2104.09864}
+}</pre>
+<footer>All live results are engineering runs, not certification. Numbers on this page are generated from the project's
+result files. Simulation assets from LIBERO.</footer>
+</main>
+</body></html>
