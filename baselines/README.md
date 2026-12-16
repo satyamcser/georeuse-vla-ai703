@@ -11,3 +11,7 @@ Current Stage 0 priority:
 Current status: Stage 0 premise validation is complete. The OpenVLA-OFT/VLA-Cache environment, checkpoint, paired smoke runs, bounded paired subset, cache-geometry bridge, and direct static-patch probe are complete. Stage 1 starts with geometry-aware OpenVLA-OFT cache transport/filtering and attention-filtered VLA-Cache instrumentation.
 
 See `baselines/vla_cache/STAGE0_BASELINE_REPRODUCTION_PLAN.md`.
+
+## Status (16 December 2026)
+
+Project complete. Final results are summarised in the top-level `README.md` and on the project page: https://satyamcser.github.io/georeuse-vla-results/

@@ -4065,3 +4065,7 @@ Interpretation:
 - the next optimization should target geometry capture/correspondence cost and use a mixed task subset that includes actual wrist KV transports.
 
 No GPU training was launched. The original research specification remains unchanged with SHA-256 `3523392f13c8a76eb0036312f348661f0a53807cbefd77af67a119ffb7d24ec6`.
+
+---
+
+**Final status (16 December 2026).** The project is complete. Final results, report figures and demos: https://satyamcser.github.io/georeuse-vla-results/ (see also the top-level `README.md`).

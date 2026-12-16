@@ -1195,3 +1195,7 @@ for closed-loop VLA inference.
 Our current work has already validated the premise, reproduced the main baseline, implemented real KV transport, found and repaired a full-suite failure mode, and produced the first dynamic-risk result with `30/30` LIBERO-Spatial success.
 
 The next decisive research milestone is a clean latency-quality comparison against official VLA-Cache after the latest overhead optimizations, run during a suitable GPU window without interfering with other users.
+
+---
+
+**Final status (16 December 2026).** The project is complete. Final results, report figures and demos: https://satyamcser.github.io/georeuse-vla-results/ (see also the top-level `README.md`).

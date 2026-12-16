@@ -11,3 +11,6 @@ GPU/model environments are generated only after their repositories are pinned:
 
 Never relax an upstream pin merely to combine environments. Record every resolved environment and upstream commit in `third_party/manifest.yaml` and the run manifest.
 
+## Status (16 December 2026)
+
+Project complete. Final results are summarised in the top-level `README.md` and on the project page: https://satyamcser.github.io/georeuse-vla-results/
