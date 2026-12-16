@@ -3864,3 +3864,7 @@ Simulator environment deployment completed on 24 September 2026:
 - `scripts/sync_to_server.sh`: synchronizes source to the server `repo/` directory.
 - `scripts/fetch_results.sh`: retrieves selected result trees.
 - `scripts/doctor.py`: creates machine-readable host manifests.
+
+---
+
+**Final status (16 December 2026).** The project is complete. Final results, report figures and demos: https://satyamcser.github.io/georeuse-vla-results/ (see also the top-level `README.md`).

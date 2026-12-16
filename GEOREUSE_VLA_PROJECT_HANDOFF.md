@@ -160,3 +160,7 @@ export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 PYTHONDONTWRITEBYTECODE=1
 ```
 
 The old heartbeat ID is `georeuse-geometry-optimization-and-lab-validation`. It is paused. Give the new session this handoff and the old workspace path, then resume the observer-control readiness step if the new session has lab access. A context transfer does not start a GPU job.
+
+---
+
+**Final status (16 December 2026).** The project is complete. Final results, report figures and demos: https://satyamcser.github.io/georeuse-vla-results/ (see also the top-level `README.md`).
